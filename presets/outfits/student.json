@@ -1,0 +1,45 @@
+{
+  "name": "学生装 Student",
+  "items": {
+    "student_uniform": {
+      "zh": "学生校服",
+      "en": "The woman wears a student uniform consisting of a simple shirt paired with a pleated skirt; the outfit emphasizes her waist and the lines of her legs, and has a youthful, fresh style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套学生校服，一件简单的罩衫和一条百褶裙，她的腰和腿线整个被制服勒出来，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "student_sailor": {
+      "zh": "水手校服",
+      "en": "The woman wears a sailor-style student uniform with a navy sailor collar and a short skirt; the outfit emphasizes the line of her chest and has a bright, youthful style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套水手校服，藏青色的水手领和一条短裙，她的胸线整个被水手领托起来，她的腰线被勒得又细又长，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "student_sport": {
+      "zh": "运动校服",
+      "en": "The woman wears a sports-style school uniform made of a track jacket and shorts; the outfit emphasizes her waist and the lines of her legs, and has an athletic, energetic style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套运动校服，一件运动外套和一条短裤，她的腰和腿线整个被制服勒出来，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "student_academic": {
+      "zh": "学院风",
+      "en": "The woman wears an academic-style outfit consisting of a blazer with a tie, a pleated skirt, and knee-high socks; the outfit emphasizes her waist and has a neat, preppy style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套学院风，一件西装外套和领结，一条百褶裙和一双到膝盖的长袜，她的腰和腿线整个被制服勒出来，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "student_pinafore": {
+      "zh": "背心裙校服",
+      "en": "The woman wears a pinafore school dress, which is a suspender dress worn over a shirt with a pleated skirt underneath; the outfit emphasizes her waist and has a youthful, charming style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套背心裙校服，吊带裙整个罩在罩衫上，里面是一条百褶裙，她的腰和腿线整个被制服勒出来，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    }
+  }
+}

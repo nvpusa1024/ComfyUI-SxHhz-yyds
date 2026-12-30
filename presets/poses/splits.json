@@ -1,0 +1,95 @@
+{
+  "name": "一字马姿势 Splits",
+  "items": {
+    "front_split_left": {
+      "zh": "左腿前竖叉",
+      "en": "She performs a full front split with her left leg extending forward and her right leg extending back, her hips squared, her torso upright with her arms gracefully extended, her toes pointed, and her entire body showing perfect flexibility.",
+      "zh_desc": "她劈出一个贴地的前竖叉，左腿在前右腿在后，胯部拧得平平的，上半身立得笔直，双臂往两侧舒展，脚尖绷得又长又尖，整个身体像一张拉开的弓，大腿内侧的筋被拉到最极限，汗水顺着胯根往下淌，这个叉劈得深不见底。"
+    },
+    "front_split_right": {
+      "zh": "右腿前竖叉",
+      "en": "She performs a full front split with her right leg extending forward and her left leg extending back, her hips squared forward, her back arched elegantly, her arms raised overhead, and her body demonstrating perfect front split flexibility.",
+      "zh_desc": "她劈出贴地前竖叉，右腿在前左腿在后，胯部正对着前方，背优雅地往后拱，双臂举过头顶，整个身体把前竖叉的柔韧展示得淋漓尽致，大腿内侧的筋被拉到最满，她咬着牙，汗顺着脖颈往下淌，这个叉劈得又深又狠。"
+    },
+    "side_split_180": {
+      "zh": "180度横叉",
+      "en": "She performs a full 180-degree side split with her legs extended perfectly straight out to her sides, her hips fully open, her torso tall and upright, her hands resting on the floor, and her body forming a perfect horizontal line.",
+      "zh_desc": "她劈出180度横叉，两条腿向两侧拉得笔直，胯部完全打开，上半身立得又高又直，两只手撑在地板上，身体拉成一条完美的水平线，大腿内侧的筋被拉到最疼的位置，她的脸涨得通红，汗水顺着下巴往下滴，整个身体绷得像要散架。"
+    },
+    "over_split_front": {
+      "zh": "前过叉",
+      "en": "She pushes her front split beyond 180 degrees with her hips elevated on a block, her front leg stretched far forward, her back leg extended long behind, her torso arching back gracefully, and her body demonstrating flexibility beyond the full split.",
+      "zh_desc": "她的髋部架在木块上，前腿往前伸得远远的，后腿往后绷得长长的，前过叉的角度超过180度，她的背往后优雅地拱开，整个身体把极限柔韧拉满，大腿内侧的筋被拉得发颤，她咬着牙，脸涨成深红色，汗水从脖颈甩在地板上。"
+    },
+    "standing_split_hold": {
+      "zh": "站立抓腿一字马",
+      "en": "She stands with one leg lifted high overhead in a vertical split, her hand grasping her raised ankle, her supporting leg straight, her torso upright, and her body demonstrating a stunning standing split with perfect balance.",
+      "zh_desc": "她单腿站着，另一条腿笔直地举过头顶，手牢牢攥住抬起来的那只脚踝，支撑腿站得笔直，上半身立得端正，这个站立一字马美得吓人，抬起来的腿绷得又长又直，她的整个身体都在微微发颤，汗水顺着脖子往下淌，平衡被拉到最极限。"
+    },
+    "handstand_split": {
+      "zh": "手倒立一字马",
+      "en": "She balances in a handstand with her legs splitting into a wide V shape in the air, her arms straight, her toes pointed, her body inverted, and her legs opening into a perfect split while upside down.",
+      "zh_desc": "她用手撑起整个身体的重量倒立着，两条腿在空中劈成一个又宽又深的V字，手臂绷得笔直，脚尖绷得又尖又长，整个身体完全倒过来，两条腿在空中劈到极致，她的脸涨得通红，手臂在微微发颤，汗水顺着倒过来的脸往下淌。"
+    },
+    "forearm_stand_split": {
+      "zh": "前臂倒立一字马",
+      "en": "She balances on her forearms in an inverted split with her legs opening into a wide V shape above her, her arms supporting her weight, her toes pointed, and her body demonstrating exceptional strength and flexibility.",
+      "zh_desc": "她用前臂撑起整个身体的重量，倒立着，两条腿在她上方劈成一个又宽又深的V字，前臂稳稳地托住全身，脚尖绷得又尖又长，这个前臂倒立一字马把力量和柔韧同时拉满，她的脸涨红，手臂青筋微微凸起，汗水顺着倒过来的肩往地上滴。"
+    },
+    "headstand_split": {
+      "zh": "头倒立一字马",
+      "en": "She balances in a headstand with her legs splitting into a full V shape in the air, her forearms supporting her head, her toes pointed, and her body holding an inverted split with perfect balance and control.",
+      "zh_desc": "她用头顶撑住全身，前臂交叉护着头，两条腿在空中劈成一个完整的V字，脚尖绷得又长又尖，倒立的整个身体平衡得纹丝不动，她的脸涨得通红，手臂稳稳地撑着，汗水顺着脖颈往地板上滴，这个倒立一字马稳得让人倒吸凉气。"
+    },
+    "splits_leap": {
+      "zh": "一字马跳",
+      "en": "She leaps through the air with her legs splitting into a full front split mid-flight, her toes pointed, her arms extended gracefully, her back arched, and her body suspended beautifully above the ground.",
+      "zh_desc": "她在半空中劈出完整的前一字马，两条腿在腾空里拉开，脚尖绷得又长又尖，双臂优雅地展开，背往后微微拱，整个身体悬浮在地面上方，这个跳叉把柔韧和爆发同时拉满，她的脸涨得通红，落地前的一瞬间双腿还在微微发颤。"
+    },
+    "split_pike": {
+      "zh": "一字马折体",
+      "en": "She performs a piked split with her legs splitting wide while her torso folds forward between them, her hands reaching toward the floor, her chin toward her shins, and her body folding into a deep flexible fold.",
+      "zh_desc": "她劈出一个折体的叉，两条腿在两侧大大张开，上半身从两条腿之间往前折下去，两只手够向地面，下巴贴着小腿，整个身体折成一个又深又狠的弯，大腿内侧的筋被拧得发疼，她的脸涨红，手在地板上撑得发白，整个人折到极限。"
+    },
+    "splits_backbend": {
+      "zh": "一字马下腰",
+      "en": "She performs a split with her torso arching backward into a deep backbend, her hands reaching back to the floor behind her, her legs extended in a full split, and her body demonstrating extraordinary combined flexibility.",
+      "zh_desc": "她劈着完整的横叉，上半身往后下腰拱到最深，两只手往身后够到地板上，两条腿在前后绷得笔直，这个叉加上下腰把柔韧拉到最极限，她的脸涨红，腰被拧得发酸，手在地板上撑得发颤，整个身体拧成一张反弓。"
+    },
+    "splits_chest": {
+      "zh": "一字马后仰",
+      "en": "She performs a front split with her torso leaning far back, her arms reaching gracefully overhead, her back arching, her chest opening to the sky, and her body curving into an elegant split-backbend combination.",
+      "zh_desc": "她劈着前竖叉，上半身大大地往后仰，双臂优雅地举过头顶，背往后拱开，胸口整个朝向天空，这个叉加后仰把她的背弯到极限，她的脸仰得发晕，胸口张开成一个深深的弧，大腿内侧的筋被拉到最疼，整个人仰得快要散架。"
+    },
+    "split_slide": {
+      "zh": "一字马滑步",
+      "en": "She slides smoothly into a full split across a polished floor, her legs gliding apart, her arms extended gracefully, her body low and elegant, and her movement fluid and controlled.",
+      "zh_desc": "她在抛光的地板上滑出一个完整的叉，两条腿在地面上滑着拉开，双臂优雅地展开，身体压得很低又很优雅，整个动作流畅得像在溜冰，她的脚在地板上滑出一道水痕，滑到最深的一瞬间双腿绷得笔直，她的脸涨红，手在地板上撑得发白。"
+    },
+    "wall_split": {
+      "zh": "贴墙一字马",
+      "en": "She practices against a wall with one leg extended vertically up the wall in a front split, her torso folding toward her front leg, her arms reaching, and her body opening gradually into a deep wall-assisted split.",
+      "zh_desc": "她背靠着墙练习前叉，一条腿贴着墙竖直地举到最高，上半身朝前腿的方向折下去，双臂伸着找平衡，这个贴墙叉把她的髋一点点打开，她的脸涨红，抬起来的腿在微微发颤，墙面上留下她手掌撑过的湿手印。"
+    },
+    "box_split": {
+      "zh": "箱子一字马",
+      "en": "She sits in a box split with her legs extended straight out to her sides at 180 degrees, her torso upright, her hands resting on her thighs, her spine tall, and her hips fully open in a seated side split.",
+      "zh_desc": "她坐在地上做箱式横叉，两条腿向两侧拉成180度，上半身立得端正，两只手搭在大腿上，脊柱挺得笔直，她的髋完全被打开，大腿内侧的筋被拉到最疼的位置，她的脸涨红，手在大腿上撑得发白，这个坐姿叉深得像要把胯撕开。"
+    },
+    "standing_side_split": {
+      "zh": "站立侧一字马",
+      "en": "She stands with one leg lifted high out to the side in a vertical side split, her hand grasping her raised ankle, her supporting leg straight, her torso upright, and her body demonstrating a stunning standing side split.",
+      "zh_desc": "她单腿站着，另一条腿笔直地向侧方举到最高，手牢牢攥住抬起来的那只脚踝，支撑腿站得笔直，上半身立得端正，这个站立侧叉把她的髋拉得又开又狠，抬起来的腿绷得又长又直，她的脸涨红，手臂在微微发颤，平衡被拉到极限。"
+    },
+    "dancer_split": {
+      "zh": "舞者一字马",
+      "en": "She balances on one leg with her other leg kicked high overhead, her torso arching slightly, her hand grasping her raised foot, and her body held in a dramatic one-legged standing split.",
+      "zh_desc": "她单腿稳稳站着，另一条腿高高地踢过头顶，上半身微微往后拱，手牢牢攥住抬起来的那只脚，这个单腿站立一字马美得吓人，抬起来的腿绷得又长又直，她的整个身体都在微微发颤，汗水顺着脖颈往下淌，这个叉稳得像钉在地上。"
+    },
+    "scorpion_split": {
+      "zh": "蝎子一字马",
+      "en": "She balances on her forearms in a scorpion pose with her legs splitting and curving over her head, her toes pointed, her back arched deeply, and her body forming a dramatic inverted split.",
+      "zh_desc": "她用手撑地倒立，两条腿从头顶往后弯过来劈开，脚尖绷得又尖又长，背往后深深拱下去，整个身体倒过来拧成一张蝎子弓，她的脸涨得通红，手臂撑得发颤，汗水从倒过来的脸往下滴，这个倒立蝎子叉把她的全身拧到极限。"
+    }
+  }
+}

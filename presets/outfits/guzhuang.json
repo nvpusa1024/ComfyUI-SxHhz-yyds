@@ -1,0 +1,53 @@
+{
+  "name": "古装类 GuZhuang",
+  "items": {
+    "gongting_huafu": {
+      "zh": "宫廷华服",
+      "en": "The woman wears a luxurious court dress adorned with ornate embroidery and a high collar, the fitted bodice defining her waist and lifting her chest while a long train sweeps behind her.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件宫廷华服，金线刺绣整个糊在她的身体上，高领整个勒在她的脖子上，紧身的罩衣整个勒在她的胯上，她的胸线被罩衣整个托起来，她的腿线被勾得又长又浪，拖尾随着她走路的节奏一下一下地甩，整个人又挺又浪。"
+    },
+    "xianv_jinzhuang": {
+      "zh": "侠女劲装",
+      "en": "The woman wears a warrior woman's tight outfit of leather and cloth that hugs her figure, emphasizing her waist, chest and leg lines with an agile, ready-for-action bearing.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件侠女劲装，皮革和布料整个裹着她的身体，紧得在她的皮肤上勒出一道道红印，她的胸线被劲装整个托起来，她的腿线被勾得又长又浪，整个行头又紧又浪。"
+    },
+    "gongnv_zhuang": {
+      "zh": "宫女装",
+      "en": "The woman wears a palace maid's dress in light fabric with a crossed collar that reveals her collarbones, the fitted skirt falling to her ankles in a gentle classical style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件宫女装，轻薄的布料整个糊在她的身体上，交领整个露出她的锁骨，紧身的长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被罩衣整个托起来，她的腿线被勾得又长又浪，整个人又挺又浪。"
+    },
+    "huanghou_fengpao": {
+      "zh": "皇后凤袍",
+      "en": "The woman wears an empress phoenix robe covered in golden embroidery with wide sleeves and a high collar, the robe fitted at the waist and lifting her chest with majestic presence.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件皇后凤袍，金色刺绣整个糊在她的身体上，宽大的袖子整个甩开，高领整个勒在她的脖子上，紧身的罩衣整个勒在她的胯上，她的胸线被罩衣整个托起来，她的腿线被勾得又长又浪，整个人又挺又浪。"
+    },
+    "shusheng_zhuang": {
+      "zh": "书生装",
+      "en": "The woman wears a scholar's loose white robe trimmed with blue, the crossed collar and flowing fabric letting her waist show faintly for a gentle, elegant look.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件书生装，宽大的白袍整个糊在她的身体上，蓝边整个勾着她的腰线，她的腰线从袍子里整个透出来，她的胸线被罩衣整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "jianghu_pifeng": {
+      "zh": "江湖披风",
+      "en": "The woman wears a martial arts cloak that flows in the wind over a tight outfit, the fitted layers emphasizing her waist and chest line with a heroic bearing.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件江湖披风，披风整个糊在她身上，里面是一件紧身的罩衣，她的胸线从披风下面整个透出来，她的腰线被勾得又细又长，披风随着她走路的节奏一下一下地飘，整个人又透又浪。"
+    }
+  }
+}

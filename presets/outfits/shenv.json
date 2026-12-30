@@ -1,0 +1,45 @@
+{
+  "name": "深V装 Deep V",
+  "items": {
+    "shenv_lianyiqun": {
+      "zh": "深V连衣裙",
+      "en": "The woman wears a deep V-neck dress whose plunging neckline reaches down to her waist; the dress hugs her curves closely, emphasizing her waist and the line of her chest, and the overall style is elegant.",
+      "top": 2,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件深V连衣裙，领子整个开到她的腰线上，紧身的剪裁整个托起她的腰线，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "shenv_shangyi": {
+      "zh": "深V上衣",
+      "en": "The woman wears a deep V-neck top with a plunging neckline; the top fits her figure closely to show off her waist, emphasizes the line of her chest, and carries a casual yet daring style.",
+      "top": 2,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件深V上衣，领子整个开到她的腰线上，紧身的剪裁整个托起她的腰线，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "shenv_wanli": {
+      "zh": "深V晚礼服",
+      "en": "The woman wears a deep V-neck evening gown with a neckline that plunges to her waist; the gown flows gracefully around her body, emphasizes her waist, highlights the line of her chest, and has a red-carpet style.",
+      "top": 2,
+      "bottom": 0,
+      "full": 2,
+      "zh_desc": "她套着一件深V晚礼服，领子整个开到她的腰线上，礼服整个糊在她的身体上，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "shenv_luoshou": {
+      "zh": "深V露肩装",
+      "en": "The woman wears a deep V-neck off-shoulder top that bares her shoulders and collarbones; the neckline plunges daringly, the top fits her figure, emphasizes her waist, and has a light summer style.",
+      "top": 2,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件深V露肩装，领子整个开到她的腰线上，她的肩线和锁骨整个露出来，紧身的剪裁整个托起她的腰线，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "shenv_gaokai": {
+      "zh": "深V高开衩裙",
+      "en": "The woman wears a deep V-neck dress with a high slit that opens up to her hip; the plunging neckline and the long slit both reveal her figure, the dress hugs her curves, emphasizes her waist, and carries a seductive style.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一件深V高开衩裙，领子整个开到她的腰线上，开衩整个从裙摆一路开到她的髋上，紧身的剪裁整个托起她的腰线，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

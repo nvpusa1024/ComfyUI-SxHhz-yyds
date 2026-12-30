@@ -1,0 +1,53 @@
+{
+  "name": "现代风 Modern",
+  "items": {
+    "bai_chenshan": {
+      "zh": "白衬衫",
+      "en": "A woman wears a crisp white shirt with the top buttons undone to show her collarbones, and the shirt is tucked into her pants with the sleeves rolled up; the clean silhouette emphasizes her waist with a polished office style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件白衬衫，领口整个敞着，把她的锁骨和胸线整个露出来，衬衫整个塞进裤腰里，袖子整个翻起来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "xiu_shen_lianyiqun": {
+      "zh": "修身连衣裙",
+      "en": "A woman wears a bodycon dress that hugs her curves and falls to knee length, and the close-fitting design emphasizes her waist and chest line with an elegant modern style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件修身连衣裙，整个裹着她的曲线，裙摆整个卡在膝盖上，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "niuzaiduan_ku": {
+      "zh": "牛仔短裤+T恤",
+      "en": "A woman wears a fitted t-shirt with denim shorts, and the t-shirt shows off her waist while the shorts end at mid-thigh; the casual summer look emphasizes the lines of her legs.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一件牛仔短裤和一件T恤，T恤整个把她的腰线勒得又细又长，短裤整个卡在大腿中间，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    },
+    "xizhuang_taozhuang": {
+      "zh": "西装套装",
+      "en": "A woman wears a tailored blazer and skirt suit with the blazer left open to show her blouse, and the pencil skirt falls to the knee; the structured fit emphasizes her waist with a professional style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套西装套装，西装外套整个敞着，把里面的罩衫整个露出来，铅笔裙整个卡在膝盖上，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "zhenzhi_shan": {
+      "zh": "针织衫+短裙",
+      "en": "A woman wears a fitted knit sweater paired with a short skirt, and the sweater reveals her waist and chest line while the skirt ends at mid-thigh; the cozy look emphasizes the lines of her legs.",
+      "top": 1,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一件针织衫和一条短裙，针织衫整个把她的腰线和胸线勒出来，短裙整个卡在大腿中间，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    },
+    "yundong_zhuang": {
+      "zh": "运动装",
+      "en": "A woman wears a sports bra with leggings, and the sports bra leaves her belly and shoulders bare while the leggings hug her legs; the athletic outfit emphasizes her waist.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件运动装，运动Bra和紧身裤，运动Bra把她的肚子和肩线整个露出来，紧身裤整个勒在她的腿线上，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

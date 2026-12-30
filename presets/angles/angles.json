@@ -1,0 +1,270 @@
+{
+  "name": "拍摄角度 Camera Angle",
+  "items": {
+    "eye_level": {
+      "zh": "平视",
+      "en": "The camera is at eye level with the subject, creating a neutral and natural perspective.",
+      "zh_desc": "镜头跟她的眼睛平着，平平地对着她的脸，能清楚看见她眯着的眼睛、抿着的嘴唇、脖颈上滑下去的汗珠，整个画面又正又直，她的眼神又媚又野，看得人脖子发烫。"
+    },
+    "high_angle": {
+      "zh": "俯拍",
+      "en": "The camera looks down from a high angle above the subject, making her appear smaller and emphasizing the view from above.",
+      "zh_desc": "镜头从高处往下压着拍，她的整个身体被镜头压成一张摊开的画，能看到她仰着的脸、敞开的锁骨、肩线上滑下去的汗珠，她整个人被俯拍得又小又软，看得人忍不住想伸手下去捏。"
+    },
+    "low_angle": {
+      "zh": "仰拍",
+      "en": "The camera looks up from a low angle, making the subject appear taller, more dominant, and imposing.",
+      "zh_desc": "镜头从地面仰着往上拍，她的整个身体被镜头顶得又高又压人，能看到她抬着的下巴、挺着的胸线、锁骨上挂着的汗珠，她整个人被仰拍得又高又野，看得人脖子发酸。"
+    },
+    "bird_eye": {
+      "zh": "鸟瞰视角",
+      "en": "The camera hovers directly overhead in a bird's-eye view, looking straight down at the scene.",
+      "zh_desc": "镜头直接从头顶往下俯拍，她的整个身体被拍成一张摊在地板上的画，能看到她散开的四肢、颈上滑下去的汗珠、身下被揉皱的床单，她的整个身体被鸟瞰得一览无余。"
+    },
+    "worm_eye": {
+      "zh": "贴地视角",
+      "en": "The camera is placed near the ground looking upward, an extreme low-angle worm's-eye view.",
+      "zh_desc": "镜头贴在地板上往天上拍，她的整个身体被镜头从下往上撑得又高又大，能看到她裙摆下面晃开的腿线、肩线、锁骨上挂着的汗珠，她整个人被贴地拍得像个顶天立地的浪人。"
+    },
+    "overhead": {
+      "zh": "正上方俯视",
+      "en": "The camera is positioned directly above the subject, capturing a top-down overhead view.",
+      "zh_desc": "镜头正正地悬在她头顶往下俯拍，她的整个身体被拍成一张摊开的画，能看到她散开的四肢、颈上滑下去的汗珠、身下被揉皱的床单，她的整个身体被正上方俯拍得一览无余。"
+    },
+    "top_down_45": {
+      "zh": "斜上方45度俯拍",
+      "en": "The camera is positioned above at roughly a 45-degree angle, capturing a three-quarter overhead view.",
+      "zh_desc": "镜头从斜上方45度往下俯拍，她的整个身体被拍成一张斜开的画，能看到她摊开的四肢、敞开的锁骨、肩线上滑下去的汗珠，她的整个身体被斜俯拍得又斜又透。"
+    },
+    "front": {
+      "zh": "正面",
+      "en": "The camera faces the subject directly from the front in a straight-on view.",
+      "zh_desc": "镜头正正地对着她的脸和胸线，平平地拍着她的正面，能清楚看见她眯着的眼睛、抿着的嘴唇、挺起的胸线、锁骨上挂着的汗珠，她的整个正面被镜头拍得又正又浪。"
+    },
+    "side": {
+      "zh": "侧面",
+      "en": "The camera captures the subject from a pure side profile view.",
+      "zh_desc": "镜头从侧面平平地对着她的身体，能清楚看见她挺起的胸线、翘起的臀线、腿线上滑下去的汗珠，她的整个侧面被镜头拍得又长又浪，一条线勾到底。"
+    },
+    "back": {
+      "zh": "背面",
+      "en": "The camera captures the subject from behind, showing the back of her body.",
+      "zh_desc": "镜头从她身后平平地对着她的背，能清楚看见她挺起的肩线、翘起的臀线、背线上滑下去的汗珠，她的整个背面被镜头拍得又挺又浪，一条线勾到底。"
+    },
+    "three_quarter_front": {
+      "zh": "四分之三正面",
+      "en": "The camera captures the subject from a three-quarter front angle, slightly off to the side.",
+      "zh_desc": "镜头从四分之三正面斜着对着她的脸和胸线，能清楚看见她眯着的眼睛、挺起的胸线、锁骨上挂着的汗珠，她的整个正面被镜头斜着拍得又正又浪。"
+    },
+    "three_quarter_back": {
+      "zh": "四分之三背面",
+      "en": "The camera captures the subject from a three-quarter back angle, mostly from behind but slightly turned.",
+      "zh_desc": "镜头从四分之三背面斜着对着她的背和臀线，能清楚看见她挺起的肩线、翘起的臀线、背线上滑下去的汗珠，她的整个背面被镜头斜着拍得又挺又浪。"
+    },
+    "over_shoulder": {
+      "zh": "过肩视角",
+      "en": "The camera shoots over the subject's shoulder, creating an intimate over-the-shoulder perspective.",
+      "zh_desc": "镜头从她的肩头后面斜着往前拍，能清楚看见她肩线上滑下去的汗珠、锁骨上挂着的水珠、她身前被拍进去的画面，整个画面又亲又野，像有人贴在她肩头后面偷看。"
+    },
+    "first_person": {
+      "zh": "第一人称视角",
+      "en": "The camera adopts a first-person point-of-view perspective, as if looking through the subject's own eyes.",
+      "zh_desc": "镜头直接用她的眼睛往前拍，拍到的每一片都是她正在看的东西，能清楚看见她正在盯的那片胸线、那片腿线、那滴滑下去的汗珠，整个画面又亲又野，像有人贴在她眼睛里偷看。"
+    },
+    "pov": {
+      "zh": "主观视角",
+      "en": "The scene is rendered from the subject's personal point of view, feeling immersive and personal.",
+      "zh_desc": "镜头直接用她的视角往前拍，拍到的每一片都是她正在经历的东西，能清楚看见她正在贴近的那片皮肤、那滴滑下去的汗珠、那缕缠上来的发丝，整个画面又亲又野，像有人钻进她脑袋里偷看。"
+    },
+    "under_skirt": {
+      "zh": "裙底视角",
+      "en": "The camera angle looks up from below the hem of the skirt, capturing an upward view from underneath.",
+      "zh_desc": "镜头从裙摆下面往上看，能清楚看见裙子里面晃开的腿线、裙摆下面勒出来的红印、那片被撑起来的薄纱，整个画面又撩又野，看得人脖子发烫。"
+    },
+    "voyeur": {
+      "zh": "偷窥视角",
+      "en": "The camera adopts a hidden voyeuristic angle, peeking at the subject from an unseen position.",
+      "zh_desc": "镜头从暗处偷着拍，能清楚看见她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面又偷又野，像有人躲在暗处一直盯着她看。"
+    },
+    "peeking": {
+      "zh": "窥视视角",
+      "en": "The camera peeks from behind a corner or object, giving a surreptitious viewing angle.",
+      "zh_desc": "镜头从墙角后面斜着偷拍，能清楚看见她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面又偷又野，像有人躲在墙角后面一直盯着她看。"
+    },
+    "doorway_view": {
+      "zh": "门口视角",
+      "en": "The camera is positioned at a doorway, viewing the subject from the threshold.",
+      "zh_desc": "镜头卡在门口往里拍，能清楚看见她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面又偷又野，像有人扒着门框往里看。"
+    },
+    "window_view": {
+      "zh": "窗外视角",
+      "en": "The camera views the subject from outside a window, looking in through the glass.",
+      "zh_desc": "镜头从窗外往里拍，能清楚看见她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面又偷又野，像有人趴在玻璃外面往里看。"
+    },
+    "mirror_view": {
+      "zh": "镜中视角",
+      "en": "The camera captures the subject's reflection in a mirror, showing her image through the glass.",
+      "zh_desc": "镜头对着镜子拍，能清楚看见镜子里她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面又偷又野，像有人躲在镜子后面一直盯着她看。"
+    },
+    "close_up": {
+      "zh": "特写",
+      "en": "The camera moves in for a close-up shot, filling the frame with the subject's details.",
+      "zh_desc": "镜头凑到跟前，能清楚看见她睫毛上挂着的水珠、嘴角滑下去的唾液、脖颈上滑下去的汗珠，她的整张脸被特写得又湿又媚，看得人脖子发烫。"
+    },
+    "extreme_close_up": {
+      "zh": "大特写",
+      "en": "The camera takes an extreme close-up, focusing on a single detail such as the face or eyes.",
+      "zh_desc": "镜头凑到极近，只对着她的一小片细节，能清楚看见她睫毛上一颗水珠、嘴角一道唾液、锁骨上滑下去的汗珠，她的这一小片被大特写得又湿又媚，看得人脖子发烫。"
+    },
+    "long_shot": {
+      "zh": "远景",
+      "en": "The camera is far away, capturing a long shot of the subject within her surroundings.",
+      "zh_desc": "镜头远远地对着她，她整个被拍成环境里的一小片，能清楚看见她挺起的胸线、滑下去的汗珠、身下被揉皱的床单，她的整个身体被远景拍得又小又浪。"
+    },
+    "extreme_long_shot": {
+      "zh": "超远景",
+      "en": "The camera is at a great distance, showing the subject as a tiny figure in a vast landscape.",
+      "zh_desc": "镜头远远地对着她，她整个被拍成巨大环境里的一小片，能清楚看见她挺起的胸线、滑下去的汗珠、身下被揉皱的床单，她的整个身体被超远景拍得又小又浪。"
+    },
+    "medium_shot": {
+      "zh": "中景",
+      "en": "The camera captures a medium shot, framing the subject from the waist up.",
+      "zh_desc": "镜头从腰上平平地对着她的上半身，能清楚看见她挺起的胸线、锁骨上挂着的汗珠、腰线上勒出来的红印，她的整个上半身被中景拍得又紧又浪。"
+    },
+    "medium_close": {
+      "zh": "中近景",
+      "en": "The camera frames a medium close-up, from the chest up, balancing detail and context.",
+      "zh_desc": "镜头从胸上平平地对着她的上半身，能清楚看见她挺起的胸线、锁骨上挂着的汗珠、颈线上滑下去的汗珠，她的整个上半身被中近景拍得又紧又浪。"
+    },
+    "full_body": {
+      "zh": "全身",
+      "en": "The camera captures the subject's entire body from head to toe.",
+      "zh_desc": "镜头从她头顶拍到脚底，整个身体被完整拍进来，能清楚看见她挺起的胸线、翘起的臀线、腿线上滑下去的汗珠，她的整个身体被全身拍得又长又浪。"
+    },
+    "wide_angle": {
+      "zh": "广角",
+      "en": "The camera uses a wide-angle lens, expanding the field of view and exaggerating perspective.",
+      "zh_desc": "镜头用广角拍，整个画面被撑得又宽又野，能清楚看见她挺起的胸线、腿线上滑下去的汗珠、她被撑得变形的身体线条，整个画面被广角拍得又宽又浪。"
+    },
+    "ultra_wide": {
+      "zh": "超广角",
+      "en": "The camera uses an ultra-wide-angle lens, creating a dramatic expanded view with curved edges.",
+      "zh_desc": "镜头用超广角拍，整个画面被撑得又宽又弯，能清楚看见她挺起的胸线、腿线上滑下去的汗珠、她被撑得变形的身体线条，整个画面被超广角拍得又宽又野。"
+    },
+    "telephoto": {
+      "zh": "长焦",
+      "en": "The camera uses a telephoto lens, compressing the distance and blurring the background.",
+      "zh_desc": "镜头用长焦拍，背景整个被压扁糊掉，能清楚看见她挺起的胸线、腿线上滑下去的汗珠、那片被长焦压出来的身体线条，整个画面被长焦拍得又紧又浪。"
+    },
+    "macro": {
+      "zh": "微距",
+      "en": "The camera uses a macro lens, capturing extreme detail at very close range.",
+      "zh_desc": "镜头用微距凑到极近，能清楚看见她皮肤上滑下去的汗珠、锁骨上一道红印、那片被微距拍出来的细小纹路，她的这一小片被微距拍得又湿又媚。"
+    },
+    "fisheye": {
+      "zh": "鱼眼镜头",
+      "en": "The camera uses a fisheye lens, producing a heavily distorted circular wide view.",
+      "zh_desc": "镜头用鱼眼拍，整个画面被撑成一个圆，能清楚看见她挺起的胸线、腿线上滑下去的汗珠、她被撑得变形的身体线条，整个画面被鱼眼拍得又圆又野。"
+    },
+    "dutch_angle": {
+      "zh": "荷兰角",
+      "en": "The camera is tilted at a Dutch angle, making the horizon diagonal and adding tension.",
+      "zh_desc": "镜头斜着往一边歪，整个画面被拧成一道斜线，能清楚看见她挺起的胸线、腿线上滑下去的汗珠、她被拧得变形的身体线条，整个画面被荷兰角拍得又斜又野。"
+    },
+    "tilted_up": {
+      "zh": "上仰",
+      "en": "The camera tilts upward, looking up at the subject from below.",
+      "zh_desc": "镜头从下往上仰着拍，她的整个身体被镜头顶得又高又压人，能清楚看见她挺起的胸线、锁骨上挂着的汗珠、她被仰拍得变形的身体线条，整个画面被仰拍得又高又浪。"
+    },
+    "tilted_down": {
+      "zh": "下俯",
+      "en": "The camera tilts downward, looking down at the subject from above.",
+      "zh_desc": "镜头从上往下俯着拍，她的整个身体被镜头压得又小又软，能清楚看见她挺起的胸线、锁骨上挂着的汗珠、她被俯拍得变形的身体线条，整个画面被俯拍得又小又浪。"
+    },
+    "side_upper": {
+      "zh": "侧上方",
+      "en": "The camera is positioned to the side and above the subject, combining side and high angles.",
+      "zh_desc": "镜头从侧上方斜着往下拍，能清楚看见她挺起的胸线、锁骨上挂着的汗珠、肩线上滑下去的汗珠，她的整个侧面被侧上方拍得又高又浪。"
+    },
+    "side_lower": {
+      "zh": "侧下方",
+      "en": "The camera is positioned to the side and below the subject, combining side and low angles.",
+      "zh_desc": "镜头从侧下方斜着往上拍，能清楚看见她挺起的胸线、锁骨上挂着的汗珠、腿线上滑下去的汗珠，她的整个侧面被侧下方拍得又低又浪。"
+    },
+    "behind_side": {
+      "zh": "后侧面",
+      "en": "The camera is positioned behind and to one side, capturing an angled view of the subject's back.",
+      "zh_desc": "镜头从她身后侧方斜着拍，能清楚看见她挺起的肩线、翘起的臀线、背线上滑下去的汗珠，她的整个背面被侧后方拍得又挺又浪。"
+    },
+    "hip_level": {
+      "zh": "臀部平齐视角",
+      "en": "The camera is positioned at hip height, level with the subject's hips.",
+      "zh_desc": "镜头跟她的屁股平着，平平地对着她的臀线，能清楚看见她翘起的臀线、臀缝上滑下去的汗珠、腰线上勒出来的红印，她的整个屁股被拍得又翘又浪。"
+    },
+    "leg_level": {
+      "zh": "腿部平齐视角",
+      "en": "The camera is positioned at leg height, viewing the subject from the level of her legs.",
+      "zh_desc": "镜头跟她的腿平着，平平地对着她的腿线，能清楚看见她挺起的腿线、腿缝上滑下去的汗珠、裙摆下面晃开的皮肤，她的整个腿线被拍得又长又浪。"
+    },
+    "ground_level": {
+      "zh": "地面平齐视角",
+      "en": "The camera sits at ground level, looking at the subject from the floor.",
+      "zh_desc": "镜头贴在地板上平平地对着她，能清楚看见她裙摆下面晃开的腿线、脚背上滑下去的汗珠、她脚底下被揉皱的床单，她的整个身体被贴地拍得又低又浪。"
+    },
+    "ceiling_view": {
+      "zh": "天花板视角",
+      "en": "The camera looks down from near the ceiling, capturing a top-down view of the room.",
+      "zh_desc": "镜头从天花板往下俯拍，她的整个身体被拍成一张摊在地板上的画，能清楚看见她散开的四肢、颈上滑下去的汗珠、她身下被揉皱的床单，她的整个身体被天花板俯拍得一览无余。"
+    },
+    "underwater": {
+      "zh": "水下视角",
+      "en": "The camera captures the scene from underwater, with light filtering through the water surface.",
+      "zh_desc": "镜头在水底下往上拍，水光整个糊在镜头上，能清楚看见她在水底下晃开的腿线、裙摆在水里散开的样子、她颈上滑下去的汗珠，她的整个身体被水拍得又透又浪。"
+    },
+    "aerial_drone": {
+      "zh": "无人机航拍",
+      "en": "The camera captures the scene from a drone flying high above, an aerial drone shot.",
+      "zh_desc": "镜头从无人机上往下俯拍，她的整个身体被拍成一张摊在大地上的画，能清楚看见她散开的四肢、颈上滑下去的汗珠、她身下被揉皱的床单，她的整个身体被航拍得一览无余。"
+    },
+    "cctv": {
+      "zh": "监控视角",
+      "en": "The camera adopts a surveillance camera view, grainy and fixed like a CCTV feed.",
+      "zh_desc": "镜头用监控的画质拍，整个画面糊着一层颗粒，能清楚看见她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面被监控拍得又糊又野。"
+    },
+    "bystander": {
+      "zh": "路人视角",
+      "en": "The camera captures the scene from the perspective of a passing bystander.",
+      "zh_desc": "镜头用路人的视角拍，能清楚看见她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面被路人拍得又偷又野。"
+    },
+    "corner_view": {
+      "zh": "角落窥视",
+      "en": "The camera peeks from a corner, capturing the subject from a hidden corner angle.",
+      "zh_desc": "镜头从角落斜着偷拍，能清楚看见她没防备时挺起的胸线、滑下去的汗珠、那片没遮住的腿线，整个画面被角落拍得又偷又野。"
+    },
+    "through_legs": {
+      "zh": "腿间视角",
+      "en": "The camera looks between the subject's legs, an intimate low-angle view from beneath.",
+      "zh_desc": "镜头从她两条腿中间往外拍，能清楚看见她挺起的胸线、腿缝上滑下去的汗珠、那片被腿间夹出来的身体线条，她的整个身体被腿间拍得又透又浪。"
+    },
+    "side_lying": {
+      "zh": "侧卧平视",
+      "en": "The camera is at the same level as the lying subject, capturing a side-on lying view.",
+      "zh_desc": "镜头跟她躺着的身体平着，平平地对着她的侧面，能清楚看见她挺起的胸线、锁骨上挂着的汗珠、她身下被揉皱的床单，她的整个身体被侧卧平视拍得又平又浪。"
+    },
+    "top_lying": {
+      "zh": "躺姿俯视",
+      "en": "The camera looks down at the subject who is lying down, a top-down recumbent view.",
+      "zh_desc": "镜头从她躺着的身体上方往下俯拍，她的整个身体被拍成一张摊开的画，能清楚看见她散开的四肢、颈上滑下去的汗珠、她身下被揉皱的床单，她的整个身体被躺姿俯拍得一览无余。"
+    },
+    "behind_shoulder_high": {
+      "zh": "背后高角度",
+      "en": "The camera is behind and above the subject, capturing her back from a high angle.",
+      "zh_desc": "镜头从她肩头后面高处斜着往下拍，能清楚看见她肩线上滑下去的汗珠、她身后被拍进去的画面，整个画面又亲又野，像有人贴在她肩头后面偷看。"
+    },
+    "profile_back": {
+      "zh": "背面侧转",
+      "en": "The camera captures the subject's back with her head turned slightly to the side.",
+      "zh_desc": "镜头从她身后平平地对着她的背，她的头整个侧转过来，能清楚看见她挺起的肩线、翘起的臀线、她侧过来的那张脸，她的整个背面被拍得又挺又浪。"
+    }
+  }
+}

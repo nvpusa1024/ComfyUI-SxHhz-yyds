@@ -1,0 +1,220 @@
+{
+  "name": "舞蹈姿势 Dance",
+  "items": {
+    "ballet_first": {
+      "zh": "芭蕾一位",
+      "en": "She stands in ballet first position with her heels together and her toes turned outward, her arms curved gracefully in front of her body, her spine elongated, her shoulders relaxed, and her posture elegant and poised like a classical ballerina.",
+      "zh_desc": "她踩着足尖站在芭蕾一位上，脚跟紧紧并拢，脚尖绷得又尖又长往外翻，双臂在身前弯成两道柔软的弧，腰背拉得笔直又修长，整个身段又挺又骚，裙摆贴在屁股上，每一次转体都把胯扭得又软又浪，汗顺着腰往下淌。"
+    },
+    "ballet_fifth": {
+      "zh": "芭蕾五位",
+      "en": "She stands in ballet fifth position with her feet crossed so that the heel of one foot touches the toe of the other, her arms curved overhead in a graceful arc, her body tall, and her entire posture radiating classical ballet elegance.",
+      "zh_desc": "她站在芭蕾五位上，一只脚的脚跟死死抵着另一只脚的脚尖，两条腿在胯下交叉绞紧，脚尖绷得又尖又长，双臂在头顶弯成一道大弧，整个身体绷得又高又直，大腿内侧的筋被拧得发疼，她的脸微微发晕，汗顺着脖颈往下淌。"
+    },
+    "arabesque_ballet": {
+      "zh": "芭蕾阿拉贝斯克",
+      "en": "She balances in a ballet arabesque on one leg, her torso lifted and turned slightly, her back leg extended long behind her, her arms opening gracefully, her toes pointed, and her body forming a beautiful sweeping line of classical elegance.",
+      "zh_desc": "她单腿立着，重心全砸在一只脚上，另一条腿笔直地往身后拉到最高，脚尖绷得又尖又长，上身拧着往前探，双臂大大地展开，后腿的筋被拉得又疼又爽，她的脸微微发晕，整个身体拧成一道又长又浪的弧线，汗顺着腰往下淌。"
+    },
+    "attitude": {
+      "zh": "芭蕾阿提久",
+      "en": "She balances in an attitude position with one leg bent and lifted behind her, her knee higher than her foot, her arms curving gracefully, her torso tilted elegantly forward, and her body held in a classic ballet pose of strength and poise.",
+      "zh_desc": "她单腿站着，另一条腿往后弯曲抬起来，膝盖高过脚尖，脚尖绷得又尖又长，双臂弯成两道柔软的弧，上身往前倾斜，重心全压在一只脚上，她的脸微微发晕，被抬起来的那条腿绷得发颤，整个身段又挺又浪，裙摆贴在屁股上晃。"
+    },
+    "grand_battement": {
+      "zh": "大踢腿",
+      "en": "She performs a grand battement, kicking her leg high into the air with her toes pointed and her leg straight, her torso remaining upright and controlled, her arms held gracefully, and her body demonstrating the explosive control of classical ballet.",
+      "zh_desc": "她猛地一记大踢腿，整条腿笔直地甩到最高，脚尖绷得又尖又长，上半身压得稳稳的纹丝不乱，手臂张开撑着平衡，整个踢腿又爆又狠，抬起来的那条腿绷得发颤，裙摆被甩得飞起来，她的脸涨得通红，汗顺着脖颈往下淌。"
+    },
+    "develope": {
+      "zh": "芭蕾延伸腿",
+      "en": "She performs a développé, slowly extending her bent leg upward until it is fully straight in the air, her toes pointed, her standing leg strong, her arms flowing gracefully, and her movement smooth and controlled like liquid.",
+      "zh_desc": "她弯着一条腿，不紧不慢地往上方一点点伸直，脚尖绷得又尖又长，支撑腿站得又稳又沉，双臂像水一样地流动，整个动作又柔又慢，抬起来的那条腿从弯到直被拉得又疼又爽，她的脸微微发晕，裙摆贴着腿晃。"
+    },
+    "pirouette": {
+      "zh": "芭蕾旋转",
+      "en": "She performs a pirouette, spinning on one leg with her other leg bent at the knee, her toes pointed, her arms held in a rounded position, her gaze spotting, and her body rotating with perfect balance and control.",
+      "zh_desc": "她单腿转圈，另一条腿在身前弯起来，脚尖绷得又尖又长，双臂收在身前，眼睛跟着旋转点死死盯住，整个身体转得又快又稳，裙摆在离心力里转开，她的脸微微发晕，每转一圈胯就被拧得更浪，汗顺着脖颈往下甩。"
+    },
+    "fouette": {
+      "zh": "芭蕾挥鞭转",
+      "en": "She performs a series of fouetté turns, whipping her leg out to the side and snapping it back in while spinning repeatedly on one leg, her arms moving gracefully, and her body rotating with dazzling speed and precision.",
+      "zh_desc": "她连续做挥鞭转，一条腿猛地甩出去再猛地抽回来，借着鞭打的劲儿单腿不停地转，转一圈甩一鞭，手臂跟着一张一合，她的脸涨得通红，被甩出去的那条腿绷得发颤，裙摆在身体周围转出一团影子，汗顺着脸往下淌。"
+    },
+    "pas_de_chat": {
+      "zh": "猫步跳",
+      "en": "She performs a pas de chat, leaping sideways with both legs bending and lifting in sequence like a cat's graceful jump, her arms curving, her toes pointed, and her landing soft and silent.",
+      "zh_desc": "她侧身一记猫步跳，两条腿像猫一样前后弯起来依次提起来，脚尖绷得又尖又长，双臂弯着，落地轻得没有声音，整个跳跃又弹又软，抬起来的腿绷得发颤，她的脸微微发晕，裙摆被甩得飞起来又落下去。"
+    },
+    "grand_jete": {
+      "zh": "大跳",
+      "en": "She performs a grand jeté, leaping across the floor with her legs splitting into a full front split in mid-air, her arms extended gracefully, her toes pointed, and her body soaring through the air like a bird in flight.",
+      "zh_desc": "她一记大跳横穿整个地板，两条腿在半空里劈成完整的前一字马，脚尖绷得又尖又长，双臂大大地展开，整个人像鸟一样飞过去，跳叉在半空里拉得又开又狠，她的脸涨得通红，落地前的一瞬间双腿还在发颤，裙摆在半空里飞成一团。"
+    },
+    "sissonne": {
+      "zh": "西松跳",
+      "en": "She performs a sissonne, jumping from both feet and landing on one, her legs extending gracefully, her arms lifting, her toes pointed, and her body moving with the light springy quality of classical ballet.",
+      "zh_desc": "她从两脚起跳，落地时收在一只脚上，另一条腿在空中笔直地甩出去，脚尖绷得又尖又长，双臂抬着，整个跳跃又轻又弹，落地的那只脚稳稳地吃住重量，被甩出去的那条腿绷得发颤，她的脸微微发晕，裙摆晃出一团影子。"
+    },
+    "ballet_releve": {
+      "zh": "芭蕾立脚尖",
+      "en": "She balances on pointe in a graceful relevé, rising onto the tips of her toes, her arms extended elegantly, her body tall and lifted, and her posture demonstrating the ethereal quality of classical ballet on pointe.",
+      "zh_desc": "她踩着足尖立起来，脚跟整个提离地面，脚尖绷得又尖又长，双臂优雅地展开，整个身体被足尖撑得又高又挺，足尖鞋把她的脚趾整个包住，她的脸微微发晕，每立一秒脚背的筋就疼一秒，裙摆贴在腿边轻轻晃。"
+    },
+    "tango": {
+      "zh": "探戈",
+      "en": "She dances a passionate tango with sharp staccato steps, her body arched dramatically back over her partner's arm, her leg extended in a dramatic kick, her gaze intense and smoldering, and her movements filled with fire and control.",
+      "zh_desc": "她跳着又狠又浪的探戈，脚步一顿一顿地卡着拍子，整个上身猛地往后倒挂在男伴的臂弯上，一条腿甩出一个大踢腿，她的眼神又烫又直，每一个动作都带着火，裙摆被甩得飞起来，汗顺着腰往下淌，整个身段又骚又烈。"
+    },
+    "tango_dip": {
+      "zh": "探戈下腰",
+      "en": "She is dipped dramatically backward in a tango move with her body arched deeply over her partner's arm, one leg extended elegantly, her head tilted back, her gaze intense, and her posture oozing passion and drama.",
+      "zh_desc": "她被男伴的臂弯猛地往后下腰，整个背弯成一道深弧，头仰着，一条腿笔直地伸出去，脚尖绷得又尖又长，她的眼神又烫又直，后脑勺快贴近地面，整个下腰把她的腰拧到极限，裙摆滑到胯上，她的脸涨得通红，汗顺着脖颈往下淌。"
+    },
+    "waltz": {
+      "zh": "华尔兹",
+      "en": "She glides gracefully in a waltz with her body swaying in a smooth three-count rhythm, her arms held in a ballroom frame, her skirt swirling around her, her gaze soft and romantic, and her movements flowing and elegant.",
+      "zh_desc": "她踩着三步一个圆滑地滑，整个身体跟着节拍一摇一摆，裙摆在她腿上转出一团影子，她的手臂搭着舞伴的肩，眼神又软又媚，每一个旋转都把胯扭得又浪又骚，她的裙摆被甩开，汗顺着腰往下淌，整个人像在裙子里泡着水。"
+    },
+    "foxtrot": {
+      "zh": "狐步舞",
+      "en": "She dances a smooth foxtrot with long gliding steps across the floor, her body held upright in a ballroom frame, her movements fluid and continuous, her gown flowing, and her posture polished and sophisticated.",
+      "zh_desc": "她踩着长滑步又稳又飘地横穿地板，整个身体立得又正又挺，舞伴的手臂架在肩上，她的长裙随着每一步滑开又合上，裙摆贴着腿晃，她的眼神又冷又媚，每一步都滑得又稳又骚，汗顺着脖颈往下淌。"
+    },
+    "cha_cha": {
+      "zh": "恰恰舞",
+      "en": "She dances the cha-cha with sharp hip movements and quick staccato steps, her arms moving energetically, her body swaying with Latin rhythm, her smile bright, and her movements crisp and infectious.",
+      "zh_desc": "她跳着恰恰，胯一下一下地弹，脚步又急又脆地卡着拍子，手臂跟着节奏一甩一甩，她的胯扭得又浪又骚，嘴角扬起一个又甜又辣的弧度，裙摆在胯上甩出一团影子，她的脸微微发红，汗顺着腰往下淌，整个身体在跳里又弹又媚。"
+    },
+    "rumba": {
+      "zh": "伦巴",
+      "en": "She dances a slow sensual rumba with deliberate hip movements, her body undulating to the Latin rhythm, her arms extending and retracting gracefully, her gaze sultry, and her movements telling a story of love and longing.",
+      "zh_desc": "她跳着又慢又浪的伦巴，胯一下一下地推着拍子，整个身体像水一样地起伏，手臂一张一合地伸出去又收回来，她的眼神又湿又烫，每一个推胯都把胯骨顶得又浪又骚，裙摆贴着腿晃，她的脸微微发红，汗顺着脖颈往下淌。"
+    },
+    "samba": {
+      "zh": "桑巴",
+      "en": "She dances the samba with bouncy rhythmic steps and swirling hips, her arms moving energetically, her body bouncing to the fast Brazilian beat, her costume shimmering, and her movements joyful and explosive.",
+      "zh_desc": "她跳着桑巴，脚下一下一下地弹，胯在快速的重拍里甩来甩去，手臂有劲地张合，她的整套行头在灯下闪，胯扭得又浪又骚，嘴角又甜又辣，每一个弹跳都把她的臀弹得又圆又晃，她的脸微微发红，汗顺着腰往下淌。"
+    },
+    "salsa": {
+      "zh": "萨尔萨",
+      "en": "She dances salsa with quick stepping footwork and rapid hip rotations, her body moving to the driving Latin beat, her arms held in a dance frame, her skirt flaring, and her movements fiery and rhythmic.",
+      "zh_desc": "她跳着萨尔萨，脚下又急又脆地倒着步，胯在每一步里甩一下，手臂有劲地甩，她的眼神又烫又辣，胯扭得又浪又骚，裙摆在胯上甩出一团影子，她的脸微微发红，汗顺着腰往下淌，整个身段又爆又媚。"
+    },
+    "flamenco": {
+      "zh": "弗拉明戈",
+      "en": "She dances flamenco with fierce stamping footwork and dramatic arm movements, her body arching proudly, her ruffled dress swirling, her hands articulating with precision, her gaze intense, and her movements full of fire and passion.",
+      "zh_desc": "她跳着弗拉明戈，脚下重重地跺地，脚跟砸出一声声脆响，整个上身猛地往后仰，手臂猛地甩出去，她的眼神又烈又狠，裙摆被甩得飞起来，她的脸涨得通红，汗顺着脖颈往下淌，每一个跺脚都把地板震得发麻。"
+    },
+    "hiphop": {
+      "zh": "街舞",
+      "en": "She dances hip-hop with sharp popping and locking movements, her body isolating to the beat, her knees bouncing, her arms swinging with attitude, her gaze confident, and her movements filled with urban energy and style.",
+      "zh_desc": "她跳着街舞，整个身体一层一层地甩，从脖颈甩到肩膀再甩到胯，每一步都卡着重拍，她的眼神又野又浪，胯甩得又狠又骚，手臂甩出一串残影，她的脸微微发红，汗顺着脖颈往下淌，整个身体在拍子里又抖又媚。"
+    },
+    "breakdance": {
+      "zh": "霹雳舞",
+      "en": "She performs breakdancing with dynamic floor moves, spinning on her back, freezing in a pose, and popping to the beat, her body moving with explosive power and acrobatic flair on the dance floor.",
+      "zh_desc": "她跳着霹雳舞，倒立、旋转、甩腿轮番上阵，整个身体在地上翻来翻去，脚尖绷得又尖又长，她的手撑得发白，旋转的时候裙摆甩得飞起来，她的脸涨得通红，汗顺着脸往下淌，每一个地板动作都把她的身体拧到极限。"
+    },
+    "jazz": {
+      "zh": "爵士舞",
+      "en": "She dances jazz with sharp turns and high kicks, her body moving with dynamic energy, her arms slicing through the air, her hips swiveling, and her movements sharp, sassy, and full of showbiz flair.",
+      "zh_desc": "她跳着爵士舞，每一个动作又卡点又带钩子，整个身体像弹簧一样地弹，她的眼神又媚又野，胯扭得又浪又骚，手臂甩出一串残影，她的脸微微发红，汗顺着腰往下淌，整个身段又浪又弹。"
+    },
+    "jazz_hands": {
+      "zh": "爵士手势",
+      "en": "She strikes a jazz dance pose with her fingers splayed wide in jazz hands, one leg kicked out to the side, her body leaning with attitude, her smile bright, and her pose full of classic musical theater energy.",
+      "zh_desc": "她的双手在身前画出又软又钩的手势，指尖一下一下地翻，手腕一抖一抖地甩，整个手线又长又浪，她的眼神又媚又野，指尖在锁骨和胯边划过，她的脸微微发红，汗顺着手腕往下淌，每一根手指都在卖弄。"
+    },
+    "lyrical": {
+      "zh": "抒情现代舞",
+      "en": "She dances lyrical with flowing continuous movements, her body extending and contracting with the music, her arms sweeping through the air, her emotions expressed through every gesture, and her movements fluid and deeply expressive.",
+      "zh_desc": "她跳着抒情现代舞，整个身体像被水浸透一样地起伏，手臂一开一合地伸出去，她的眼神又湿又烫，每一次起伏都把她的胸和胯顶得又浪又骚，她的脸微微发红，汗顺着脖颈往下淌，整个身体像在哭又在笑。"
+    },
+    "contemporary": {
+      "zh": "现代舞",
+      "en": "She performs contemporary dance with grounded floor work and soaring lifts, her body contracting and releasing with the music, her movements raw and expressive, and her performance filled with emotional depth and artistry.",
+      "zh_desc": "她跳着现代舞，整个身体在失重和落地之间来回摔，手臂猛地甩出去又猛地收回来，她的眼神又狠又浪，每一次甩臂都把她的肩拧得发酸，她的脸微微发红，汗顺着腰往下淌，整个身体在摔和撑之间又疼又媚。"
+    },
+    "modern_floor": {
+      "zh": "现代舞地面",
+      "en": "She moves across the floor in contemporary dance, rolling and sliding with fluid grace, her limbs extending and retracting, her body connecting deeply with the ground, and her movements expressing raw emotion through organic motion.",
+      "zh_desc": "她贴在地上跳现代舞，整个身体像蛇一样在地面上滑来滑去，肩、胯、腰一层一层地扭，她的眼神又湿又烫，每一段地面动作都把她的臀和胸蹭得又浪又骚，她的脸微微发红，汗在地板上蹭出一水痕，整个身体在地面上又扭又媚。"
+    },
+    "swan_lake": {
+      "zh": "天鹅湖",
+      "en": "She dances the role of the swan with her arms undulating like wings, her body gliding across the stage on pointe, her movements delicate and otherworldly, and her posture evoking the grace and tragedy of Swan Lake.",
+      "zh_desc": "她跳着天鹅湖，单腿立着，另一条腿笔直地往身后拉到最高，脚尖绷得又尖又长，双臂在身前弯成天鹅的颈线，她的眼神又冷又媚，裙摆贴着腿，整个身段又长又浪，她的脸微微发晕，汗顺着脖颈往下淌。"
+    },
+    "swan_pose": {
+      "zh": "天鹅姿态",
+      "en": "She poses as the dying swan with her arms rippling like feathers, her body arched gracefully, one leg lifted behind her, her head tilted elegantly, and her expression filled with the haunting beauty of the ballet.",
+      "zh_desc": "她摆出天鹅的姿态，单腿立着，另一条腿笔直地往后延伸，脚尖绷得又尖又长，双臂在胸前弯成一道颈弧，她的眼神又冷又媚，整个身体绷成一道又长又浪的线，她的脸微微发晕，汗顺着脖颈往下淌。"
+    },
+    "fan_dance": {
+      "zh": "扇子舞",
+      "en": "She performs a traditional fan dance with large silk fans flowing through the air, her arms sweeping in wide arcs, her body gliding and turning, her costume flowing, and her movements elegant and ceremonial.",
+      "zh_desc": "她跳着扇子舞，扇子一下一下地开合，扇面在胸前和胯边划出弧线，她的眼神又媚又野，每一次开扇都把她的肩和胯顶得又浪又骚，扇骨在灯下反光，她的脸微微发红，汗顺着腰往下淌，整个身段又浪又媚。"
+    },
+    "ribbon_dance": {
+      "zh": "彩带舞",
+      "en": "She dances with flowing silk ribbons, her arms sweeping in spirals and waves, her body leaping and twirling while the ribbons trace patterns through the air, her movements light and ethereal.",
+      "zh_desc": "她跳着彩带舞，彩带在身体周围划出长长的弧线，绕着她的肩、腰、胯一圈一圈地缠，她的眼神又媚又野，彩带每一次甩开都贴着她的皮肤划过，她的脸微微发红，汗顺着腰往下淌，彩带在她身上缠出一团湿痕。"
+    },
+    "peacock_dance": {
+      "zh": "孔雀舞",
+      "en": "She performs a peacock dance with her arms rippling like feathers, her fingers forming delicate peacock shapes, her body swaying gracefully, her costume shimmering, and her movements evoking the majestic beauty of a dancing peacock.",
+      "zh_desc": "她跳着孔雀舞，手指在头顶捏成孔雀的冠，手指一张一合地翻，她的眼神又媚又野，肩颈一扭一扭地摆，她的胯扭得又浪又骚，她的脸微微发红，汗顺着腰往下淌，整个身段又媚又浪。"
+    },
+    "sleeve_dance": {
+      "zh": "水袖舞",
+      "en": "She performs a traditional sleeve dance with long flowing silk sleeves whipping through the air, her arms sweeping in dramatic arcs, her body gliding and spinning, her movements fluid and ethereal, and her sleeves rippling like water.",
+      "zh_desc": "她跳着水袖舞，长长的袖子在身体周围甩开又收拢，袖口贴着她的肩、腰、胯滑过去，她的眼神又媚又野，每一次甩袖都把她的肩和胯顶得又浪又骚，她的脸微微发红，汗顺着腰往下淌，袖子在她身上甩出一层水痕。"
+    },
+    "belly_dance": {
+      "zh": "肚皮舞",
+      "en": "She performs belly dance with undulating hip movements and rippling torso isolations, her hips shimmying and circling, her arms snaking gracefully, her coin belt jingling, and her movements hypnotic and mesmerizing.",
+      "zh_desc": "她跳着肚皮舞，胯一下一下地顶，腰一圈一圈地拧，整个胸和胯像浪一样地起伏，她的眼神又媚又野，每一次推胯都把她的臀线顶得又浪又骚，她的脸微微发红，汗顺着腰往下淌，整个身体在拧和顶之间又浪又媚。"
+    },
+    "sufi_twirl": {
+      "zh": "苏菲旋转",
+      "en": "She performs a Sufi whirling dance, spinning continuously with her arms extended and her full skirt flaring out in a wide circle, her eyes softly closed, and her body rotating with meditative grace and serenity.",
+      "zh_desc": "她转着苏菲旋转，长袖在离心力里张开成圆，她的裙摆在身体周围转成一团，她的眼神又迷又媚，每转一圈裙摆就往外翻一点，她的脸微微发晕，汗顺着脖颈往下甩，整个旋转把她的裙摆和长发都甩得飞起来。"
+    },
+    "cossack": {
+      "zh": "哥萨克舞",
+      "en": "She performs a Cossack dance, kicking her legs out alternately while squatting low, her arms crossed, her body bouncing with wild energy, and her movements explosive and full of folk dance vigor.",
+      "zh_desc": "她跳着哥萨克舞，脚下重重地跺地，整个身体猛地往旁边甩，她的手臂猛地张开，她的眼神又烈又野，裙摆在跺脚里甩出一团影子，她的脸涨得通红，汗顺着脖颈往下淌，每一个跺脚都把地板震得发麻。"
+    },
+    "irish_dance": {
+      "zh": "爱尔兰踢踏舞",
+      "en": "She performs Irish step dancing with her arms held stiffly at her sides while her feet execute rapid precise taps and kicks, her body upright, and her legs moving with lightning speed and rhythm.",
+      "zh_desc": "她跳着爱尔兰踢踏舞，双脚在地板上敲出一串密而脆的节奏，脚跟脚尖一下一下地砸，她的上身绷得笔直纹丝不动，裙摆只敢在膝盖以下翻，她的眼神又冷又野，每一串踢点都把地板敲得发麻，她的脸微微发红，汗顺着腰往下淌。"
+    },
+    "tap": {
+      "zh": "踢踏舞",
+      "en": "She performs tap dancing with her feet creating rhythmic percussive sounds, her toes and heels striking the floor in intricate patterns, her arms swinging easily, and her body moving with musical rhythm and flair.",
+      "zh_desc": "她跳着踢踏舞，脚底板在地板上敲出一串又密又脆的节拍，脚跟脚尖轮番砸地，她的上身立得又正又挺，裙摆贴着腿，她的眼神又媚又野，每一串踢点都敲得地板发麻，她的脸微微发红，汗顺着腰往下淌。"
+    },
+    "pole_dance_pose": {
+      "zh": "钢管舞姿态",
+      "en": "She poses on a pole with her body extended in a dramatic line, one leg hooked around the pole and the other extended, her back arched, her arms gripping the pole, and her body suspended with strength and grace.",
+      "zh_desc": "她挂上钢管，一只手死死攥着管身，一条腿勾在管上，另一条腿笔直地甩出去，脚尖绷得又尖又长，她的腰被拧成一道又浪又骚的弧，管身的金属在她腋下磨出一层汗光，她的脸微微发晕，汗顺着腰往下淌，整个人挂在管上又浪又媚。"
+    },
+    "pole_split": {
+      "zh": "钢管一字马",
+      "en": "She performs a pole split, sliding down the pole with her legs extending into a full split, her body suspended, her arms gripping the pole, and her posture demonstrating extraordinary flexibility and strength.",
+      "zh_desc": "她挂在钢管上，两条腿在管身两侧劈成一个完整的一字马，脚尖绷得又尖又长，她的手死死攥着管，大腿内侧的筋被拉到最疼，她的脸涨得通红，汗顺着腰往下淌，钢管上磨出一道汗光，这个挂管叉深得像要把胯撕开。"
+    },
+    "aerial_silk_split": {
+      "zh": "空中绸缎一字马",
+      "en": "She performs a split in aerial silk, her legs extending into a perfect split while suspended in the fabric high above the ground, her body wrapped in the silk, and her pose demonstrating breathtaking aerial flexibility.",
+      "zh_desc": "她挂在空中绸缎上，两条腿在绸间劈成一个完整的一字马，脚尖绷得又尖又长，绸缎在她的胯和腿间拉出长长的弧，她的腰被拧得又浪又骚，她的脸微微发晕，汗顺着腰往下淌，绸缎在她身上蹭出一层湿痕，整个人悬在绸上又浪又媚。"
+    },
+    "aerial_hoop": {
+      "zh": "空中吊环",
+      "en": "She performs in an aerial hoop, her body suspended in the metal ring high above the ground, her limbs extended in elegant poses, her movements fluid and acrobatic, and her performance breathtaking.",
+      "zh_desc": "她挂在空中吊环上，两条腿在环的两端各卡住一个，脚尖绷得又尖又长，她的腰和背被环拧成一张大弓，她的脸微微发晕，环身的金属在她胯上磨出一层汗光，她的脸微微发红，汗顺着腰往下淌，整个人悬在环上又疼又媚。"
+    }
+  }
+}

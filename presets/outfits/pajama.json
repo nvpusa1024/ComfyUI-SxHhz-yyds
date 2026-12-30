@@ -1,0 +1,53 @@
+{
+  "name": "睡衣 Pajama",
+  "items": {
+    "pajama_silk": {
+      "zh": "真丝睡裙",
+      "en": "A woman is wearing a smooth silk nightgown with a glossy, flowing fabric and thin straps, with her waist and chest line softly emphasized for an elegant and refined sleepwear look.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件真丝睡裙，光滑油亮的面料整个糊在她的身体上，细细的带子整个勒在她的肩线上，她的腰和胸线整个被睡裙托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "pajama_camisole": {
+      "zh": "吊带睡裙",
+      "en": "A woman wears a camisole nightgown with thin straps, and the soft fabric clings gently to her body while her waist is emphasized for a delicate and comfortable style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件吊带睡裙，细细的带子整个勒在她的肩线上，柔软的面料整个糊在她的身体上，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "pajama_shirt": {
+      "zh": "衬衫睡衣",
+      "en": "A woman is dressed in an oversized button-up shirt worn as pajamas, with the loose shirt left unbuttoned to reveal her bare legs, creating a relaxed and cozy loungewear style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件衬衫睡衣，一件宽松的扣子衬衫整个敞着，把她的裸腿整个露出来，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "pajama_lace": {
+      "zh": "蕾丝睡裙",
+      "en": "A woman wears a lace nightgown made of delicate see-through fabric, with her chest line emphasized to create a seductive and alluring sleepwear appearance.",
+      "top": 3,
+      "bottom": 0,
+      "full": 3,
+      "zh_desc": "她套着一件蕾丝睡裙，精致的透视面料整个糊在她的身体上，她的胸线整个被托起来，她的腰线被勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "pajama_short": {
+      "zh": "短睡裙",
+      "en": "A woman is wearing a short nightgown with a hem that falls to mid-thigh, made of soft fabric that emphasizes her waist for a cozy and comfortable sleep style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一件短睡裙，裙摆整个卡在大腿中间，柔软的面料整个糊在她的身体上，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "pajama_babydoll": {
+      "zh": "娃娃装睡衣",
+      "en": "A woman wears a babydoll nightie with a loose top trimmed with lace and a short hem, with her waist emphasized to give a cute yet seductive sleepwear look.",
+      "top": 2,
+      "bottom": 1,
+      "full": 2,
+      "zh_desc": "她套着一件娃娃装睡衣，宽松的上衣上面缀着蕾丝，裙摆整个卡在大腿中间，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

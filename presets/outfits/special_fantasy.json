@@ -1,0 +1,45 @@
+{
+  "name": "特殊奇幻 Special Fantasy",
+  "items": {
+    "maid": {
+      "zh": "女仆装",
+      "en": "The woman wears maid attire consisting of a white apron that is short enough to reveal her buttocks and a black dress that hugs her body closely; lace trims the hem of the dress, the fabric lifts her chest, emphasizes the lines of her legs, and the outfit leaves faint pressure marks on her skin.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套女仆装，一件短得露出屁股的白色围裙，罩在一件紧身的黑色连衣裙上，蕾丝整个缀在裙摆上，面料整个托起她的胸线，把她的腿线勾得又长又浪，在她的皮肤上勒出一道道浅浅的红印，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "bunny_girl": {
+      "zh": "兔女郎",
+      "en": "The woman wears bunny girl attire made of a black bodysuit that hugs her body closely; she has bunny ears on her head, the bodysuit leaves pressure marks under her arms and legs, lifts her chest, and emphasizes the lines of her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套兔女郎装，一件紧身的黑色连体衣整个糊在她的身体上，兔耳朵整个卡在她的头上，连体衣在她的腋下和腿间勒出一道道红印，把她的胸线整个托起来，把她的腿线勾得又长又浪，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "gothic_dress": {
+      "zh": "哥特裙",
+      "en": "The woman wears a gothic dress of black lace that hugs her body, with its hem flowing down to her ankles and lace decorating the hem; the bustle lifts her chest, the long hem hides her leg lines, and the dress leaves faint pressure marks on her body.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件哥特裙，黑色的蕾丝整个糊在她的身体上，裙摆整个卡在脚踝上，蕾丝整个缀在裙摆上，裙撑整个把她的胸线托起来，裙摆把她的腿线整个遮住，在她的身体上勒出一道道浅浅的红印，她的脸又媚又野，整个行头又暗又浪。"
+    },
+    "angel": {
+      "zh": "天使装",
+      "en": "The woman wears angel attire consisting of a white tulle dress that hugs her body, with delicate wings on her back and tulle flowing over her legs; the translucent fabric lifts her chest, emphasizes the lines of her legs, and leaves faint pressure marks on her body.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一件天使装，一件白色薄纱裙整个糊在她的身体上，精致的翅膀整个钉在她的背上，薄纱整个糊在她的腿线上，透视的面料整个托起她的胸线，把她的腿线勾得又长又浪，在她的身体上勒出一道道浅浅的红印，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "devil": {
+      "zh": "恶魔装",
+      "en": "The woman wears devil attire made of a black bodysuit that hugs her body closely, with horns on her head and a tail behind her; the bodysuit leaves pressure marks under her arms and legs, lifts her chest, and emphasizes the lines of her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件恶魔装，一件紧身的黑色连体衣整个糊在她的身体上，尖角整个卡在她的头上，尾巴整个甩在她身后，连体衣在她的腋下和腿间勒出一道道红印，把她的胸线整个托起来，把她的腿线勾得又长又浪，她的脸又媚又野，整个行头又透又浪。"
+    }
+  }
+}

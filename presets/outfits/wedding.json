@@ -1,0 +1,45 @@
+{
+  "name": "婚纱 Wedding",
+  "items": {
+    "wedding_train": {
+      "zh": "拖尾婚纱",
+      "en": "A woman wears a wedding gown with a long train made of white lace, and the romantic design emphasizes her waist and chest line with pure bridal elegance.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件拖尾婚纱，白色蕾丝的拖尾整个铺在她身后，把她的腰线和胸线整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "wedding_mermaid": {
+      "zh": "鱼尾婚纱",
+      "en": "A woman wears a mermaid wedding gown that hugs her curves down to the knee and then flares out, and the silhouette emphasizes her waist with an elegant bridal style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件鱼尾婚纱，整个裹着她的曲线一路到膝盖，再整个甩开，把她的腰线和胸线整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "wedding_sheer": {
+      "zh": "透视婚纱",
+      "en": "A woman wears a sheer wedding gown made of translucent lace, and the delicate fabric reveals her skin through it while still emphasizing her waist with a daring bridal style.",
+      "top": 3,
+      "bottom": 0,
+      "full": 3,
+      "zh_desc": "她套着一件透视婚纱，半透的蕾丝整个糊在她的身体上，她的皮肤从布料下面整个透出来，把她的腰线和胸线整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "wedding_short": {
+      "zh": "短婚纱",
+      "en": "A woman wears a short wedding dress with the hem falling to mid-thigh, and the lace details draw attention to her legs with a modern bridal style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一件短婚纱，裙摆整个卡在大腿中间，蕾丝整个缀在裙摆上，把她的腰线和胸线整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "wedding_backless": {
+      "zh": "露背婚纱",
+      "en": "A woman wears a backless wedding gown of white lace that leaves her back exposed, and the flowing fabric emphasizes her waist with an elegant bridal style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件露背婚纱，白色蕾丝整个糊在她的身体上，把她的背整个露出来，把她的腰线和胸线整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

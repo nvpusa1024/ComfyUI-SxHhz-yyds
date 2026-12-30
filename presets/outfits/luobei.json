@@ -1,0 +1,45 @@
+{
+  "name": "裸背装 Backless",
+  "items": {
+    "luobei_lianyiqun": {
+      "zh": "露背连衣裙",
+      "en": "The woman is wearing a backless dress that fully exposes her back down to the waist, and the curve-hugging silhouette emphasizes her chest line and figure, creating an elegant evening style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件露背连衣裙，整个露出她的背一路到腰，紧身的剪裁整个托起她的胸线，把她的整个身体勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "luobei_diaodai": {
+      "zh": "露背吊带",
+      "en": "The woman is wearing a backless camisole with thin straps that leaves her back exposed, and the fitted cut shows off her waist and chest, giving her a casual yet daring style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件露背吊带，细细的带子整个露出她的背，紧身的剪裁整个托起她的腰和胸线，把她的整个身体勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "luobei_shangyi": {
+      "zh": "露背上衣",
+      "en": "The woman is wearing a backless top that is tied at the neck, leaving her back fully exposed, and the design emphasizes her waist and chest line with a fresh summer style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件露背上衣，系带整个勒在她的脖子上，把她的背整个露出来，她的腰和胸线整个被勾出来，把她的整个身体勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "luobei_shenwan": {
+      "zh": "露背深V裙",
+      "en": "The woman is wearing a backless deep-V dress that daringly exposes both her back and neckline, and the form-fitting cut highlights her waist and chest, giving her a red carpet style.",
+      "top": 2,
+      "bottom": 0,
+      "full": 2,
+      "zh_desc": "她套着一件露背深V裙，大胆地把她的背和领口整个露出来，紧身的剪裁整个托起她的腰和胸线，把她的整个身体勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "luobei_zhudie": {
+      "zh": "蝴蝶结露背",
+      "en": "The woman is wearing a backless top with a bow tie accent at the back, and the exposed back with the playful bow detail at the waist emphasizes her chest line and figure.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件露背上衣，蝴蝶结整个缀在她的腰线上，把她的背整个露出来，她的胸线和整个身体整个被勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    }
+  }
+}

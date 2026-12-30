@@ -1,0 +1,69 @@
+{
+  "name": "透视/薄纱 Sheer Tulle",
+  "items": {
+    "sheer_dress": {
+      "zh": "透视连衣裙",
+      "en": "The woman wears a sheer dress made of delicate tulle fabric, through which the faint silhouette of her underwear remains visible; the dress hugs her figure closely and its hem flows down to her ankles, drawing attention to the natural lines of her legs while the outfit looks barely there.",
+      "top": 3,
+      "bottom": 3,
+      "full": 3,
+      "zh_desc": "她套着一件透视连衣裙，精致的薄纱面料整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，紧身的剪裁整个托起她的胸线，裙摆整个卡在脚踝上，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "tulle_nightgown": {
+      "zh": "薄纱睡裙",
+      "en": "The woman wears a tulle nightgown with layers of sheer fabric flowing softly over her body, leaving the silhouette of her underwear faintly visible through the material; the hem reaches down to her ankles and the translucent layers emphasize the curves of her legs, making the whole look barely there.",
+      "top": 3,
+      "bottom": 3,
+      "full": 3,
+      "zh_desc": "她套着一件薄纱睡裙，层叠的薄纱整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，裙摆整个卡在脚踝上，她的腿线被勾得又长又浪，她的胸线被托起来，整个行头又透又浪。"
+    },
+    "sheer_top_tight": {
+      "zh": "透视上衣+紧身裤",
+      "en": "The woman wears a sheer top paired with tight pants, where the translucent fabric of the top leaves her underwear faintly visible; the tight pants cling to the curves of her legs, emphasizing her leg lines, and the outfit has a barely-there quality overall.",
+      "top": 3,
+      "bottom": 0,
+      "full": 3,
+      "zh_desc": "她套着一件透视上衣和一条紧身裤，上衣的面料整个透开，她的内衣轮廓从布料下面整个透出来，紧身裤整个勒在她的腿线上，她的腿线被勾得又长又浪，她的胸线被托起来，整个行头又透又浪。"
+    },
+    "sheer_shirt": {
+      "zh": "透视衬衫",
+      "en": "The woman wears a sheer shirt made of tulle fabric with the silhouette of her underwear faintly visible through it; the collar is left open, the shirt fits her figure closely, and her belly muscles remain faintly visible through the material, giving the outfit a barely-there feel.",
+      "top": 3,
+      "bottom": 0,
+      "full": 3,
+      "zh_desc": "她套着一件透视衬衫，薄纱面料整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，领子整个敞着，紧身的剪裁整个托起她的胸线，她的肚子从布料下面整个透出来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "tulle_long_dress": {
+      "zh": "薄纱长裙",
+      "en": "The woman wears a long dress made of multiple flowing layers of tulle that drift over her legs, leaving only the faint outline of her legs visible beneath the fabric; the hem reaches down to her ankles, the tulle lifts her chest subtly, and the entire look is barely there.",
+      "top": 4,
+      "bottom": 4,
+      "full": 4,
+      "zh_desc": "她套着一件薄纱长裙，层叠的薄纱整个糊在她的身体上，她的腿线从布料下面整个透出来，裙摆整个卡在脚踝上，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "sheer_camisole": {
+      "zh": "透视吊带",
+      "en": "The woman wears a sheer camisole with thin straps that press gently into her shoulders, while the translucent tulle fabric leaves her underwear faintly visible; her belly muscles show through the material and the overall effect is barely there.",
+      "top": 3,
+      "bottom": 0,
+      "full": 3,
+      "zh_desc": "她套着一件透视吊带，细细的带子整个勒在她的肩线上，薄纱面料整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，她的肚子从布料下面整个透出来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "tulle_wrap": {
+      "zh": "薄纱裹身",
+      "en": "The woman is wrapped in flowing tulle that encircles her body and drifts over her legs, with the faint silhouette of her underwear visible through the translucent layers; her chest remains faintly visible and the overall look is barely there.",
+      "top": 4,
+      "bottom": 4,
+      "full": 4,
+      "zh_desc": "她套着一件薄纱裹身，薄纱整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，她的胸线从布料下面整个透出来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "sheer_lingerie": {
+      "zh": "透视内衣",
+      "en": "The woman wears sheer lingerie consisting of a tulle bra and thong so delicate that the fabric is nearly invisible; the lines of her underwear are only faintly visible, her body is largely exposed, and the whole outfit looks barely there.",
+      "top": 4,
+      "bottom": 4,
+      "full": 4,
+      "zh_desc": "她套着一件透视内衣，薄纱罩杯和丁字裤整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，大片的皮肤整个露在外面，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

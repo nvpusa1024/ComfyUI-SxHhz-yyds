@@ -1,0 +1,45 @@
+{
+  "name": "护士装 Nurse",
+  "items": {
+    "nurse_classic": {
+      "zh": "经典护士装",
+      "en": "The woman is wearing a classic nurse uniform consisting of a white dress, and the fitted design emphasizes her waist and chest line in a professional medical style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套经典护士装，一件白色连衣裙，紧身的剪裁整个把她的腰线和胸线勒出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "nurse_sheer": {
+      "zh": "透视护士装",
+      "en": "The woman is wearing a sheer nurse uniform made of translucent white fabric, with her underwear silhouette faintly visible through it, and the design emphasizes her chest line.",
+      "top": 2,
+      "bottom": 0,
+      "full": 2,
+      "zh_desc": "她套着一套透视护士装，半透的白色面料整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，她的胸线整个被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "nurse_short": {
+      "zh": "短裙护士装",
+      "en": "The woman is wearing a short nurse uniform with the skirt reaching mid-thigh, and the white dress with the shorter hem draws attention to her leg lines in a medical style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套短裙护士装，裙摆整个卡在大腿中间，白色连衣裙整个把她的腿线整个勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "nurse_whitestock": {
+      "zh": "白丝护士装",
+      "en": "The woman is wearing a nurse uniform paired with white thigh-high stockings, and the white dress with the stockings emphasizes her leg lines in a clean medical style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套白丝护士装，白色连衣裙配一双到大腿根的白色丝袜，把她的腿线整个勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "nurse_cap": {
+      "zh": "护士帽装扮",
+      "en": "The woman is wearing a nurse uniform with a classic nurse cap, and the white dress with the fitted design emphasizes her waist and chest line in a traditional medical style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套护士帽装扮，一顶经典护士帽整个卡在她的头上，白色连衣裙整个把她的腰线和胸线勒出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    }
+  }
+}

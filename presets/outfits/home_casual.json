@@ -1,0 +1,45 @@
+{
+  "name": "家居日常 Home Casual",
+  "items": {
+    "oversized_tee": {
+      "zh": "宽松T恤",
+      "en": "A woman is wearing an oversized T-shirt that falls just below her buttocks, leaving her legs completely exposed; the loose fabric clings softly to her body and lifts her chest, while the hem leaves faint pressure marks across her belly.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件宽松的T恤，下摆整个盖到她的屁股上，两条腿整个露在外面，松垮的面料整个糊在她的身体上，把她的胸线整个托起来，下摆在她的肚子上勒出一道道浅浅的红印，整个人又透又浪。"
+    },
+    "tight_jeans": {
+      "zh": "紧身牛仔裤",
+      "en": "A woman is wearing a pair of tight jeans that hug every curve of her legs, with the fabric pressing into her buttocks and inner thighs and leaving slight pressure marks; her top lifts her chest and the clean lines of her legs are clearly emphasized.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一条紧身牛仔裤，整个裹着她的每一条腿的曲线，牛仔布整个勒在她的屁股和大腿内侧，在她的皮肤上勒出一道道浅浅的红印，她的胸线被罩衫整个托起来，她的腿线被勾得又长又浪，整个人又紧又浪。"
+    },
+    "tight_dress": {
+      "zh": "紧身连衣裙",
+      "en": "A woman is wearing a tight dress that molds closely to the curves of her body, with the hem falling just above mid-thigh; the dress lifts her chest, draws attention to her leg lines, and leaves pressure marks beneath her arms.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件紧身连衣裙，整个贴着她的身材的曲线，裙摆整个卡在在大腿中间，把她的胸线整个托起来，她的腿线被勾得又长又浪，裙摆在她的腋下勒出一道道浅浅的红印，整个人又紧又浪。"
+    },
+    "white_shirt": {
+      "zh": "衬衫",
+      "en": "A woman is wearing a white shirt with the collar left open to reveal her chest, the hem neatly tucked into the waist of her skirt; the shirt lifts her chest, emphasizes her leg lines, and leaves subtle pressure marks beneath her arms.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件白衬衫，领子整个敞着，把她的胸线整个露出来，下摆整个塞进裙腰里，她的胸线被衬衫整个托起来，她的腿线被勾得又长又浪，衬衫在她的腋下勒出一道道浅浅的红印，整个人又透又浪。"
+    },
+    "black_sweater": {
+      "zh": "毛衣",
+      "en": "A woman is wearing a black sweater with a deep V-neck that opens toward her chest, the hem riding up to reveal her belly; the sweater lifts her chest, highlights her leg lines, and leaves pressure marks beneath her arms.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件黑色毛衣，深V领整个开到她的胸线上，下摆整个吊起来，把她的肚子整个露出来，她的胸线被毛衣整个托起来，她的腿线被勾得又长又浪，毛衣在她的腋下勒出一道道浅浅的红印，整个人又透又浪。"
+    }
+  }
+}

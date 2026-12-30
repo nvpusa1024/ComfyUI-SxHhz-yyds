@@ -1,0 +1,45 @@
+{
+  "name": "OL职业装 OL",
+  "items": {
+    "ol_shirt_pencil": {
+      "zh": "衬衫包臀裙",
+      "en": "A woman is dressed in a classic office lady outfit, wearing a crisp white shirt tucked into a fitted pencil skirt that falls neatly to her knees, with her waist and chest line elegantly emphasized in a polished professional office style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套衬衫包臀裙，一件挺括的白衬衫整个塞进一条紧身的铅笔裙里，裙摆整个卡在膝盖上，她的腰和胸线整个被制服勒出来，她的胸线被衬衫整个托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "ol_pencil": {
+      "zh": "铅笔裙套装",
+      "en": "A woman wears a professional OL pencil skirt suit, with a tailored fitted blazer and a skirt that hugs her hips closely, while her waist is emphasized to create a refined office-appropriate silhouette.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套铅笔裙套装，一件紧身的西装外套和一条整个裹着她的屁股的铅笔裙，她的腰整个被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "ol_blazer": {
+      "zh": "西装外套OL",
+      "en": "A woman is wearing an OL blazer outfit, with the blazer left open over a blouse and paired with tailored trousers, so that both her waist and chest line are subtly emphasized in a clean professional look.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套西装外套OL，西装外套整个敞着，里面是一件罩衫和一条剪裁利落的裤子，她的腰和胸线整个被制服勒出来，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "ol_dress": {
+      "zh": "职业连衣裙",
+      "en": "A woman wears a fitted office dress that falls gracefully to her knees, with the waist and chest line gently emphasized to give an elegant and polished professional office appearance.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件职业连衣裙，裙摆整个卡在膝盖上，她的腰和胸线整个被制服勒出来，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "ol_gaogen": {
+      "zh": "OL高跟裙",
+      "en": "A woman wears an OL outfit with high heels and a fitted dress, where the heels accentuate the length of her legs and her waist is emphasized for a sleek office style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套OL高跟裙，高跟鞋整个把她的腿线勾得又长又浪，紧身的连衣裙整个把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "name": "体操姿势 Gymnastics",
+  "items": {
+    "front_split": {
+      "zh": "前竖叉",
+      "en": "She performs a perfect front split with her legs extended in opposite directions along the floor, her hips squared and facing forward, her torso upright with her arms gracefully extended to the sides, her toes pointed elegantly, and her entire body showing extreme flexibility and control.",
+      "zh_desc": "她在地板上劈出一个贴地的前竖叉，两条腿前后拉到最开，胯部拧得平平的，上半身立得笔直，脚尖绷得又尖又长，大腿内侧的筋被拉到最疼，她咬着牙，汗顺着胯根往下淌，这个叉劈得又深又狠。"
+    },
+    "side_split": {
+      "zh": "横叉",
+      "en": "She performs a perfect side split with her legs extended straight out to her left and right, her hips fully open, her torso upright and tall, her hands resting lightly on the floor in front of her, her knees facing the ceiling, and her entire body demonstrating exceptional hip flexibility.",
+      "zh_desc": "她在地板上劈出一个横叉，两条腿向左右两侧拉得笔直，胯部完全打开，上半身立得又高又直，两只手撑在地板上，大腿内侧的筋被拉到最疼的位置，她的脸涨得通红，汗水顺着下巴往下滴，整个身体绷得像要散架。"
+    },
+    "standing_split": {
+      "zh": "站立竖叉",
+      "en": "She balances in a standing split with her supporting leg straight and planted on the floor, her other leg rising high above her head in a vertical line, her hands reaching down toward the floor, her hips stacked, and her body forming a stunning vertical line of flexibility.",
+      "zh_desc": "她单腿站着，另一条腿笔直地举过头顶，手牢牢攥住抬起来的那只脚踝，支撑腿站得笔直，上半身立得端正，这个站立竖叉把她的髋拉得又开又狠，抬起来的腿绷得又长又直，她的脸涨红，手臂在微微发颤，平衡被拉到极限。"
+    },
+    "oversplit": {
+      "zh": "过叉",
+      "en": "She pushes beyond a full split into an oversplit with her front leg elevated on a block or bench, her hips sinking, her back leg extending long behind her, her torso upright, and her body demonstrating flexibility beyond the normal range of a full split.",
+      "zh_desc": "她的髋部架在木块上，前腿往前伸得远远的，后腿往后绷得长长的，前过叉的角度超过180度，她的背往后优雅地拱开，整个身体把极限柔韧拉满，大腿内侧的筋被拉得发颤，她咬着牙，脸涨成深红色，汗水从脖颈甩在地板上。"
+    },
+    "backbend": {
+      "zh": "下腰",
+      "en": "She arches into a deep standing backbend with her hands reaching down to touch the floor behind her heels, her hips pressing forward, her chest opening to the sky, her head hanging back, and her entire spine bending into an elegant full circle.",
+      "zh_desc": "她站着一个下腰，整个背往后拱成一张大弓，两只手够到脚后跟后面，她的髋往前顶，胸口整个朝向天空，她的脸微微发晕，腰被拧得发酸，这个下腰把她的背弯到极限，她的脸涨红，手在地板上撑得发白。"
+    },
+    "bridge_kickover": {
+      "zh": "桥式踢腿",
+      "en": "She performs a bridge kickover, arching back into a bridge from standing, then kicking one leg up and over her head until she lands on her feet on the other side, her body flipping smoothly through the inverted position with grace and control.",
+      "zh_desc": "她站着一个桥式踢腿，整个背往后拱成一座桥，一条腿从桥的这头甩过去，脚尖从头顶上方扫过去，再稳稳落回对面的地板上，整个身体像桥一样弯到极限，她的脸微微发晕，甩腿的那一下把她的髋拧得发疼。"
+    },
+    "handstand": {
+      "zh": "体操手倒立",
+      "en": "She holds a perfect gymnastic handstand with her arms straight and pressed against her ears, her body forming one unbroken vertical line, her legs together with toes pointed, her core tight, and her balance held with complete stillness and precision.",
+      "zh_desc": "她用手撑起整个身体的重量倒立着，手臂绷得笔直，整个身体拧成一条不间断的竖线，两条腿并得紧紧的，脚尖绷得又尖又长，她的脸涨得通红，手臂在微微发颤，汗水顺着倒过来的脸往下淌，这个倒立稳得像钉在地上。"
+    },
+    "cartwheel": {
+      "zh": "侧手翻",
+      "en": "She executes a clean cartwheel with her hands planting on the floor one after the other, her legs sweeping over her head in a perfect wheel, her body rotating sideways through the air, her toes pointed throughout, and her landing soft and controlled.",
+      "zh_desc": "她做一个干净利落的侧手翻，两只手一前一后砸在地板上，两条腿像轮子一样从头顶扫过去，整个身体在地板上滚出一个完整的圆，她的脸微微发晕，手撑得发白，落地前的一瞬她的脚趾还绷得又尖又长。"
+    },
+    "roundoff": {
+      "zh": "侧空翻",
+      "en": "She performs a powerful roundoff with her hands planting on the floor, her legs snapping over her head, her body twisting as she lands facing the opposite direction, her momentum carrying her into a smooth and explosive finish.",
+      "zh_desc": "她做一个爆发十足的侧空翻，两只手砸在地板上，两条腿猛地从头顶甩过去，她的身体在空中拧一下，转着方向落地，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个侧空翻把她的爆发全砸在地板上。"
+    },
+    "front_handspring": {
+      "zh": "前手翻",
+      "en": "She launches into a front handspring, pushing off her feet, planting her hands, and flipping her legs over her head before landing on her feet on the other side, her body moving in one fluid explosive motion with perfect form.",
+      "zh_desc": "她做一个前手翻，双脚蹬地，两只手砸在地板上，两条腿从头顶甩过去，再稳稳落回对面的地板上，整个身体像轮子一样翻过去，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个前手翻把她的爆发全砸在地板上。"
+    },
+    "back_handspring": {
+      "zh": "后手翻",
+      "en": "She performs a back handspring, throwing her arms back, arching over backward onto her hands, and kicking her legs over to land on her feet, her body flipping through the air with explosive power and controlled precision.",
+      "zh_desc": "她做一个后手翻，双臂猛地往后甩，整个背往后拱，手砸在地板上，两条腿从后甩过去落地，她的身体在空中翻一个跟头，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个后手翻把她的爆发全砸在地板上。"
+    },
+    "aerial": {
+      "zh": "空中侧翻",
+      "en": "She performs a no-handed aerial cartwheel, her legs sweeping sideways through the air without her hands ever touching the floor, her body rotating completely in mid-air, her toes pointed, and her landing soft and balanced.",
+      "zh_desc": "她做一个不用手的空中侧翻，两条腿在空中横向甩过去，手始终不碰地板，整个身体在空中完整地转一圈，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个侧空翻把她的爆发全甩在空中。"
+    },
+    "front_aerial": {
+      "zh": "空中前翻",
+      "en": "She performs a front aerial, kicking her leg up and flipping her body forward through the air without using her hands, her legs splitting in mid-air, her body rotating over completely, and her landing on one foot with perfect control.",
+      "zh_desc": "她做一个前空翻，一条腿甩起来，整个身体往前翻过去，两条腿在半空里劈开，她的身体在空中转一整圈，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个前空翻把她的爆发全甩在空中。"
+    },
+    "back_tuck": {
+      "zh": "后空翻",
+      "en": "She performs a back tuck, jumping straight up, tucking her knees to her chest, rotating backward a full revolution in the air, and landing on her feet with her arms raised, her body moving through the flip with explosive power.",
+      "zh_desc": "她做一个后空翻，双脚猛地蹬地，膝盖抱在胸前，整个身体在空中往后翻一整圈，再稳稳落回地板上，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个后空翻把她的爆发全砸在地板上。"
+    },
+    "front_tuck": {
+      "zh": "前空翻",
+      "en": "She performs a front tuck, leaping forward, tucking her body into a tight ball, rotating forward a full flip in the air, and extending her legs to land cleanly, her body moving through the rotation with speed and control.",
+      "zh_desc": "她做一个前空翻，往前跃出去，整个身体缩成一颗紧球，在空中往前翻一整圈，两条腿再伸直稳稳落地，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个前空翻把她的爆发全甩在空中。"
+    },
+    "layout": {
+      "zh": "直体后空翻",
+      "en": "She performs a layout back flip with her body completely straight, her arms extended overhead, her legs together with toes pointed, her body rotating backward a full revolution without bending, and her landing with perfect form.",
+      "zh_desc": "她做一个直体后空翻，整个身体绷得笔直，双臂举过头顶，两条腿并得紧紧的，脚尖绷得又尖又长，她的身体往后翻一整圈，全程不弯一下，落地又稳又轻，她的脸微微发晕，这个直体后空翻把她的背和核心全拧到极限。"
+    },
+    "arabesque": {
+      "zh": "体操阿拉贝斯克",
+      "en": "She balances in an arabesque on one leg, her torso leaning forward, her back leg lifted high behind her, her arms extended gracefully, her gaze forward, and her entire body held in a beautiful poised line of balance and strength.",
+      "zh_desc": "她单腿立着，重心全砸在一只脚上，另一条腿笔直地往身后拉到最高，上身拧着往前探，双臂大大地展开，后腿的筋被拉得又疼又爽，她的脸微微发晕，整个身体拧成一道又长又浪的弧线。"
+    },
+    "scale": {
+      "zh": "体操燕式平衡",
+      "en": "She holds a scale balance on one leg with her torso folding forward parallel to the floor, her other leg lifting high behind her, her arms extended elegantly to the sides, and her body held perfectly still in a graceful horizontal line.",
+      "zh_desc": "她单腿立着，上身往前折得跟地面平行，另一条腿笔直地往身后拉到最高，双臂往后舒展，她的脸微微发晕，被抬起来的那条腿绷得又疼又爽，整个身体折成一道又长又浪的燕线。"
+    },
+    "needle_scale": {
+      "zh": "针式平衡",
+      "en": "She performs a needle scale, folding her torso down over her standing leg until her body folds in half, her back leg lifting straight up toward the ceiling, her hands reaching toward the floor, and her body forming a beautiful vertical needle.",
+      "zh_desc": "她做一个针式平衡，上身往前折，下巴贴着前腿的小腿，整个身体对折成两半，另一条腿笔直地往天花板上甩，脚尖绷得又尖又长，她的脸微微发晕，被甩起来的那条腿绷得发颤，整个身体折到极限。"
+    },
+    "split_leap": {
+      "zh": "劈叉跳",
+      "en": "She leaps into the air in a split leap, her legs splitting into a perfect front split while airborne, her toes pointed, her arms extended gracefully, her back arched slightly, and her body suspended beautifully above the floor.",
+      "zh_desc": "她在半空中劈出一个完整的叉，两条腿在空中拉开，脚尖绷得又尖又长，双臂大大地展开，她的背往后微微拱，整个身体悬浮在地面上方，这个劈叉跳把她的柔韧全甩在空中，她的脸涨得通红，落地前的一瞬间双腿还在发颤。"
+    },
+    "straddle_leap": {
+      "zh": "分腿跳",
+      "en": "She leaps into the air in a straddle jump, her legs opening wide to the sides into a perfect straddle position mid-air, her arms lifting, her toes pointed, and her body suspended gracefully above the mat.",
+      "zh_desc": "她在半空中双腿向两侧拉开，脚尖绷得又尖又长，双臂抬着，整个身体在空中绷成一个又宽又开的V字，她的脸微微发晕，这个分腿跳把她的髋拉得又开又狠，她的腿在空中拉得发颤。"
+    },
+    "tuck_jump": {
+      "zh": "抱膝跳",
+      "en": "She performs a tuck jump, leaping high into the air and pulling her knees to her chest, her hands grabbing her shins, her body tucked tightly, her toes pointed, and her landing soft and controlled.",
+      "zh_desc": "她跳着抱膝跳，双脚猛地蹬地，膝盖抱在胸前，两只手抓在小腿上，整个身体缩得紧紧的，脚尖绷得又尖又长，她的脸微微发晕，落地前的一瞬她的脚趾还绷得又尖又长，这个抱膝跳把她的核心全拧起来。"
+    },
+    "pike_jump": {
+      "zh": "屈体跳",
+      "en": "She performs a pike jump, leaping upward and folding her body at the hips with her legs straight, her hands reaching toward her toes, her body folded into a sharp V shape in mid-air, and her landing precise.",
+      "zh_desc": "她跳着屈体跳，双脚蹬地，整个身体在髋部折成两半，两条腿绷得笔直，两只手够向脚尖，她的身体折成一个又深又狠的弯，她的脸微微发晕，这个屈体跳把她的髋和背全拧到极限。"
+    },
+    "wolf_jump": {
+      "zh": "狼跳",
+      "en": "She performs a wolf jump with one leg bent beneath her and the other extended straight forward, her arms lifting, her body twisting slightly, and her landing with poise in the distinctive gymnastic jump.",
+      "zh_desc": "她跳着狼跳，一条腿弯在身体下面，另一条腿笔直地往前甩出去，双臂抬着，她的身体在空中微微拧一下，落地前的一瞬她的脚趾还绷得又尖又长，这个狼跳把她的髋和核心全甩在空中。"
+    },
+    "ballet_jump": {
+      "zh": "芭蕾小跳",
+      "en": "She performs a ballet jump with her legs extended elegantly, her toes pointed, her arms in a graceful fifth position, her body lifted and light, and her landing soft and silent like a feather.",
+      "zh_desc": "她跳着芭蕾小跳，两条腿优雅地伸展开，脚尖绷得又尖又长，双臂收在五位，她的整个身体跳得又轻又飘，落地轻得没有声音，她的脸微微发晕，这个小跳把她的足尖和核心全绷起来。"
+    },
+    "split_jump_ring": {
+      "zh": "掰腿跳",
+      "en": "She leaps in the air with one leg splitting forward and the other leg bending back, her hand reaching to grasp her raised foot behind her head, her body curving into a beautiful ring shape while airborne.",
+      "zh_desc": "她在空中跳着掰腿跳，一条腿笔直地往前甩出去，另一条腿往后弯起来，她的手够向头顶后面的那只脚，整个身体在空中弯成一道弧，她的脸微微发晕，这个掰腿跳把她的髋和肩全拧到极限。"
+    },
+    "balance_beam_pose": {
+      "zh": "平衡木姿态",
+      "en": "She stands on the balance beam with one leg extended forward and lifted, her arms held gracefully out to the sides, her toes pointed, her gaze focused, and her entire body demonstrating perfect balance and poise on the narrow beam.",
+      "zh_desc": "她站在平衡木上，一条腿笔直地往前抬起来，脚尖绷得又尖又长，双臂往两侧舒展，她的脸微微发晕，重心全压在一只脚上，这个平衡木姿态把她的稳和浪全立起来，木面被她的脚尖磨得发亮。"
+    },
+    "scale_on_beam": {
+      "zh": "平衡木燕式",
+      "en": "She holds a scale on the balance beam with her torso folding forward, her back leg lifting high behind her, her arms extended, and her body balanced perfectly on the narrow beam with complete control.",
+      "zh_desc": "她站在平衡木上，上身往前折，另一条腿笔直地往身后拉到最高，双臂大大地展开，她的脸微微发晕，被抬起来的那条腿绷得又疼又爽，这个平衡木燕式把她的稳和浪全拧在一条窄木上。"
+    },
+    "full_turn": {
+      "zh": "体操转体",
+      "en": "She performs a full turn on one leg with her body spinning a complete revolution, her arms held gracefully, her supporting leg straight, her toes pointed, and her gaze spotting to maintain perfect balance throughout the turn.",
+      "zh_desc": "她单腿转一个完整的圈，整个身体转一整圈，双臂收着，支撑腿站得笔直，脚尖绷得又尖又长，她的脸微微发晕，这个转体把她的稳和浪全转出来，裙摆在身体周围转出一团影子。"
+    },
+    "double_turn": {
+      "zh": "双转体",
+      "en": "She performs a double turn on one leg, spinning two complete revolutions, her arms moving from a closed to an open position, her supporting leg straight, and her body maintaining perfect balance and focus through both rotations.",
+      "zh_desc": "她单腿连转两整圈，双臂从收着甩到张开，支撑腿站得笔直，脚尖绷得又尖又长，她的脸微微发晕，这个双转把她的稳和浪全甩在同一个点上，裙摆在身体周围转出一团影子。"
+    },
+    "split_turn": {
+      "zh": "劈叉转体",
+      "en": "She performs a split turn, rotating on one leg while her other leg extends into a high split position, her body spinning gracefully, her toes pointed, and her balance held throughout the full rotation.",
+      "zh_desc": "她单腿转体，另一条腿在转的过程中劈到一个高位叉，脚尖绷得又尖又长，她的身体优雅地旋转，她的脸微微发晕，这个劈叉转体把她的稳和浪全拧在同一个转上，裙摆在身体周围转出一团影子。"
+    },
+    "illusion_turn": {
+      "zh": "幻影转体",
+      "en": "She performs an illusion turn, kicking her leg high overhead and sweeping her torso down and around in a continuous circular motion, her body rotating, her leg passing over her head, and her movement fluid and dramatic.",
+      "zh_desc": "她转着幻影转，一条腿高高地甩过头顶，上身不停地画圈往下甩，她的整个身体跟着腿一起转，她的脸微微发晕，这个幻影转把她的稳和浪全甩在同一个圈里，裙摆在身体周围转出一团影子。"
+    },
+    "cheer_split": {
+      "zh": "啦啦队劈叉",
+      "en": "She drops into a dynamic cheerleading split, jumping and landing in a full front split with her arms raised in a V, her toes pointed, her smile bright, and her body showing explosive flexibility and energy.",
+      "zh_desc": "她跳着啦啦队劈叉，双脚跳起来，落地时劈成一个完整的前叉，双臂举成V字，脚尖绷得又尖又长，她的嘴角扬起一个又甜又辣的弧度，她的脸微微发晕，这个啦啦队劈叉把她的爆发和媚全砸在地板上。"
+    },
+    "cheer_herkie": {
+      "zh": "赫基跳",
+      "en": "She performs a herkie jump with one leg extended straight forward and the other leg bent back, one arm raised and the other extended, her body twisting in mid-air, and her landing with the distinctive cheerleading pose.",
+      "zh_desc": "她跳着赫基跳，一条腿笔直地往前甩出去，另一条腿往后弯起来，一只手臂举起来，另一只手臂伸出去，她的身体在空中拧一下，她的脸微微发晕，这个赫基跳把她的爆发和媚全甩在空中。"
+    },
+    "toe_touch": {
+      "zh": "触趾跳",
+      "en": "She performs a toe-touch jump, leaping high and kicking both legs out to the sides, her hands reaching toward her toes, her legs splitting wide in mid-air, and her body forming a beautiful X shape above the floor.",
+      "zh_desc": "她跳着触趾跳，双脚猛地蹬地，两条腿在两侧甩开，两只手够向脚尖，她的腿在空中劈得很开，她的脸微微发晕，这个触趾跳把她的髋和背全拧到极限，她的腿在空中拉得发颤。"
+    },
+    "rhythmic_ribbon": {
+      "zh": "艺术体操彩带",
+      "en": "She performs rhythmic gymnastics with a flowing ribbon, her body leaping and twisting while the ribbon traces spirals and waves through the air around her, her toes pointed, and her movements graceful and choreographed.",
+      "zh_desc": "她跳着艺术体操彩带，彩带在身体周围划出一串螺旋和波浪，她的身体在空中跳着、拧着，彩带一圈一圈地缠着她的肩、腰、胯，她的眼神又媚又野，彩带在她身上甩出一串亮线，她的脸微微发晕，汗顺着腰往下淌。"
+    },
+    "rhythmic_hoop": {
+      "zh": "艺术体操圈操",
+      "en": "She performs rhythmic gymnastics with a hoop, rolling it around her body and spinning it in the air while she leaps and turns, her movements fluid and elegant, and her body demonstrating extraordinary flexibility and control.",
+      "zh_desc": "她跳着艺术体操圈操，呼啦圈在身体周围滚一圈，再甩到空中转起来，她的身体跟着圈跳着、转着，她的眼神又媚又野，圈在她身上绕出一圈一圈的弧，她的脸微微发晕，汗顺着腰往下淌。"
+    }
+  }
+}

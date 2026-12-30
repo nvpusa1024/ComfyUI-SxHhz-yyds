@@ -1,0 +1,53 @@
+{
+  "name": "Cosplay 装扮",
+  "items": {
+    "cos_catgirl": {
+      "zh": "猫娘装",
+      "en": "She wears a catgirl outfit with cat ears and a tail attached to a fitted bodysuit, and the playful costume emphasizes her waist.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件猫娘装，猫耳朵和尾巴整个钉在紧身的连体衣上，她的胸被罩衫整个托起来，她的胯被紧身衣整个勒紧，她的脸又媚又野，整个行头又骚又浪。"
+    },
+    "cos_bunny": {
+      "zh": "兔女郎装",
+      "en": "She wears a bunny girl outfit with bunny ears, a bow tie, a corset top, and fishnet stockings, and the seductive costume emphasizes her figure.",
+      "top": 2,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件兔女郎装，兔耳朵、领结、束身罩衣和渔网袜整个糊在身上，她的胸被罩衣整个托起来，她的腿线被渔网袜整个勾出来，她的脸又媚又野，整个行头又骚又浪。"
+    },
+    "cos_elf": {
+      "zh": "精灵装",
+      "en": "She wears an elf outfit with a leaf-themed top and pointed ears, and the fantasy costume emphasizes her waist.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件精灵装，叶子主题的罩衣和尖耳朵整个糊在身上，她的胸被罩衣整个托起来，她的胯被紧身衣整个勒紧，她的脸又媚又野，整个行头又骚又浪。"
+    },
+    "cos_demon": {
+      "zh": "恶魔装",
+      "en": "She wears a demon outfit with a dark dress and horns, and the fantasy costume emphasizes her waist and chest line.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件恶魔装，黑色裙子和尖角整个糊在身上，她的胸被罩衣整个托起来，她的胯被紧身衣整个勒紧，她的脸又媚又野，整个行头又骚又浪。"
+    },
+    "cos_angel": {
+      "zh": "天使装",
+      "en": "She wears an angel outfit with a white dress and feathered wings, and the ethereal costume emphasizes her waist.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件天使装，白色裙子和羽毛翅膀整个糊在身上，她的胸被罩衣整个托起来，她的胯被紧身衣整个勒紧，她的脸又媚又野，整个行头又骚又浪。"
+    },
+    "cos_pirate": {
+      "zh": "海盗装",
+      "en": "She wears a pirate outfit with a corset top and a tricorn hat, and the adventurous costume emphasizes her waist.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件海盗装，束身罩衣和三角帽整个糊在身上，她的胸被罩衣整个托起来，她的胯被紧身衣整个勒紧，她的脸又媚又野，整个行头又骚又浪。"
+    }
+  }
+}

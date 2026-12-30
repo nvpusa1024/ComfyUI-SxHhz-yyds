@@ -1,0 +1,45 @@
+{
+  "name": "齐屄短裙 Ultra-Short Skirt",
+  "items": {
+    "qibi_jingdian": {
+      "zh": "经典齐屄短裙",
+      "en": "A woman is wearing an ultra-short skirt that barely covers her hips, with the hem sitting at the top of her thighs, so that her waist is emphasized and her leg lines are fully exposed in a daring and bold style.",
+      "top": 0,
+      "bottom": 2,
+      "full": 0,
+      "zh_desc": "她套着一条齐屄短裙，裙摆整个卡在大腿最上面，只盖住她的屁股，她的腰线被勒得又细又长，她的腿线整个被勾出来，她的胸线被托起来，整个行头又透又浪。"
+    },
+    "qibi_niuzaiku": {
+      "zh": "牛仔齐屄短裙",
+      "en": "A woman wears an ultra-short denim skirt with the hem at the top of her thighs, and the denim fabric hugs her hips closely, emphasizing her waist while her leg lines are fully exposed in a casual and daring style.",
+      "top": 0,
+      "bottom": 2,
+      "full": 0,
+      "zh_desc": "她套着一条牛仔齐屄短裙，牛仔布整个勒在她的屁股上，裙摆整个卡在大腿最上面，她的腰线被勒得又细又长，她的腿线整个被勾出来，她的胸线被托起来，整个行头又透又浪。"
+    },
+    "qibi_baizhe": {
+      "zh": "百褶齐屄短裙",
+      "en": "A woman is wearing an ultra-short pleated skirt whose pleats flutter lightly, with the hem at the top of her thighs, emphasizing her waist and fully exposing her leg lines in a youthful schoolgirl style.",
+      "top": 0,
+      "bottom": 2,
+      "full": 0,
+      "zh_desc": "她套着一条百褶齐屄短裙，百褶整个糊在她的身体上，裙摆整个卡在大腿最上面，她的腰线被勒得又细又长，她的腿线整个被勾出来，她的胸线被托起来，整个行头又透又浪。"
+    },
+    "qibi_pijin": {
+      "zh": "皮裙齐屄短裙",
+      "en": "A woman wears an ultra-short leather skirt with shiny leather that hugs her hips, and the hem sits at the top of her thighs, emphasizing her waist while her leg lines are fully exposed in an edgy style.",
+      "top": 0,
+      "bottom": 2,
+      "full": 0,
+      "zh_desc": "她套着一条皮裙齐屄短裙，油亮的皮子整个勒在她的屁股上，裙摆整个卡在大腿最上面，她的腰线被勒得又细又长，她的腿线整个被勾出来，她的胸线被托起来，整个行头又透又浪。"
+    },
+    "qibi_gaokai": {
+      "zh": "高开衩齐屄短裙",
+      "en": "A woman is wearing an ultra-short skirt with a high slit that opens from the hem all the way up toward her waist, leaving her leg lines fully exposed and her waist emphasized in a seductive style.",
+      "top": 0,
+      "bottom": 3,
+      "full": 0,
+      "zh_desc": "她套着一条高开衩齐屄短裙，开衩整个从裙摆一路开到她的腰线上，她的腿线整个被勾出来，她的腰线被勒得又细又长，她的胸线被托起来，整个行头又透又浪。"
+    }
+  }
+}

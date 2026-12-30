@@ -1,0 +1,45 @@
+{
+  "name": "风衣大衣 Trench",
+  "items": {
+    "trench_classic": {
+      "zh": "经典风衣",
+      "en": "A woman wears a classic trench coat with the belt cinching her waist and the collar turned up, and the structured silhouette emphasizes her chest line with an elegant style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件经典风衣，腰带整个勒在她的腰线上，领子整个翻起来，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "trench_open": {
+      "zh": "敞开风衣",
+      "en": "A woman wears an open trench coat with the belt left loose so her inner outfit is visible, and the relaxed drape emphasizes her waist with a sophisticated look.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件敞开风衣，腰带整个松着，把里面的内搭整个露出来，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "trench_longcoat": {
+      "zh": "长大衣",
+      "en": "A woman wears a long overcoat with the hem reaching her calf, and the fitted silhouette emphasizes her waist with an elegant winter style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件长大衣，裙摆整个卡在在小腿上，紧身的剪裁整个把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "trench_cape": {
+      "zh": "斗篷大衣",
+      "en": "A woman wears a cape coat with a flowing drape that moves around her body, and the loose silhouette still emphasizes her waist with an elegant and dramatic style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件斗篷大衣，斗篷整个糊在她的身体上，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "trench_short": {
+      "zh": "短款大衣",
+      "en": "A woman wears a short coat with the hem resting at her waist, and the fitted cut emphasizes her waist and the lines of her legs for a chic look.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件短款大衣，下摆整个卡在在腰线上，紧身的剪裁整个把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

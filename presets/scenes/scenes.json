@@ -1,0 +1,305 @@
+{
+  "name": "场景 Scene",
+  "items": {
+    "bedroom": {
+      "zh": "卧室",
+      "en": "The scene takes place in a cozy bedroom with soft warm lighting, rumpled sheets on the bed, and curtains gently swaying in the breeze.",
+      "zh_desc": "一间灯光昏黄又腻的卧室，床单整个被两个人揉成一团，上面还留着昨夜甩上去的汗渍和精液，窗帘整个开着，街灯的光整个糊在床单上，床脚散落着两件被甩下来的内衣，整个房间泡在一种又热又湿的淫靡气里面，空气里全是体香和汗味混在一起的味道。"
+    },
+    "living_room": {
+      "zh": "客厅",
+      "en": "The scene takes place in a spacious living room with a large sofa, soft cushions, warm lamps, and a TV playing softly in the background.",
+      "zh_desc": "一间灯又暗又腻的客厅，沙发整个被两个人压得整个塌下去，靠垫整个散在地板上，落地灯的光整个糊在沙发背上，沙发缝里还夹着一只被甩下来的长袜，整个房间泡在一种又热又湿的淫靡气里面，空气里全是体香和汗味混在一起的味道。"
+    },
+    "bathroom": {
+      "zh": "浴室",
+      "en": "The scene takes place in a steamy bathroom with glistening tiles, a bathtub filled with foam, and fogged mirrors reflecting the soft light.",
+      "zh_desc": "一间热气整个糊在瓷砖上的浴室，浴缸里整个铺满了泡沫，泡沫里还夹着一片被甩下来的蕾丝，瓷砖上全是水珠，水珠顺着瓷砖往下淌，整个房间泡在一种又热又湿的淫靡气里面，空气里全是水气和体香混在一起的味道。"
+    },
+    "balcony": {
+      "zh": "阳台",
+      "en": "The scene takes place on a sunlit balcony overlooking the city, with potted plants, a railing, and a gentle morning breeze.",
+      "zh_desc": "一个灯光整个糊在城市上面的阳台，盆栽整个摆在栏杆旁边，栏杆上搭着一件被甩下来的薄衫，晚风整个把薄衫吹得整个飘起来，整个阳台泡在一种又凉又腻的淫靡气里面，空气里全是体香和晚风混在一起的味道。"
+    },
+    "kitchen": {
+      "zh": "厨房",
+      "en": "The scene takes place in a modern kitchen with marble countertops, gleaming appliances, and warm light spilling from the range hood.",
+      "zh_desc": "一间灯光整个糊在大理石台面上的厨房，台面上整个摆满了碗碟，台面上还留着一道被甩上去的口水痕，灶台上还贴着一张被揉皱的便签，整个厨房泡在一种又热又腻的淫靡气里面，空气里全是油烟和体香混在一起的味道。"
+    },
+    "study": {
+      "zh": "书房",
+      "en": "The scene takes place in a quiet study lined with bookshelves, a wooden desk, a reading lamp, and a classic armchair.",
+      "zh_desc": "一间灯光整个糊在书架上的书房，书桌整个被两个人压得整个塌下去，书桌上还夹着一支被咬断的笔，书架上整个散落着几本被翻开的书，整个书房泡在一种又暗又腻的淫靡气里面，空气里全是纸味和体香混在一起的味道。"
+    },
+    "classroom": {
+      "zh": "教室",
+      "en": "The scene takes place in an empty classroom with rows of desks, a chalkboard, and daylight streaming through tall windows.",
+      "zh_desc": "一间灯光整个糊在黑板上的教室，课桌整个摆成一排排，黑板上还留着半行被擦掉的板书，课桌腿上还夹着一只被甩下来的发卡，整个教室泡在一种又亮又腻的淫靡气里面，空气里全是粉笔灰和体香混在一起的味道。"
+    },
+    "library": {
+      "zh": "图书馆",
+      "en": "The scene takes place in a grand library with towering bookshelves, long reading tables, and the quiet hush of turning pages.",
+      "zh_desc": "一间灯光整个糊在书架上的图书馆，书架整个高到天花板，长桌上整个摊着一摞被翻开的书，书架上还夹着一张被揉皱的借书卡，整个图书馆泡在一种又暗又腻的淫靡气里面，空气里全是纸味和体香混在一起的味道。"
+    },
+    "office": {
+      "zh": "办公室",
+      "en": "The scene takes place in a sleek office with glass partitions, a large desk, a swivel chair, and city views through floor-to-ceiling windows.",
+      "zh_desc": "一间灯光整个糊在玻璃隔断上的办公室，办公桌整个被两个人压得整个塌下去，转椅上还夹着一只被甩下来的高跟鞋，玻璃隔断上还留着一道被擦掉的口红印，整个办公室泡在一种又冷又腻的淫靡气里面，空气里全是咖啡味和体香混在一起的味道。"
+    },
+    "conference_room": {
+      "zh": "会议室",
+      "en": "The scene takes place in a conference room with a long table, leather chairs, a projector screen, and dimmed ambient lighting.",
+      "zh_desc": "一间灯光整个糊在投影仪上的会议室，长桌整个被两个人压得整个塌下去，皮椅上还夹着一只被甩下来的领带，投影幕上还留着一道被擦掉的激光笔印，整个会议室泡在一种又冷又腻的淫靡气里面，空气里全是咖啡味和体香混在一起的味道。"
+    },
+    "elevator": {
+      "zh": "电梯",
+      "en": "The scene takes place inside a mirror-walled elevator with a soft chime and a ceiling light casting a warm glow.",
+      "zh_desc": "一个灯光整个糊在镜子上的电梯，镜子整个糊在四面墙上，天花板的灯光整个照在地板上，电梯门整个开着，地板上还留着两道被拖出来的水痕，整个电梯泡在一种又冷又腻的淫靡气里面，空气里全是金属味和体香混在一起的味道。"
+    },
+    "staircase": {
+      "zh": "楼梯",
+      "en": "The scene takes place on a winding staircase with polished wooden steps, an iron railing, and dramatic shadows.",
+      "zh_desc": "一段灯光整个糊在木台阶上的楼梯，铁栏杆整个被两个人攥得整个发红，台阶上整个散落着几片被撕开的纸，楼梯转角上还留着一道被擦掉的口红印，整个楼梯泡在一种又暗又腻的淫靡气里面，空气里全是木头味和体香混在一起的味道。"
+    },
+    "hallway": {
+      "zh": "走廊",
+      "en": "The scene takes place in a long hotel corridor with carpeted floors, numbered doors, and dim sconce lighting.",
+      "zh_desc": "一条灯光整个糊在壁灯上的酒店走廊，地毯上整个散落着几片被撕开的纸，走廊尽头还亮着一盏被按灭的灯，门缝里整个漏出一股又热又湿的淫靡气，整个走廊泡在一种又暗又腻的淫靡气里面，空气里全是地毯味和体香混在一起的味道。"
+    },
+    "rooftop": {
+      "zh": "天台",
+      "en": "The scene takes place on a rooftop terrace at dusk, with city lights twinkling below and a cool wind blowing.",
+      "zh_desc": "一个灯光整个糊在城市上面的天台，城市灯光整个在脚下闪，晚风整个把头发吹得整个飘起来，天台边缘还留着一道被擦掉的口红印，整个天台泡在一种又凉又腻的淫靡气里面，空气里全是晚风和体香混在一起的味道。"
+    },
+    "garden": {
+      "zh": "花园",
+      "en": "The scene takes place in a lush garden with blooming flowers, trimmed hedges, a stone path, and dappled sunlight.",
+      "zh_desc": "一个灯光整个糊在花朵上的花园，花整个开得又满又浪，石径上整个散落着几片被踩碎的花瓣，石径旁边还躺着一件被甩下来的薄衫，整个花园泡在一种又甜又腻的淫靡气里面，空气里全是花香和体香混在一起的味道。"
+    },
+    "courtyard": {
+      "zh": "庭院",
+      "en": "The scene takes place in a traditional courtyard with a small pond, stone lanterns, and bamboo swaying in the breeze.",
+      "zh_desc": "一个灯光整个糊在石灯上的庭院，池塘里整个浮着几片被风吹落的花瓣，石灯上整个落着一层薄灰，庭院角落还躺着一件被甩下来的长衫，整个庭院泡在一种又凉又腻的淫靡气里面，空气里全是石味和体香混在一起的味道。"
+    },
+    "park": {
+      "zh": "公园",
+      "en": "The scene takes place in a green park with a grassy lawn, benches, trees, and people strolling in the distance.",
+      "zh_desc": "一个灯光整个糊在草地上的公园，草地整个铺在阳光下面，长椅上整个散落着几片被踩碎的花瓣，长椅旁边还躺着一件被甩下来的薄衫，整个公园泡在一种又亮又腻的淫靡气里面，空气里全是草味和体香混在一起的味道。"
+    },
+    "beach": {
+      "zh": "沙滩",
+      "en": "The scene takes place on a golden beach with gentle waves, soft sand, seashells, and a bright blue sky.",
+      "zh_desc": "一个灯光整个糊在浪花上的沙滩，浪花整个拍在礁石上，沙滩上整个散落着几枚被冲上岸的贝壳，沙滩上整个留着两道被拖出来的脚印，整个沙滩泡在一种又咸又腻的淫靡气里面，空气里全是海风和体香混在一起的味道。"
+    },
+    "seaside": {
+      "zh": "海边",
+      "en": "The scene takes place by the seaside with crashing waves on the rocks, salty air, and seagulls flying overhead.",
+      "zh_desc": "一个灯光整个糊在礁石上的海边，海浪整个拍在礁石上，海风整个把头发吹得整个飘起来，礁石上整个散落着几枚被冲上岸的贝壳，整个海边泡在一种又咸又腻的淫靡气里面，空气里全是海风和体香混在一起的味道。"
+    },
+    "pool": {
+      "zh": "泳池",
+      "en": "The scene takes place beside a crystal-clear swimming pool with turquoise water, loungers, and bright sunlight reflecting off the surface.",
+      "zh_desc": "一个灯光整个糊在水面上的泳池，水整个蓝得发亮，泳池边整个摆着几把躺椅，躺椅上还夹着一件被甩下来的比基尼，整个泳池泡在一种又凉又腻的淫靡气里面，空气里全是水气和体香混在一起的味道。"
+    },
+    "hot_spring": {
+      "zh": "温泉",
+      "en": "The scene takes place in an outdoor hot spring surrounded by rocks and steam rising into the cool mountain air.",
+      "zh_desc": "一个灯光整个糊在蒸汽上的温泉，蒸汽整个从石头缝里冒出来，温泉池里整个浮着一层薄雾，池边还躺着一件被甩下来的薄衫，整个温泉泡在一种又热又湿的淫靡气里面，空气里全是硫磺味和体香混在一起的味道。"
+    },
+    "sauna": {
+      "zh": "桑拿房",
+      "en": "The scene takes place in a wooden sauna with hot stones, steam, and dim warm lighting.",
+      "zh_desc": "一间灯光整个糊在木墙上的桑拿房，热石整个在角落里冒着蒸汽，木墙上整个糊着一层水珠，木架上还夹着一件被汗浸透的毛巾，整个桑拿房泡在一种又热又湿的淫靡气里面，空气里全是木头味和汗味混在一起的味道。"
+    },
+    "gym": {
+      "zh": "健身房",
+      "en": "The scene takes place in a well-equipped gym with treadmills, weights, mirrors, and bright overhead lights.",
+      "zh_desc": "一间灯光整个糊在镜子上的健身房，跑步机整个在角落里转着，镜子前面整个散落着几条被甩下来的毛巾，杠铃上还留着两道被擦掉的汗渍，整个健身房泡在一种又热又腻的淫靡气里面，空气里全是铁锈味和汗味混在一起的味道。"
+    },
+    "yoga_room": {
+      "zh": "瑜伽室",
+      "en": "The scene takes place in a tranquil yoga studio with bamboo mats, incense smoke curling upward, and soft natural light.",
+      "zh_desc": "一间灯光整个糊在垫子上的瑜伽室，竹垫整个铺在地上，香薰的烟整个往上飘，垫子旁边还躺着一件被甩下来的薄衫，整个瑜伽室泡在一种又静又腻的淫靡气里面，空气里全是香薰味和体香混在一起的味道。"
+    },
+    "dance_studio": {
+      "zh": "舞蹈室",
+      "en": "The scene takes place in a dance studio with a mirrored wall, a ballet barre, polished wooden floor, and bright lights.",
+      "zh_desc": "一间灯光整个糊在镜子上的舞蹈室，芭蕾把杆整个卡在墙边，地板上整个散落着几片被撕开的贴纸，镜子前面还留着一道被擦掉的口红印，整个舞蹈室泡在一种又亮又腻的淫靡气里面，空气里全是木头味和体香混在一起的味道。"
+    },
+    "locker_room": {
+      "zh": "更衣室",
+      "en": "The scene takes place in a locker room with rows of metal lockers, wooden benches, and a mirror on the wall.",
+      "zh_desc": "一间灯光整个糊在柜子上的更衣室，金属柜整个排成一排，木凳上整个散落着几条被甩下来的毛巾，镜子前面还留着一道被擦掉的口红印，整个更衣室泡在一种又冷又腻的淫靡气里面，空气里全是金属味和体香混在一起的味道。"
+    },
+    "fitting_room": {
+      "zh": "试衣间",
+      "en": "The scene takes place in a curtained fitting room with a full-length mirror, a small stool, and soft warm lighting.",
+      "zh_desc": "一间灯光整个糊在帘子上的试衣间，帘子整个糊在门口，全身镜整个照在地板上，凳子上还夹着一只被甩下来的高跟鞋，整个试衣间泡在一种又暗又腻的淫靡气里面，空气里全是布料味和体香混在一起的味道。"
+    },
+    "hotel_room": {
+      "zh": "酒店房间",
+      "en": "The scene takes place in a luxurious hotel room with a king bed, white linens, a minibar, and floor-to-ceiling windows.",
+      "zh_desc": "一间灯光整个糊在吊灯上的酒店房间，大床整个铺着白床单，床单上整个散落着几片被撕开的纸，迷你吧上整个摆满了空瓶，整个酒店房间泡在一种又冷又腻的淫靡气里面，空气里全是香氛和体香混在一起的味道。"
+    },
+    "suite": {
+      "zh": "总统套房",
+      "en": "The scene takes place in a grand presidential suite with chandeliers, velvet furniture, and a panoramic city view.",
+      "zh_desc": "一间灯光整个糊在吊灯上的总统套房，吊灯整个亮在天花板上，丝绒家具整个摆在落地窗前面，窗台上还躺着一件被甩下来的薄衫，整个总统套房泡在一种又暗又腻的淫靡气里面，空气里全是香氛和体香混在一起的味道。"
+    },
+    "car": {
+      "zh": "车内",
+      "en": "The scene takes place inside a parked car with leather seats, a soft interior light, and rain on the windshield.",
+      "zh_desc": "一台灯光整个糊在真皮座椅上的车内，雨点整个打在车窗上，座椅上整个散落着几片被撕开的纸，仪表台上还夹着一张被揉皱的纸巾，整个车内泡在一种又闷又腻的淫靡气里面，空气里全是皮革味和体香混在一起的味道。"
+    },
+    "subway": {
+      "zh": "地铁",
+      "en": "The scene takes place inside a subway car with handrails, bright fluorescent lights, and a few passengers.",
+      "zh_desc": "一节灯光整个糊在拉手上的地铁车厢，拉手整个卡在天花板上，车厢里整个亮着惨白的日光灯，座椅上整个散落着几片被撕开的纸，整个地铁车厢泡在一种又冷又腻的淫靡气里面，空气里全是金属味和体香混在一起的味道。"
+    },
+    "bus": {
+      "zh": "公交车",
+      "en": "The scene takes place on a city bus with rows of seats, a pole to hold, and the rumble of the engine.",
+      "zh_desc": "一辆灯光整个糊在扶手上的公交车，扶手整个卡在天花板上，车厢里整个亮着惨白的日光灯，座椅上整个散落着几片被撕开的纸，整个公交车泡在一种又冷又腻的淫靡气里面，空气里全是金属味和体香混在一起的味道。"
+    },
+    "airplane": {
+      "zh": "飞机舱",
+      "en": "The scene takes place inside an airplane cabin with reclining seats, a small window, and soft blue cabin lighting.",
+      "zh_desc": "一架灯光整个糊在机舱窗上的飞机舱，机舱窗整个亮着淡蓝色的灯，座椅上整个散落着几片被撕开的纸，小桌板上还夹着一张被揉皱的登机牌，整个飞机舱泡在一种又闷又腻的淫靡气里面，空气里全是机舱味和体香混在一起的味道。"
+    },
+    "yacht": {
+      "zh": "游艇",
+      "en": "The scene takes place on a luxury yacht deck with white sails, teak flooring, and the open sea stretching to the horizon.",
+      "zh_desc": "一个灯光整个糊在甲板上的游艇，白色帆整个张在船身上，甲板整个铺着橡木，甲板上还躺着一件被甩下来的薄衫，整个游艇泡在一种又咸又腻的淫靡气里面，空气里全是海风和体香混在一起的味道。"
+    },
+    "forest": {
+      "zh": "森林",
+      "en": "The scene takes place in a deep forest with tall trees, mossy ground, shafts of sunlight, and the chirping of birds.",
+      "zh_desc": "一片灯光整个糊在树影上的森林，树整个高到看不见顶，地面上整个铺着厚苔藓，地面上还躺着一件被甩下来的薄衫，整个森林泡在一种又暗又腻的淫靡气里面，空气里全是树叶味和体香混在一起的味道。"
+    },
+    "snowfield": {
+      "zh": "雪原",
+      "en": "The scene takes place in a vast snowfield with pristine white snow, falling flakes, and a pale winter sun.",
+      "zh_desc": "一片灯光整个糊在雪花上的雪原，雪整个白得发亮，雪花整个往下落，雪地上还留着两道被拖出来的脚印，整个雪原泡在一种又冷又腻的淫靡气里面，空气里全是雪味和体香混在一起的味道。"
+    },
+    "grassland": {
+      "zh": "草原",
+      "en": "The scene takes place on a boundless grassland with tall grass waving, wildflowers, and a dramatic sky.",
+      "zh_desc": "一片灯光整个糊在草浪上的草原，草整个在风里摇，草原上整个散落着几朵被踩碎的花，草原上整个留着两道被拖出来的脚印，整个草原泡在一种又亮又腻的淫靡气里面，空气里全是草味和体香混在一起的味道。"
+    },
+    "desert": {
+      "zh": "沙漠",
+      "en": "The scene takes place in a golden desert with rolling dunes, rippled sand, and the heat shimmering on the horizon.",
+      "zh_desc": "一片灯光整个糊在沙丘上的沙漠，沙丘整个在热浪里晃，沙漠上整个散落着几块被风磨圆的石头，沙漠上整个留着两道被拖出来的脚印，整个沙漠泡在一种又热又腻的淫靡气里面，空气里全是沙味和体香混在一起的味道。"
+    },
+    "cave": {
+      "zh": "洞穴",
+      "en": "The scene takes place inside a dim cave with stalactites, damp stone, and a faint glow from an unseen source.",
+      "zh_desc": "一个灯光整个糊在钟乳石上的洞穴，钟乳石整个挂在天花板上，地面上整个铺着湿石头，地面上还躺着一件被甩下来的薄衫，整个洞穴泡在一种又冷又湿的淫靡气里面，空气里全是石头味和体香混在一起的味道。"
+    },
+    "ruins": {
+      "zh": "废墟",
+      "en": "The scene takes place among ancient ruins with crumbling columns, scattered stones, and overgrown vines.",
+      "zh_desc": "一片灯光整个糊在断柱上的废墟，断柱整个倒在地上，地面上整个散落着几块被砸碎的石头，断柱上整个爬满了藤蔓，整个废墟泡在一种又暗又腻的淫靡气里面，空气里全是石头味和体香混在一起的味道。"
+    },
+    "castle": {
+      "zh": "古堡",
+      "en": "The scene takes place in a medieval castle hall with stone walls, tapestries, candlelight, and a grand fireplace.",
+      "zh_desc": "一个灯光整个糊在石墙上的古堡，石墙整个高到看不见顶，墙上整个挂着几幅被撕开的挂毯，墙上还留着一道被擦掉的蜡烛印，整个古堡泡在一种又暗又腻的淫靡气里面，空气里全是石头味和体香混在一起的味道。"
+    },
+    "church": {
+      "zh": "教堂",
+      "en": "The scene takes place in a cathedral with tall stained-glass windows, wooden pews, and colored light falling on the floor.",
+      "zh_desc": "一个灯光整个糊在彩窗上的教堂，彩窗整个亮在天花板上，长椅整个排成一排排，长椅上还夹着一只被甩下来的手套，整个教堂泡在一种又静又腻的淫靡气里面，空气里全是木味和体香混在一起的味道。"
+    },
+    "shrine": {
+      "zh": "神社",
+      "en": "The scene takes place at a traditional shrine with a torii gate, stone lanterns, and cherry blossoms drifting in the wind.",
+      "zh_desc": "一个灯光整个糊在鸟居上的神社，鸟居整个卡在门口，石灯整个亮在角落里，地上整个飘落着几片樱花，整个神社泡在一种又静又腻的淫靡气里面，空气里全是木味和体香混在一起的味道。"
+    },
+    "pavilion": {
+      "zh": "亭台",
+      "en": "The scene takes place in a classical pavilion with curved eaves, red pillars, and a lotus pond beside it.",
+      "zh_desc": "一个灯光整个糊在飞檐上的亭台，飞檐整个卡在石柱上，石柱下面还躺着一块被砸碎的石凳，亭台下面还躺着一件被甩下来的薄衫，整个亭台泡在一种又静又腻的淫靡气里面，空气里全是石头味和体香混在一起的味道。"
+    },
+    "art_studio": {
+      "zh": "画室",
+      "en": "The scene takes place in an artist's studio with canvases on easels, paint splatters, and north-facing window light.",
+      "zh_desc": "一间灯光整个糊在画架上的画室，画布整个卡在画架上，地面上整个散落着几片被撕开的纸，地面上还躺着一只被翻倒的颜料罐，整个画室泡在一种又暗又腻的淫靡气里面，空气里全是颜料味和体香混在一起的味道。"
+    },
+    "photo_studio": {
+      "zh": "摄影棚",
+      "en": "The scene takes place in a professional photo studio with softbox lights, seamless backdrop, and camera equipment.",
+      "zh_desc": "一间灯光整个糊在柔光箱上的摄影棚，背景纸整个铺在地板上，柔光箱整个亮在天花板上，地面上还躺着一件被甩下来的薄衫，整个摄影棚泡在一种又亮又腻的淫靡气里面，空气里全是灯光味和体香混在一起的味道。"
+    },
+    "theater_backstage": {
+      "zh": "剧院后台",
+      "en": "The scene takes place backstage at a theater with costume racks, makeup mirrors with bulbs, and dim work lights.",
+      "zh_desc": "一个灯光整个糊在化妆镜上的剧院后台，化妆镜整个亮在墙边，衣架整个挂着几件被揉皱的戏服，化妆镜上整个散落着几片被撕开的纸，整个剧院后台泡在一种又暗又腻的淫靡气里面，空气里全是粉味和体香混在一起的味道。"
+    },
+    "dressing_room": {
+      "zh": "化妆间",
+      "en": "The scene takes place in a glamorous dressing room with a lit makeup mirror, plush chair, and wardrobe of costumes.",
+      "zh_desc": "一间灯光整个糊在化妆镜上的化妆间，化妆镜整个亮在墙边，丝绒椅上还夹着一只被甩下来的高跟鞋，衣柜上整个散落着几件被揉皱的戏服，整个化妆间泡在一种又暗又腻的淫靡气里面，空气里全是粉味和体香混在一起的味道。"
+    },
+    "bar": {
+      "zh": "酒吧",
+      "en": "The scene takes place in a dim bar with neon lights, a long counter, bottles on shelves, and moody music.",
+      "zh_desc": "一个灯光整个糊在霓虹灯上的酒吧，吧台整个亮在墙边，酒瓶整个摆在架子上，吧台上还留着一道被擦掉的口红印，整个酒吧泡在一种又暗又腻的淫靡气里面，空气里全是酒味和体香混在一起的味道。"
+    },
+    "nightclub": {
+      "zh": "夜店",
+      "en": "The scene takes place in a pulsing nightclub with strobe lights, a dance floor, and a thumping bass.",
+      "zh_desc": "一个灯光整个糊在频闪灯上的夜店，舞池整个亮在地板上，低音炮整个在墙边震着，舞池上整个散落着几片被撕开的纸，整个夜店泡在一种又暗又腻的淫靡气里面，空气里全是酒味和体香混在一起的味道。"
+    },
+    "karaoke": {
+      "zh": "KTV包间",
+      "en": "The scene takes place in a karaoke room with a big screen, colorful lights, a sofa, and a low table.",
+      "zh_desc": "一个灯光整个糊在屏幕上的KTV包间，屏幕整个亮在墙上，沙发上还夹着一只被咬开的麦克风，矮桌上整个摆满了空瓶，整个KTV包间泡在一种又暗又腻的淫靡气里面，空气里全是酒味和体香混在一起的味道。"
+    },
+    "cinema": {
+      "zh": "电影院",
+      "en": "The scene takes place in a darkened cinema with rows of seats, a glowing screen, and the faint rustle of popcorn.",
+      "zh_desc": "一个灯光整个糊在银幕上的电影院，银幕整个亮在天花板上，座椅上整个散落着几片被撕开的纸，座椅扶手上还留着一道被擦掉的口红印，整个电影院泡在一种又暗又腻的淫靡气里面，空气里全是爆米花香和体香混在一起的味道。"
+    },
+    "camping_tent": {
+      "zh": "露营帐篷",
+      "en": "The scene takes place inside a camping tent with a sleeping bag, a lantern, and the sound of crickets outside.",
+      "zh_desc": "一个灯光整个糊在帐篷里的露营帐篷，睡袋整个铺在地上，灯笼整个亮在角落里，帐篷里还躺着一件被甩下来的薄衫，整个露营帐篷泡在一种又闷又腻的淫靡气里面，空气里全是帐篷布味和体香混在一起的味道。"
+    },
+    "rv": {
+      "zh": "房车",
+      "en": "The scene takes place inside a cozy RV with a small bed, a kitchenette, and a window showing the open road.",
+      "zh_desc": "一个灯光整个糊在窗上的房车，小床整个卡在角落里，小厨房整个摆在窗边，窗台上还躺着一件被甩下来的薄衫，整个房车泡在一种又闷又腻的淫靡气里面，空气里全是金属味和体香混在一起的味道。"
+    },
+    "greenhouse": {
+      "zh": "温室花房",
+      "en": "The scene takes place in a glass greenhouse filled with exotic plants, hanging vines, and warm humid air.",
+      "zh_desc": "一个灯光整个糊在玻璃上的温室花房，玻璃整个糊在天花板上，藤蔓整个挂在架子上，地面上还躺着一件被甩下来的薄衫，整个温室花房泡在一种又热又湿的淫靡气里面，空气里全是植物味和体香混在一起的味道。"
+    },
+    "observatory": {
+      "zh": "观景台",
+      "en": "The scene takes place on an observation deck high above the city, with wind, railings, and a panoramic vista.",
+      "zh_desc": "一个灯光整个糊在栏杆上的观景台，栏杆整个卡在边缘，观景台上还躺着一件被甩下来的薄衫，城市灯光整个在脚下闪，整个观景台泡在一种又凉又腻的淫靡气里面，空气里全是风味和体香混在一起的味道。"
+    },
+    "cruise_ship_cabin": {
+      "zh": "邮轮舱房",
+      "en": "The scene takes place in a cruise ship cabin with a porthole window, compact bunk, and ocean view.",
+      "zh_desc": "一个灯光整个糊在舷窗上的邮轮舱房，舷窗整个卡在墙上，小床整个卡在角落里，窗台上还躺着一件被甩下来的薄衫，整个邮轮舱房泡在一种又闷又腻的淫靡气里面，空气里全是金属味和体香混在一起的味道。"
+    },
+    "gym_sauna_area": {
+      "zh": "泳池休息区",
+      "en": "The scene takes place in a poolside relaxation area with loungers, umbrellas, and cold drinks on a small table.",
+      "zh_desc": "一个灯光整个糊在躺椅上的泳池休息区，躺椅整个摆在遮阳伞下面，冷饮整个摆在冰桶里，躺椅上还夹着一件被甩下来的比基尼，整个泳池休息区泡在一种又热又腻的淫靡气里面，空气里全是水气和体香混在一起的味道。"
+    },
+    "bamboo_forest": {
+      "zh": "竹林",
+      "en": "The scene takes place in a serene bamboo forest with tall green stalks, rustling leaves, and dappled sunlight.",
+      "zh_desc": "一片灯光整个糊在竹叶上的竹林，竹子整个高到看不见顶，竹叶整个在风里摇，地面上还躺着一件被甩下来的薄衫，整个竹林泡在一种又静又腻的淫靡气里面，空气里全是竹叶味和体香混在一起的味道。"
+    },
+    "waterfall": {
+      "zh": "瀑布",
+      "en": "The scene takes place beside a cascading waterfall with mist rising, mossy rocks, and a rainbow in the spray.",
+      "zh_desc": "一个灯光整个糊在水雾上的瀑布，瀑布整个从石头上冲下来，水雾整个糊在石头上，石头上还躺着一件被甩下来的薄衫，整个瀑布泡在一种又凉又湿的淫靡气里面，空气里全是水雾和体香混在一起的味道。"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "包臀鱼尾裙 Bodycon",
+  "items": {
+    "bodycon_pencil": {
+      "zh": "包臀裙",
+      "en": "She wears a bodycon pencil skirt that hugs her hips and emphasizes her waist and leg lines in a polished office style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一条包臀铅笔裙，整个裹着她的屁股，把她的腰和腿线勾得又长又浪，她的胸被罩衫整个托起来，裙摆贴着她的屁股晃，整个人又挺又骚。"
+    },
+    "bodycon_mermaid": {
+      "zh": "鱼尾裙",
+      "en": "She wears a mermaid skirt that hugs her hips and thighs before flaring out at the hem, emphasizing her waist in an elegant silhouette.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一条鱼尾裙，整个裹着她的屁股和大腿，裙摆在膝下整个甩开，把她的腰勒得又细又长，她的胸被罩衫整个托起来，她的腿线被勾得又长又浪，整个行头又挺又骚。"
+    },
+    "bodycon_onestep": {
+      "zh": "一步裙",
+      "en": "She wears a one-step skirt with a straight, narrow cut that hugs her hips and emphasizes her waist in a refined office style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一条一步包臀裙，又直又窄的剪裁整个裹着她的屁股，把她的腰勒得又细又长，她的胸被罩衫整个托起来，她的腿线被勾得又长又浪，整个人又挺又骚。"
+    },
+    "bodycon_dress": {
+      "zh": "包臀连衣裙",
+      "en": "She wears a bodycon dress that hugs every curve of her body, emphasizing her waist and chest line in a sleek evening style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件包臀连衣裙，整个裹着她的每一道曲线，把她的腰和胸线勒得又紧又浪，她的胸被罩衫整个托起来，她的胯被裙摆整个勒紧，整个人又挺又骚。"
+    },
+    "bodycon_highslit": {
+      "zh": "高开衩包臀裙",
+      "en": "She wears a bodycon skirt with a high slit that opens up to her hip, emphasizing her waist and leg lines in a seductive style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一条高开衩包臀裙，开衩一路开到髋上，把她的腿线整个露出来，把她的腰勒得又细又长，她的胸被罩衫整个托起来，她的腿线被勾得又长又浪，整个人又挺又骚。"
+    }
+  }
+}

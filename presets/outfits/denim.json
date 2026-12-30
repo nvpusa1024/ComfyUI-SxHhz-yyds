@@ -1,0 +1,45 @@
+{
+  "name": "牛仔风 Denim",
+  "items": {
+    "denim_jacket": {
+      "zh": "牛仔外套",
+      "en": "The woman wears a denim jacket left open over a simple top, with the open front drawing attention to her waist and giving her a relaxed, casual look.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件牛仔外套，前面整个敞着，只露出一件薄薄的罩衫，她的腰整个被敞开的门襟勾出来，牛仔的粗布整个裹在她的肩线和大腿外面，她的腿线被敞开的门襟整个露出来，整个人又野又浪。"
+    },
+    "denim_skirt": {
+      "zh": "牛仔裙",
+      "en": "The woman wears an A-line denim skirt that cinches at the waist and emphasizes the lines of her legs, creating an easygoing casual style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一条A字牛仔裙，裙腰整个勒在她的胯上，把她的腿线勾得又长又浪，牛仔的粗布整个裹在她的屁股和大腿外面，她的腿线被勾得又长又浪，整个行头又野又浪。"
+    },
+    "denim_ripped": {
+      "zh": "破洞牛仔",
+      "en": "The woman wears ripped denim shorts with frayed holes that reveal her thighs, while the fitted waist and long leg lines give the outfit an edgy, casual feel.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一条破洞牛仔短裤，磨破的洞整个开在大腿上，把她的腿线整个露出来，紧身的裤腰整个勒在她的胯上，她的腿线被勾得又长又浪，破洞的毛边随着她走路的节奏一下一下地晃，整个人又野又浪。"
+    },
+    "denim_dress": {
+      "zh": "牛仔连衣裙",
+      "en": "The woman wears a fitted denim dress that hugs her silhouette, with the waist nipped in and the chest line subtly defined in a casual style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件紧身的牛仔连衣裙，整个裹着她的身材，裙腰整个勒在她的胯上，她的胸线被牛仔布整个勾出来，她的腿线被勾得又长又浪，整个行头又紧又浪。"
+    },
+    "denim_overalls": {
+      "zh": "牛仔背带裤",
+      "en": "The woman wears denim overalls over a shirt, with the straps framing her shoulders and the waist emphasized for a playful, casual look.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件牛仔背带裤，背带整个卡在她的肩线上面，把她的肩线勾得又硬又浪，紧身的裤腰整个勒在她的胯上，她的腿线被勾得又长又浪，背带随着她走路的节奏一下一下地晃，整个人又野又浪。"
+    }
+  }
+}

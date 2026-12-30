@@ -1,0 +1,77 @@
+{
+  "name": "旗袍 Cheongsam",
+  "items": {
+    "cheongsam_red_gold": {
+      "zh": "红底金花旗袍",
+      "en": "She wears a red cheongsam decorated with golden floral patterns, and the high slit rises to mid-thigh while the fitted dress hugs her body, with the skirt hem reaching her knees, the cheongsam lifting her chest, and her leg lines clearly emphasized.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件红底金花旗袍，高开衩一路开到大腿中间，紧身的剪裁整个裹着她的身体，裙摆到膝盖，旗袍把她的胸整个托起来，她的腿线被勾得又长又浪，高开衩随着她走路的节奏一下一下地晃，把她的腿线整个甩出来。"
+    },
+    "cheongsam_black_dragon": {
+      "zh": "黑底龙纹旗袍",
+      "en": "She wears a black cheongsam embroidered with dragon patterns, and the high slit reveals her legs while the fitted dress hugs her body, with the skirt hem at her knees and the cheongsam lifting her chest.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件黑底龙纹旗袍，高开衩把她的腿线整个露出来，紧身的剪裁整个裹着她的身体，裙摆到膝盖，旗袍把她的胸整个托起来，她的腿线被勾得又长又浪，高开衩随着她走路的节奏一下一下地晃。"
+    },
+    "cheongsam_white": {
+      "zh": "白底素面旗袍",
+      "en": "She wears a plain-white cheongsam with a high slit, and the fitted dress hugs her body with the skirt hem at her knees, lifting her chest and emphasizing her leg lines.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件白底素面旗袍，高开衩一路开到大腿，紧身的剪裁整个裹着她的身体，裙摆到膝盖，旗袍把她的胸整个托起来，她的腿线被勾得又长又浪，高开衩随着她走路的节奏一下一下地晃。"
+    },
+    "cheongsam_purple_butterfly": {
+      "zh": "紫底蝶纹旗袍",
+      "en": "She wears a purple cheongsam patterned with butterflies, and the high slit opens along her leg while the fitted dress hugs her body, with the skirt hem at her knees and the cheongsam lifting her chest.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件紫底蝶纹旗袍，高开衩一路开到大腿，紧身的剪裁整个裹着她的身体，裙摆到膝盖，旗袍把她的胸整个托起来，她的腿线被勾得又长又浪，高开衩随着她走路的节奏一下一下地晃。"
+    },
+    "cheongsam_cyan_landscape": {
+      "zh": "青底山水旗袍",
+      "en": "She wears a cyan cheongsam printed with a landscape design, and the high slit reveals her legs while the fitted dress hugs her body, with the skirt hem at her knees and the cheongsam lifting her chest.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件青底山水旗袍，高开衩把她的腿线整个露出来，紧身的剪裁整个裹着她的身体，裙摆到膝盖，旗袍把她的胸整个托起来，她的腿线被勾得又长又浪，高开衩随着她走路的节奏一下一下地晃。"
+    },
+    "cheongsam_gold_cloud": {
+      "zh": "金底云纹旗袍",
+      "en": "She wears a gold cheongsam patterned with cloud motifs, and the high slit rises to mid-thigh while the fitted dress hugs her body, with the skirt hem at her knees and the cheongsam lifting her chest.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件金底云纹旗袍，高开衩一路开到大腿中间，紧身的剪裁整个裹着她的身体，裙摆到膝盖，旗袍把她的胸整个托起来，她的腿线被勾得又长又浪，高开衩随着她走路的节奏一下一下地晃。"
+    },
+    "cheongsam_porcelain": {
+      "zh": "青花瓷纹旗袍",
+      "en": "She wears a blue-and-white porcelain-patterned cheongsam with a high slit, and the fitted dress hugs her body with the skirt hem at her knees, lifting her chest and emphasizing her leg lines.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件青花瓷纹旗袍，高开衩一路开到大腿，紧身的剪裁整个裹着她的身体，裙摆到膝盖，旗袍把她的胸整个托起来，她的腿线被勾得又长又浪，高开衩随着她走路的节奏一下一下地晃。"
+    },
+    "cheongsam_tulle": {
+      "zh": "旗袍+薄纱",
+      "en": "She wears a cheongsam draped with a sheer tulle cape that flows over her body, and the high slit opens along her leg while the skirt fits closely and barely conceals her beneath the transparent fabric.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一件旗袍，外面罩着一层透明薄纱，整个糊在她的身体上，高开衩一路开到大腿，裙摆贴着她的身体，薄纱在她身上整个透开，她的皮肤从纱下面整个透出来，她的胸被旗袍整个托起来，她的腿线被勾得又长又浪。"
+    },
+    "cheongsam_sheer": {
+      "zh": "透视旗袍",
+      "en": "She wears a sheer cheongsam made of tulle fabric through which the silhouette of her underwear is faintly visible, and the high slit and fitted skirt emphasize her leg lines while barely covering her.",
+      "top": 3,
+      "bottom": 3,
+      "full": 3,
+      "zh_desc": "她套着一件透视旗袍，面料整个是透的，她的内衣轮廓从布料下面整个透出来，高开衩和紧身的裙摆把她的腿线勾得又长又浪，她的胸被旗袍整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "职场制服 Work Uniform",
+  "items": {
+    "secretary": {
+      "zh": "女秘书装",
+      "en": "A woman wears secretary attire with a white blouse whose collar is left open, and the blouse is tucked into the waist of a black pencil skirt that ends at mid-thigh; sheer stockings hug her legs and high heels complete the look, while the fitted blouse gently lifts her chest.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套女秘书装，白衬衫整个塞进裙腰里，领子整个敞着，把她的胸线整个露出来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "teacher": {
+      "zh": "女教师装",
+      "en": "A woman wears teacher attire with a black V-neck sweater cut deep toward her chest, paired with a plaid skirt that ends at mid-thigh; the sweater hem rides up to reveal her belly, while stockings and high heels finish the look and the knit lifts her chest.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套女教师装，黑色V领毛衣整个开到她的胸线上，配一条格纹裙，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "nurse": {
+      "zh": "护士装",
+      "en": "A woman wears nurse attire with a white nurse skirt that ends at mid-thigh, and the open collar draws attention to her chest while the skirt lifts it softly; stockings and a nurse cap complete the outfit and the short hem emphasizes her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套护士装，白色护士裙整个卡在大腿中间，领子整个敞着，把她的胸线整个露出来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "police": {
+      "zh": "女警装",
+      "en": "A woman wears a police uniform with the collar of her dark blue shirt left open, and the black trousers hug her legs while a belt cinches her waist; handcuffs rest on the table nearby, and the fitted uniform lifts her chest and emphasizes her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套女警装，深蓝色衬衫整个敞着，把她的胸线整个露出来，黑色裤子整个勒在她的腿线上，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "flight_attendant": {
+      "zh": "空姐装",
+      "en": "A woman wears a flight attendant uniform with a red dress that ends at mid-thigh, and the dress hugs the curves of her body to lift her chest while stockings and high heels complete the look and emphasize her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套空姐装，红色连衣裙整个卡在大腿中间，整个裹着她的曲线，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

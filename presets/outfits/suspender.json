@@ -1,0 +1,45 @@
+{
+  "name": "吊带背带装 Suspenders",
+  "items": {
+    "suspender_dress": {
+      "zh": "吊带裙",
+      "en": "A woman wears a silky slip dress with thin straps, and the fabric clings softly to her body, emphasizing her waist and chest line with an elegant style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件吊带裙，细细的带子整个勒在她的肩线上，柔软的面料整个糊在她的身体上，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "suspender_pants": {
+      "zh": "背带裤",
+      "en": "A woman wears suspender pants over a shirt, and the straps frame her upper body in a casual way, highlighting her waist and the lines of her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一条背带裤，背带整个卡在她的肩线上，上面罩着一件罩衫，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "suspender_skirt": {
+      "zh": "背带裙",
+      "en": "A woman wears a suspender skirt over a blouse, and the straps add a youthful touch while emphasizing her waist and the graceful lines of her legs.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一条背带裙，背带整个卡在她的肩线上，上面罩着一件罩衫，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "suspender_denim": {
+      "zh": "牛仔背带",
+      "en": "A woman wears a denim suspender skirt over a crisp white shirt, and the straps create a relaxed casual look that draws attention to her waist.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一条牛仔背带裙，背带整个卡在她的肩线上，上面罩着一件挺括的白衬衫，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "suspender_camisole": {
+      "zh": "吊带背心",
+      "en": "A woman wears a camisole top with thin straps, and the lightweight fabric highlights her chest line and waist with a breezy summer style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件吊带背心，细细的带子整个勒在她的肩线上，轻薄的面料整个托起她的胸线，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

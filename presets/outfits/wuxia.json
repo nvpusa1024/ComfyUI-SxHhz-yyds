@@ -1,0 +1,53 @@
+{
+  "name": "古风武侠 Ancient Wuxia",
+  "items": {
+    "wuxia_cloak": {
+      "zh": "古装襦裙+披风",
+      "en": "A woman wears an ancient-style ruqun beneath a cloak that flutters over her body, and the ruqun fits her figure while the long skirt hem reaches her ankles; the cloak flows over her legs with a crossed collar, and the sheer layers make the outfit barely there.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一件古装襦裙，外面罩着一件披风，整个糊在她的身体上，里面是一件紧身的襦裙，把她的胸线整个托起来，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    },
+    "wuxia_fitted": {
+      "zh": "武侠劲装",
+      "en": "A woman wears a fitted wuxia outfit whose tight fabric hugs the curves of her body, and the design emphasizes her shoulder lines while the snug fit leaves subtle pressure marks under her arms and legs; the outfit lifts her chest and highlights her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件武侠劲装，紧身的布料整个糊在她的身体上，把她的胸线整个托起来，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    },
+    "wuxia_skirt_belt": {
+      "zh": "古装长裙+腰带",
+      "en": "A woman wears an ancient-style long skirt with a waist belt that leaves gentle pressure marks at her waist, and the fitting skirt falls to her ankles; the long skirt lifts her chest and emphasizes the lines of her legs.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件古装长裙，腰带整个勒在她的腰线上，在她的皮肤上勒出一道道浅浅的红印，紧身的剪裁整个把她的胸线整个托起来，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    },
+    "wuxia_bijia": {
+      "zh": "古装比甲",
+      "en": "A woman wears an ancient-style sleeveless bijia over a short ru, and the fitting vest reveals her belly while wide sleeves drape around her arms; the lines of her legs are emphasized and her belly muscles remain faintly visible.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件古装比甲，无袖的罩衫整个糊在她的身体上，把她的肚子整个露出来，紧身的剪裁整个把她的胸线整个托起来，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    },
+    "wuxia_cape": {
+      "zh": "古装+斗篷",
+      "en": "A woman wears an ancient-style outfit beneath a hooded cape that flutters over her body, and the crossed collar and fitting fabric shape her figure; the cape hides her legs while flowing over them, and the ancient outfit lifts her chest.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一件古装斗篷，斗篷整个糊在她的身体上，里面是一件紧身的罩衫，把她的胸线整个托起来，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    },
+    "wuxia_ribbon": {
+      "zh": "古装+飘带",
+      "en": "A woman wears an ancient-style outfit with flowing ribbons that wrap and flutter around her body, and the fitting garment falls in a long skirt to her ankles; the outfit lifts her chest and emphasizes the lines of her legs.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一件古装飘带，长长的飘带整个糊在她的身体上，把她的胸线整个托起来，把她的腿线勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "女仆装 Maid",
+  "items": {
+    "maid_classic": {
+      "zh": "经典女仆装",
+      "en": "The woman is wearing a classic maid uniform consisting of a black dress with a white apron, frilly hem and lace trim, and the knee-length skirt with the fitted bodice emphasizes her chest line.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套经典女仆装，一件黑色连衣裙上面罩着一件白色围裙，裙摆整个卡在膝盖上面，蕾丝和花边整个缀在裙摆上，紧身的罩衣整个托起她的胸线，把她的腰线勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "maid_lace": {
+      "zh": "蕾丝女仆装",
+      "en": "The woman is wearing a lace maid uniform made of black lace with a white lace apron, and the frilly trims and delicate fabric emphasize her chest line in a refined and romantic style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一套蕾丝女仆装，黑色的蕾丝上面罩着一件白色蕾丝围裙，花边和精致的面料整个缀在身上，把她的胸线整个托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "maid_bw": {
+      "zh": "黑白女仆装",
+      "en": "The woman is wearing a black-and-white maid uniform with a white apron over a black dress, and the frilly sleeves with the fitted waist highlight her figure in an elegant style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套黑白女仆装，白色围裙整个罩在黑色连衣裙上，花边的袖子整个糊在她的身体上，紧身的罩衣整个托起她的胸线，把她的腰线勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "maid_short": {
+      "zh": "短裙女仆装",
+      "en": "The woman is wearing a short maid uniform with the skirt reaching mid-thigh, and the frilly hem of the black dress with a white apron draws attention to her leg lines.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套短裙女仆装，裙摆整个卡在大腿中间，黑色连衣裙上面罩着一件白色围裙，花边整个缀在裙摆上，把她的腿线整个勾出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又透又浪。"
+    },
+    "maid_catear": {
+      "zh": "猫耳女仆装",
+      "en": "The woman is wearing a cat-ear maid uniform with a cat ear headband, and the black dress with a white apron and frilly trim gives her a playful and cute style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套猫耳女仆装，猫耳朵的发箍整个卡在她的头上，黑色连衣裙上面罩着一件白色围裙，花边整个缀在裙摆上，把她的胸线整个托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "maid_maid2": {
+      "zh": "兔女仆装",
+      "en": "The woman is wearing a bunny maid uniform with bunny ears, and the black dress with a white apron and frilly hem emphasizes her chest line in a playful style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套兔女仆装，兔耳朵整个卡在她的头上，黑色连衣裙上面罩着一件白色围裙，花边整个缀在裙摆上，把她的胸线整个托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    }
+  }
+}

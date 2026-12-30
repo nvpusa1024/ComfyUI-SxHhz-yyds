@@ -1,0 +1,45 @@
+{
+  "name": "瑜伽运动服 Yoga",
+  "items": {
+    "yoga_set": {
+      "zh": "瑜伽套装",
+      "en": "A woman wears a yoga outfit consisting of a sports bra and leggings, and the flexible fabric emphasizes her waist and the lines of her legs with an athletic style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件瑜伽套装，运动Bra和紧身裤，柔软的面料整个把她的腰线和腿线勒出来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "yoga_sportsbra": {
+      "zh": "运动Bra+紧身裤",
+      "en": "A woman wears a sports bra with tight leggings that expose her midriff, and the snug fit emphasizes her waist and the lines of her legs with a fitness style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件运动Bra和一条紧身裤，把她的肚子整个露出来，紧身的剪裁整个把她的腰线和腿线勒出来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "yoga_leggings": {
+      "zh": "紧身瑜伽裤",
+      "en": "A woman wears high-waist yoga leggings paired with a sports top, and the high waistband emphasizes her waist while the leggings highlight the lines of her legs with a fitness style.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件高腰瑜伽裤，高腰的裤腰整个勒在她的腰线上，紧身裤整个勒在她的腿线上，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "yoga_tank": {
+      "zh": "背心瑜伽服",
+      "en": "A woman wears a yoga tank top with leggings, and the breathable outfit emphasizes her waist and the lines of her legs with an active style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件背心瑜伽服，背心和紧身裤，透气的剪裁整个把她的腰线和腿线勒出来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "yoga_hoodie": {
+      "zh": "运动外套瑜伽",
+      "en": "A woman wears a sports hoodie over yoga leggings with the hoodie left open, and the layered athletic look emphasizes her waist.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件运动外套瑜伽，运动外套整个敞着，把里面的瑜伽裤整个露出来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

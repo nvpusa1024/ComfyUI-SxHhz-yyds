@@ -1,0 +1,53 @@
+{
+  "name": "泳装比基尼 Bikini",
+  "items": {
+    "bikini_classic": {
+      "zh": "经典比基尼",
+      "en": "She wears a classic bikini with a triangle top and matching bottom that frame her waist, leaving most of her skin exposed in a bright summer style.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一套经典比基尼，三角罩杯和三角底裤卡着她的腰，大片的皮肤整个露在外面，又亮又浪，她的胸被罩杯整个托起来，她的腿线被勾得又长又骚，整个人泡在同一片日光和淫水里面。"
+    },
+    "bikini_onepiece": {
+      "zh": "连体泳衣",
+      "en": "She wears a sleek one-piece swimsuit that hugs her waist and traces her leg lines, giving her an elegant swimwear silhouette.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件连体泳衣，整个裹着她的腰，把她的腿线勾得又长又浪，她的胸被泳衣整个托起来，她的胯被泳衣整个勒紧，整个人又挺又骚。"
+    },
+    "bikini_highwaist": {
+      "zh": "高腰比基尼",
+      "en": "She wears a high-waist bikini with a retro cut that emphasizes her waist and exposes her skin in a classic summer style.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一套高腰比基尼，复古的剪裁把她的腰勒得又细又长，大片的皮肤整个露在外面，她的胸被罩杯整个托起来，她的腿线被勾得又长又浪，整个行头又骚又复古。"
+    },
+    "bikini_tie": {
+      "zh": "系带比基尼",
+      "en": "She wears a tie-side bikini with thin strings at her hips, and the minimal coverage emphasizes her waist while leaving most of her skin exposed in a summer look.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一套系带比基尼，细细的带子卡在她的胯上，卡得只剩一小条布料，她的腰整个被勒出来，大片的皮肤整个露在外面，她的胸被罩杯整个托起来，她的腿线被勾得又长又浪，整个人又挺又骚。"
+    },
+    "bikini_sheer": {
+      "zh": "透视泳衣",
+      "en": "She wears a sheer mesh swimsuit made of translucent fabric that lets her skin show through, and the daring design emphasizes her waist.",
+      "top": 3,
+      "bottom": 0,
+      "full": 3,
+      "zh_desc": "她套着一件透视泳衣，面料整个是透的，她的皮肤从布料下面整个透出来，她的胸被罩杯整个托起来，她的腰被泳衣整个勒紧，整个行头又透又浪，布料在她身上磨出一道道浅浅的红印。"
+    },
+    "bikini_sports": {
+      "zh": "运动泳装",
+      "en": "She wears a sporty swimsuit with an athletic cut that emphasizes her waist and highlights her leg lines for an active look.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套运动泳装，紧身的剪裁把她的腰勒得又细又长，把她的腿线勾得又长又浪，她的胸被罩杯整个托起来，她的胯被泳装整个勒紧，整个行头又紧又骚。"
+    }
+  }
+}

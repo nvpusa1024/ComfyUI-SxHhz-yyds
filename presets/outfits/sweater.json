@@ -1,0 +1,53 @@
+{
+  "name": "毛衣针织 Sweater",
+  "items": {
+    "sweater_loose": {
+      "zh": "宽松毛衣",
+      "en": "A woman wears an oversized loose sweater with one shoulder slipping off, and the soft knit leaves her waist faintly visible for a cozy look.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件宽松毛衣，一只肩带整个滑下来，把她的肩线和胸线整个露出来，柔软的针织整个糊在她的身体上，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "sweater_fitted": {
+      "zh": "修身毛衣",
+      "en": "A woman wears a fitted knit sweater that hugs her chest and waist, and the close-fitting fabric emphasizes her chest line with a cozy yet elegant feel.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件修身毛衣，紧身的针织整个糊在她的胸线和腰线上，把她的胸线整个托起来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "sweater_turtleneck": {
+      "zh": "高领毛衣",
+      "en": "A woman wears a turtleneck sweater with a high collar and a fitted knit, and the design emphasizes both her waist and chest line in an elegant way.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件高领毛衣，高领整个勒在她的脖子上，紧身的针织整个糊在她的胸线和腰线上，把她的胸线整个托起来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "sweater_offshoulder": {
+      "zh": "露肩毛衣",
+      "en": "A woman wears an off-shoulder sweater that leaves her shoulders and collarbones bare, and the fitted knit emphasizes her waist with a cozy yet seductive charm.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件露肩毛衣，领子整个滑下来，把她的肩线和锁骨整个露出来，紧身的针织整个糊在她的胸线和腰线上，把她的胸线整个托起来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "sweater_crop": {
+      "zh": "短款毛衣",
+      "en": "A woman wears a cropped sweater that exposes her midriff, and the fitted knit emphasizes her waist for a casual and playful look.",
+      "top": 1,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件短款毛衣，下摆整个吊起来，把她的肚子整个露出来，紧身的针织整个糊在她的胸线和腰线上，把她的胸线整个托起来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "sweater_dress": {
+      "zh": "毛衣裙",
+      "en": "A woman wears a knit sweater dress that hugs her curves, with the hem falling to mid-thigh, and it emphasizes her waist and the lines of her legs in a cozy way.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一件毛衣裙，整个裹着她的曲线，裙摆整个卡在大腿中间，紧身的针织整个糊在她的胸线和腰线上，把她的胸线整个托起来，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

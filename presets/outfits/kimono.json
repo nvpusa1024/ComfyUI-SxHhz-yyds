@@ -1,0 +1,45 @@
+{
+  "name": "和服 Kimono",
+  "items": {
+    "kimono_classic": {
+      "zh": "经典和服",
+      "en": "A woman is wearing a classic kimono made of elegant fabric patterned with flowers, secured with an obi sash at the waist, and the collar is arranged to reveal her collarbones in a refined, traditional style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件经典和服，优雅的面料上绣着花，腰带整个勒在她的胯上，领子整个露出她的锁骨，她的胸线被和服整个托起来，她的腿线被勾得又长又浪，腰带随着她走路的节奏一下一下地晃，整个人又挺又浪。"
+    },
+    "kimono_yukata": {
+      "zh": "浴衣",
+      "en": "A woman is wearing a light summer yukata with a simple pattern, fastened with an obi sash, and the collar is left loose to show her collarbones, giving the look a relaxed and casual traditional feel.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件轻薄的夏浴衣，简单的花纹，腰带整个勒在她的胯上，领子整个敞着，把她的锁骨整个露出来，她的胸线被浴衣整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "kimono_furisode": {
+      "zh": "振袖和服",
+      "en": "A woman is wearing a furisode kimono with long flowing sleeves and an ornate pattern, tied with an obi sash, presenting a graceful and highly formal appearance.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件振袖和服，长长的袖子整个甩开，华丽的花纹，腰带整个勒在她的胯上，她的胸线被和服整个托起来，她的腿线被勾得又长又浪，袖子随着她走路的节奏一下一下地甩，整个人又挺又浪。"
+    },
+    "kimono_modern": {
+      "zh": "改良和服",
+      "en": "A woman is wearing a modernized kimono with a shortened hem that lets her legs show beneath, secured with an obi sash, blending traditional and contemporary style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一件改良和服，下摆整个剪短，把她的腿线整个露出来，腰带整个勒在她的胯上，她的胸线被和服整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "kimono_open": {
+      "zh": "半开和服",
+      "en": "A woman is wearing a kimono loosely draped over her body, with the collar pulled wide open to reveal her shoulders and chest, the obi sash still in place, creating a daring yet traditional look.",
+      "top": 2,
+      "bottom": 0,
+      "full": 2,
+      "zh_desc": "她套着一件和服，领子整个敞得开开的，把她的肩线和胸线整个露出来，腰带还勒在她的胯上，她的胸线被和服整个托出来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "古风类 GuFeng",
+  "items": {
+    "gufeng_sha": {
+      "zh": "古风纱衣",
+      "en": "The woman wears an ancient-style sheer gauze robe with wide sleeves that drape elegantly, the flowing translucent fabric faintly revealing the silhouette of her chest in a classical look.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件古风纱衣，宽大的袖子整个甩开，透明的纱整个糊在她的身体上，她的胸线从纱下面整个透出来，她的腰线被纱整个勾出来，纱随着她走路的节奏一下一下地飘，整个人又透又浪。"
+    },
+    "gufeng_ruqun": {
+      "zh": "古风襦裙",
+      "en": "The woman wears an ancient-style ruqun with a crossed collar that shows off her collarbones, the long fitted skirt reaching her ankles while the ruqun lifts her chest and emphasizes her leg lines.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件古风襦裙，交领整个露出她的锁骨，紧身的长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被襦裙整个托起来，她的腿线被勾得又长又浪，交领随着她走路的节奏一下一下地晃，整个人又挺又浪。"
+    },
+    "gufeng_doupeng": {
+      "zh": "古风斗篷",
+      "en": "The woman wears an ancient-style cape draped over a light dress, the cape flowing around her while the fitted dress beneath subtly reveals her chest silhouette, with the hood lowered.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件古风斗篷，斗篷整个糊在她身上，里面是一件紧身的裙子，她的胸线从斗篷下面整个透出来，她的腿线被勾得又长又浪，斗篷随着她走路的节奏一下一下地飘，整个人又透又浪。"
+    },
+    "gufeng_pibo": {
+      "zh": "古风披帛",
+      "en": "The woman wears an ancient-style dress wrapped with a pibo silk sash that flows around her shoulders, the fitted dress defining her waist and drawing attention to her chest line.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件古风披帛，长长的披帛整个糊在她的肩线上，把她的胸线整个托起来，她的腰线被勾得又细又长，披帛随着她走路的节奏一下一下地飘，整个人又透又浪。"
+    },
+    "gufeng_moxiong": {
+      "zh": "古风抹胸裙",
+      "en": "The woman wears an ancient-style moxiong tube top paired with a long skirt, the tube top baring her shoulders and collarbones while the long fitted skirt emphasizes her waist and chest.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件古风抹胸裙，抹胸整个勒在她的胸线上，把她的锁骨和肩线整个露出来，紧身的长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被抹胸整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "gufeng_banshan": {
+      "zh": "古风薄衫半透",
+      "en": "The woman wears an ancient-style half-sheer shirt left open at the front, the translucent fabric revealing a faint silhouette of her underwear beneath in a classical look.",
+      "top": 2,
+      "bottom": 0,
+      "full": 2,
+      "zh_desc": "她套着一件古风薄衫，前面整个敞着，半透的面料整个糊在她的身体上，她的内衣轮廓从布料下面整个透出来，她的腰线被勾得又细又长，整个行头又透又浪。"
+    }
+  }
+}

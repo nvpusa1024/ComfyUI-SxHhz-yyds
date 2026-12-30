@@ -1,0 +1,45 @@
+{
+  "name": "蕾丝装 Lace",
+  "items": {
+    "lace_dress": {
+      "zh": "蕾丝连衣裙",
+      "en": "A woman is wearing a lace dress covered in a delicate floral pattern, the semi-transparent fabric showing hints of skin while the waist is emphasized for an elegant, refined appearance.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件蕾丝连衣裙，面料上缀着细碎的花纹，半透的面料整个糊在她的身体上，她的皮肤从布料下面整个透出来，她的腰线被勒得又细又长，她的胸线被托起来，蕾丝随着她走路的节奏一下一下地晃，整个人又透又浪。"
+    },
+    "lace_top": {
+      "zh": "蕾丝上衣",
+      "en": "A woman is wearing a see-through lace top that reveals the silhouette of her chest beneath the delicate fabric, with the waist emphasized for a soft, delicate style.",
+      "top": 2,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件透视蕾丝上衣，整个糊在她的胸线上，她的胸线从布料下面整个透出来，她的腰线被勒得又细又长，蕾丝随着她走路的节奏一下一下地晃，整个人又透又浪。"
+    },
+    "lace_under": {
+      "zh": "蕾丝内搭",
+      "en": "A woman is wearing a lace camisole so delicate that her skin shows through it, with the chest line clearly emphasized for a subtle and seductive look.",
+      "top": 3,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件蕾丝内搭，蕾丝整个糊在她的身体上，她的皮肤从布料下面整个透出来，她的胸线整个被勾出来，蕾丝随着她走路的节奏一下一下地晃，整个人又透又浪。"
+    },
+    "lace_white": {
+      "zh": "白色蕾丝裙",
+      "en": "A woman is wearing a white lace dress with a bridal-inspired design, the semi-transparent fabric lending an airy elegance while the waist remains emphasized.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件白色蕾丝裙，婚纱风格的设计，半透的面料整个糊在她的身体上，她的皮肤从布料下面整个透出来，她的腰线被勒得又细又长，她的胸线被托起来，蕾丝随着她走路的节奏一下一下地晃，整个人又透又浪。"
+    },
+    "lace_black": {
+      "zh": "黑色蕾丝裙",
+      "en": "A woman is wearing a black lace dress with see-through fabric that draws attention to her waist and chest line, creating a dark, seductive elegance.",
+      "top": 2,
+      "bottom": 0,
+      "full": 2,
+      "zh_desc": "她套着一件黑色蕾丝裙，透视的面料整个糊在她的身体上，她的腰线和胸线整个被勾出来，蕾丝随着她走路的节奏一下一下地晃，整个人又透又浪。"
+    }
+  }
+}

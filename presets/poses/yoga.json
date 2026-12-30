@@ -1,0 +1,370 @@
+{
+  "name": "瑜伽姿势 Yoga",
+  "items": {
+    "mountain": {
+      "zh": "山式",
+      "en": "She stands perfectly upright in Mountain Pose with her feet firmly planted hip-width apart, her spine elongated to its full length, her shoulders rolled back and relaxed, her arms resting naturally at her sides with palms facing inward, her chin lifted slightly, and her weight distributed evenly across both feet while she breathes slowly and steadily.",
+      "zh_desc": "她笔直地站着，双脚并得紧紧的，脚跟和脚尖全踩着地，脊柱拉得又长又直，她的脸微微发晕，整个身体绷得像一根钉在地板上的针，她的脸微微发红，汗顺着脖颈往下淌。"
+    },
+    "downward_dog": {
+      "zh": "下犬式",
+      "en": "She holds Downward-Facing Dog with her palms pressed flat into the mat and her hips lifted high toward the ceiling, her body forming a perfect inverted V shape, her heels pressing toward the floor, her spine lengthened from tailbone to crown, her head hanging relaxed between her arms, and her shoulder blades spreading wide across her back.",
+      "zh_desc": "她趴在下犬式上，两只手掌死死按在垫子上，髋部整个往天花板上顶，脚尖绷得又尖又长，她的整个身体折成一个倒V，她的脸微微发晕，大腿后侧的筋被拉到最疼，她的脸涨红，手在垫子上撑得发白。"
+    },
+    "upward_dog": {
+      "zh": "上犬式",
+      "en": "She arches into Upward-Facing Dog with her legs stretched out long behind her and the tops of her feet pressing into the mat, her arms straight and lifting her chest forward and upward, her shoulders rolled back and down, her gaze tilted toward the sky, and her hips hovering just above the floor in a graceful backbend.",
+      "zh_desc": "她趴在上犬式上，两条腿在身后绷得笔直，脚背整个压在地上，她的胸整个拱离地面，她的脸微微发晕，整个背和胸被拧到极限，她的脸涨红，手在垫子上撑得发白，这个上犬式把她的背和核心全拧起来。"
+    },
+    "warrior_one": {
+      "zh": "战士一式",
+      "en": "She stands in Warrior One with her right foot stepping forward and her left foot turned out behind her, her front knee bent deeply over her ankle, her arms reaching straight up toward the ceiling with palms pressed together, her chest open and lifted, her hips squared toward the front, and her expression focused and powerful like a warrior ready for battle.",
+      "zh_desc": "她踩着战士一式，右脚往前踩下去，左脚往后翻得又开又平，前腿弯成一个直角，她的整个髋往前顶，她的脸微微发晕，这个战士一式把她的髋和腿全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "warrior_two": {
+      "zh": "战士二式",
+      "en": "She holds Warrior Two with her legs spread wide apart, her right knee bent at a right angle directly over her ankle, her left leg extended straight behind her, her arms stretched out horizontally in opposite directions with fingertips energized, her torso tall and upright, her gaze following her front hand, and her body radiating strength and stability.",
+      "zh_desc": "她踩着战士二式，两条腿向两侧拉得笔直，右膝弯成一个直角，整个髋往前顶，她的两条手臂往两侧平着甩开，她的脸微微发晕，这个战士二式把她的髋和腿全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "warrior_three": {
+      "zh": "战士三式",
+      "en": "She balances in Warrior Three with her standing leg rooted firmly into the mat, her torso and raised leg extending parallel to the floor in a flying T shape, her arms stretched forward alongside her ears, her entire body forming one straight horizontal line, her core deeply engaged, and her gaze fixed on a point ahead to maintain perfect equilibrium.",
+      "zh_desc": "她踩着战士三式，站着的脚死死踩在垫子上，上身和抬起来的腿整个往前平着伸出去，她的整个身体往前折成一条线，她的脸微微发晕，这个战士三式把她的核心和平衡全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "triangle": {
+      "zh": "三角式",
+      "en": "She stretches into Triangle Pose with her legs wide apart, her right hand reaching down to rest on her shin or the floor, her left arm pointing straight up toward the sky, her torso tilting elegantly to the side without collapsing, her hips stacked, and her gaze turned upward toward her raised fingertips.",
+      "zh_desc": "她踩着三角式，两条腿向两侧拉得笔直，右手往下够到自己的小腿，她的整个髋被拧到最开，她的脸微微发晕，这个三角式把她的髋和腿全拧到极限，她的脸涨红，手在小腿上撑得发白。"
+    },
+    "extended_side_angle": {
+      "zh": "侧角伸展式",
+      "en": "She sinks deeply into Extended Side Angle with her right knee bent, her right forearm resting on her right thigh, her left arm sweeping overhead in a long graceful diagonal line, her torso stretching sideways over her bent leg, and her body forming a beautiful straight line from her left heel to her left fingertips.",
+      "zh_desc": "她深深折进侧角伸展式，右膝弯成一个直角，右前臂搭在右大腿上，她的整个髋被拧到最开，她的脸微微发晕，这个侧角伸展式把她的髋和腿全拧到极限，她的脸涨红，手在腿上撑得发白。"
+    },
+    "half_moon": {
+      "zh": "半月式",
+      "en": "She balances gracefully in Half Moon Pose with her right hand pressing into the floor, her left leg lifted high and parallel to the ground, her left arm reaching straight up toward the sky, her chest open and rotated to the side, her standing leg strong, and her gaze fixed on her raised fingertips for balance.",
+      "zh_desc": "她优雅地平衡在半月式上，右手死死按在地板上，左腿笔直地往身后拉到最高，她的整个身体往侧方折成一条线，她的脸微微发晕，这个半月式把她的平衡和髋全拧起来，她的脸涨红，手在地板上撑得发白。"
+    },
+    "pigeon": {
+      "zh": "鸽子式",
+      "en": "She sits in Pigeon Pose with her right shin tucked forward across the mat, her left leg extended straight behind her with the top of her foot on the floor, her hips squared to the front, her torso folding forward over her bent leg, and her forehead resting on her folded forearms while her hip flexor stretches deeply.",
+      "zh_desc": "她跪在鸽子式上，右小腿整个往前垫子上塞，左腿笔直地往后伸，她的整个髋被拧到最开，她的脸微微发晕，这个鸽子式把她的髋和腿全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "king_pigeon": {
+      "zh": "王鸽式",
+      "en": "She kneels in King Pigeon with her back arched dramatically, her right leg folded in front of her, her left foot lifting up behind her head, her hands reaching back to grasp her ankle, her chest thrusting forward, her head tilted back, and her entire body curving into a breathtaking deep backbend.",
+      "zh_desc": "她跪在王鸽式上，背猛地往后拱成一张大弓，右腿整个往前折过来，左腿笔直地往后伸，她的脸微微发晕，这个王鸽式把她的髋和背全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "cobra": {
+      "zh": "眼镜蛇式",
+      "en": "She lies on her stomach and lifts her chest into Cobra Pose, her palms pressing into the mat beneath her shoulders, her elbows slightly bent and hugging her sides, her back arching upward, her shoulders dropping away from her ears, and her gaze tilted toward the ceiling with her chest open and heart lifted.",
+      "zh_desc": "她趴在地上，两只手掌按在垫子上，胸口整个抬起来，她的脸微微发晕，这个眼镜蛇式把她的背和胸全拧起来，她的脸涨红，手在垫子上撑得发白。"
+    },
+    "cat_cow": {
+      "zh": "猫牛式",
+      "en": "She moves through Cat-Cow on her hands and knees, arching her back upward like a frightened cat on the exhale with her head dropping down toward the floor, then dipping her spine into a gentle sway and lifting her chest and gaze on the inhale, her movements fluid and synchronized with her breath.",
+      "zh_desc": "她趴在手和膝盖上，背像受惊的猫一样弓起来，再像牛一样塌下去，她的脸微微发晕，这个猫牛式把她的腰和背全拧一遍，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "child": {
+      "zh": "婴儿式",
+      "en": "She kneels and folds forward into Child's Pose with her hips resting back on her heels, her torso draped over her thighs, her arms stretched forward along the mat, her forehead gently touching the floor, and her entire body surrendering into a state of deep relaxation and quiet stillness.",
+      "zh_desc": "她跪着往前折成婴儿式，髋整个坐回脚后跟上，上身整个趴在腿上，她的脸微微发晕，这个婴儿式把她的髋和背全折起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "camel": {
+      "zh": "骆驼式",
+      "en": "She kneels on the mat and arches backward into Camel Pose, her hands reaching down to grasp her heels, her chest thrusting powerfully upward, her hips pushed forward, her head tilting back until her throat is fully exposed, and her spine curving into a deep and graceful backbend.",
+      "zh_desc": "她跪在垫子上，背猛地往后拱成骆驼式，两只手够到自己的脚后跟，她的胸口整个朝后打开，她的脸微微发晕，这个骆驼式把她的背和胸全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "bridge": {
+      "zh": "桥式",
+      "en": "She lies on her back and lifts her hips into Bridge Pose, her feet flat on the floor hip-width apart, her arms pressing into the mat beside her body, her chest opening toward the ceiling, her thighs parallel to each other, and her entire body forming a strong stable arch from her shoulders to her knees.",
+      "zh_desc": "她仰面躺着，髋整个抬起来，双脚踩在地上，她的脸微微发晕，这个桥式把她的髋和背全拧起来，她的脸涨红，手在垫子上撑得发白。"
+    },
+    "wheel": {
+      "zh": "轮式",
+      "en": "She pushes up into full Wheel Pose with her hands and feet pressing firmly into the mat, her arms completely straight, her back arching into a dramatic full circle, her head hanging down between her arms, her hips lifted as high as possible, and her entire body forming a perfect upward bow.",
+      "zh_desc": "她推起来整个轮式，两只手和两只脚都死死按在垫子上，她的整个背被拧成一张大弓，她的脸微微发晕，这个轮式把她的背和胸全拧到极限，她的脸涨红，手在垫子上撑得发白。"
+    },
+    "headstand": {
+      "zh": "头倒立",
+      "en": "She balances upside down in Headstand with her forearms pressed into the mat and her hands clasped behind her head, her legs extending straight up toward the ceiling, her toes pointed elegantly, her core engaged to keep her body in a perfect vertical line, and her breathing slow and controlled.",
+      "zh_desc": "她倒立着，前臂死死按在垫子上，两只手交叉托在脑后，她的脸微微发晕，这个头倒立把她的肩和核心全拧起来，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "tripod_headstand": {
+      "zh": "三脚架头倒立",
+      "en": "She balances in Tripod Headstand with the crown of her head on the mat and her hands placed shoulder-width apart, her knees tucking in to rest on her elbows before lifting, her legs extending upward and separating slightly, her body stable and strong, and her focus sharp and unwavering.",
+      "zh_desc": "她倒立着，后脑勺整个按在垫子上，两只手在两侧撑开，她的脸微微发晕，这个三脚架头倒立把她的肩和核心全拧起来，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "forearm_stand": {
+      "zh": "前臂倒立",
+      "en": "She balances in Forearm Stand with her forearms flat on the mat and her elbows shoulder-width apart, her body rising upside down into a straight vertical line, her legs together with toes pointed, her shoulders stacked over her elbows, and her gaze directed between her hands to maintain her balance.",
+      "zh_desc": "她倒立着，前臂平平按在垫子上，她的整个身体被前臂撑起来，她的脸微微发晕，这个前臂倒立把她的肩和核心全拧起来，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "shoulder_stand": {
+      "zh": "肩倒立",
+      "en": "She holds Shoulder Stand with her shoulders and upper arms pressing into the mat, her hands supporting her lower back, her legs stretching straight up toward the ceiling, her toes pointed, her chin tucked toward her chest, and her body forming a clean vertical line from her shoulders to her feet.",
+      "zh_desc": "她倒立着，肩膀和上臂死死按在垫子上，两只手托在腰上，她的脸微微发晕，这个肩倒立把她的肩和核心全拧起来，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "plow": {
+      "zh": "犁式",
+      "en": "She rolls into Plow Pose from Shoulder Stand, lowering her legs over her head until her toes touch the floor behind her, her back perpendicular to the mat, her hands pressing into her lower back for support, and her spine gently stretching with her legs straight and relaxed.",
+      "zh_desc": "她倒立着，两条腿从头顶往后甩下去，脚尖够到地面上，她的脸微微发晕，这个犁式把她的背和髋全拧起来，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "fish": {
+      "zh": "鱼式",
+      "en": "She lies back in Fish Pose with her legs extended long, her forearms pressing into the mat, her chest arched upward, her head tilting back until the crown of her head touches the floor, her throat fully open, and her heart center lifted high toward the sky.",
+      "zh_desc": "她仰面躺着，前臂死死按在垫子上，胸口整个拱起来，她的脸微微发晕，这个鱼式把她的胸和肩全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "seated_forward_fold": {
+      "zh": "坐姿前屈",
+      "en": "She sits with her legs extended straight in front of her and folds forward in Seated Forward Fold, her hands reaching past her feet to grasp her toes or shins, her spine lengthening, her chest lowering toward her thighs, and her forehead reaching toward her shins in a deep hamstring stretch.",
+      "zh_desc": "她坐着，两条腿笔直地往前伸，整个上身往前折下去，两只手够到自己的脚尖，她的脸微微发晕，这个坐姿前屈把她的髋和大腿后侧全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "standing_forward_fold": {
+      "zh": "站立前屈",
+      "en": "She bends forward from her hips in Standing Forward Fold, her torso draping down over her legs, her fingertips or palms pressing into the floor beside her feet, the crown of her head reaching toward the mat, her hamstrings stretching long, and her spine releasing completely.",
+      "zh_desc": "她站着，整个上身从髋往前折下去，指尖够到地板上，她的脸微微发晕，这个站立前屈把她的髋和大腿后侧全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "revolved_triangle": {
+      "zh": "扭转三角式",
+      "en": "She twists into Revolved Triangle with her legs wide apart, her right hand reaching down to the floor on the outside of her left foot, her left arm extending straight up toward the sky, her torso rotated deeply, her hips square, and her gaze following her raised fingertips.",
+      "zh_desc": "她拧着拧进扭转三角式，两条腿向两侧拉得笔直，右手往地板上够，她的整个髋被拧到最开，她的脸微微发晕，这个扭转三角式把她的髋和背全拧到极限，她的脸涨红，手在地板上撑得发白。"
+    },
+    "seated_twist": {
+      "zh": "坐姿扭转",
+      "en": "She sits in Seated Spinal Twist with her right leg crossed over her left, her torso twisting to the right, her left elbow hooking outside her right knee, her spine rotating deeply, her chest open, and her gaze turning over her right shoulder.",
+      "zh_desc": "她坐着，右腿整个跨过左腿，上身往右侧拧，她的脸微微发晕，这个坐姿扭转把她的脊柱全拧一遍，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "butterfly": {
+      "zh": "蝴蝶式",
+      "en": "She sits in Butterfly Pose with the soles of her feet pressed together, her knees dropping open toward the floor, her hands clasping her feet, her spine tall and straight, and her thighs gently flapping like butterfly wings as she relaxes into the stretch.",
+      "zh_desc": "她坐着，两只脚掌死死按在一起，两条膝盖往地板上塌下去，她的整个髋被拧到最开，她的脸微微发晕，这个蝴蝶式把她的髋和腿全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "frog": {
+      "zh": "青蛙式",
+      "en": "She rests in Frog Pose with her knees bent wide apart and her ankles aligned with her knees, her hips sinking back toward the floor, her forearms supporting her torso, her thighs opening to the sides, and her hip flexors receiving a deep and intense stretch.",
+      "zh_desc": "她趴着，两条膝盖往两侧掰得又开又平，她的髋整个塌下去，她的脸微微发晕，这个青蛙式把她的髋和腿全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "crow": {
+      "zh": "乌鸦式",
+      "en": "She balances in Crow Pose with her hands planted on the mat, her knees hooking high onto the backs of her upper arms, her feet lifting off the floor, her body leaning forward over her hands, her gaze fixed forward, and her core engaged to hold the precarious arm balance.",
+      "zh_desc": "她平衡在乌鸦式上，两只手死死按在垫子上，两条膝盖钩在上臂上，她的整个身体缩成一颗紧球，她的脸微微发晕，这个乌鸦式把她的核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "side_crow": {
+      "zh": "侧乌鸦式",
+      "en": "She balances in Side Crow with both hands on the mat and both knees stacked to one side on top of her arms, her torso twisting, her feet lifting off the ground, her arms supporting her entire weight, and her body folded into a compact twisted arm balance.",
+      "zh_desc": "她平衡在侧乌鸦式上，两只手死死按在垫子上，两条膝盖全叠在一侧的上臂上，她的脸微微发晕，这个侧乌鸦式把她的核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "eight_angle": {
+      "zh": "八字扭转式",
+      "en": "She balances in Eight-Angle Pose with her hands planted on the mat, one leg hooked over her upper arm and the other leg crossed over it, her torso tilting forward, her legs extending out to the side parallel to the floor, and her arms bearing her full body weight.",
+      "zh_desc": "她平衡在八字扭转式上，两只手死死按在垫子上，一条腿搭在上臂上，另一条腿甩开，她的脸微微发晕，这个八字扭转式把她的髋和核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "firefly": {
+      "zh": "萤火虫式",
+      "en": "She balances in Firefly Pose with her hands planted between her legs, her thighs pressing against her upper arms, her legs extending straight out to the sides and lifting off the floor, her torso leaning forward, and her body suspended gracefully above the mat.",
+      "zh_desc": "她平衡在萤火虫式上，两只手死死按在两条腿之间，她的脸微微发晕，这个萤火虫式把她的髋和核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "peacock": {
+      "zh": "孔雀式",
+      "en": "She balances in Peacock Pose with her elbows pressing into her abdomen, her hands planted on the mat with fingers pointing backward, her legs extending straight behind her and lifting off the floor, her body parallel to the ground, and her weight balanced on her forearms.",
+      "zh_desc": "她平衡在孔雀式上，两只手肘死死按在腰上，她的脸微微发晕，这个孔雀式把她的腰和核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "scorpion": {
+      "zh": "蝎子式",
+      "en": "She balances in Scorpion Pose on her forearms, her legs curving over her head until her feet dangle above her crown, her back arching deeply, her toes pointed, and her body forming a dramatic scorpion-like curve suspended upside down.",
+      "zh_desc": "她倒立在前臂上，两条腿从头顶往后弯过来，她的脸微微发晕，这个蝎子式把她的背和髋全拧到极限，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "dancer": {
+      "zh": "舞王式",
+      "en": "She stands in Dancer's Pose with her left leg rooted on the mat, her right hand reaching back to grasp her right ankle and lifting it high behind her, her left arm extending forward, her chest opening, and her entire body balanced in a beautiful standing backbend.",
+      "zh_desc": "她站着，左腿死死踩在垫子上，右手往身后够到自己的右脚，她的脸微微发晕，这个舞王式把她的髋和背全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "lord_of_dance": {
+      "zh": "湿婆舞王式",
+      "en": "She balances in Lord of the Dance with her left hand reaching back to clasp her right foot high above her head, her right leg kicked up behind her, her left arm sweeping forward, her chest lifted, and her body curving into a dramatic full backbend on one leg.",
+      "zh_desc": "她平衡在湿婆舞王式上，右腿笔直地甩起来，左手往身后够到自己的右脚，她的脸微微发晕，这个湿婆舞王式把她的髋和背全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "chair": {
+      "zh": "幻椅式",
+      "en": "She sinks into Chair Pose with her feet together, her knees bending and her hips lowering as if sitting on an invisible chair, her thighs parallel to the floor, her arms reaching overhead alongside her ears, her torso leaning slightly forward, and her gaze forward with a strong engaged core.",
+      "zh_desc": "她站着，双脚并得紧紧的，两条膝盖弯下去，髋整个往下坐，她的脸微微发晕，这个幻椅式把她的腿和核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "eagle": {
+      "zh": "鹰式",
+      "en": "She balances in Eagle Pose with her right leg wrapping around her left leg, her right arm wrapping under and around her left arm until her palms press together, her knees bending deeply, her torso folding slightly forward, and her body coiled into a compact twisted balance.",
+      "zh_desc": "她平衡在鹰式上，右腿整个绕在左腿上，她的脸微微发晕，这个鹰式把她的髋和核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "tree": {
+      "zh": "树式",
+      "en": "She stands tall in Tree Pose with her right foot pressed high against her left inner thigh, her left leg rooted firmly, her hands pressed together at her chest or reaching overhead, her spine elongated, and her gaze fixed on a single point to hold her balance like a steady tree.",
+      "zh_desc": "她站着，右脚掌整个按在左腿内侧，她的脸微微发晕，这个树式把她的平衡和核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "lotus": {
+      "zh": "莲花坐",
+      "en": "She sits in full Lotus Pose with each foot resting on the opposite thigh, her knees pressing toward the floor, her spine tall and perfectly straight, her hands resting on her knees in a meditation mudra, her eyes gently closed, and her posture serene and deeply centered.",
+      "zh_desc": "她盘着莲花坐，两只脚全搭在另一条腿上，她的脸微微发晕，这个莲花坐把她的髋全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "boat": {
+      "zh": "船式",
+      "en": "She balances in Boat Pose with her sit bones on the mat, her torso leaning back at a forty-five degree angle, her legs extending straight up at the same angle, her arms reaching forward parallel to the floor, her chest lifted, and her core muscles holding her body in a perfect V shape.",
+      "zh_desc": "她平衡在船式上，坐骨整个按在垫子上，上身往后仰，她的脸微微发晕，这个船式把她的核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "bow": {
+      "zh": "弓式",
+      "en": "She lies on her stomach and lifts into Bow Pose with her hands grasping her ankles, her chest and thighs lifting off the mat, her legs kicking back and upward, her body curving like a drawn bow, her gaze forward, and her entire back bending deeply.",
+      "zh_desc": "她趴着，两只手够到自己的脚后跟，胸口和大腿整个抬起来，她的脸微微发晕，这个弓式把她的背和腿全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "locust": {
+      "zh": "蝗虫式",
+      "en": "She lies on her stomach in Locust Pose with her arms extended straight back beside her body, her chest lifting off the mat, her legs raising behind her, her gaze forward, her shoulder blades squeezing together, and her entire back body engaging powerfully.",
+      "zh_desc": "她趴着，两条手臂笔直地往后甩，胸口整个抬起来，她的脸微微发晕，这个蝗虫式把她的背和胸全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "plank": {
+      "zh": "平板支撑",
+      "en": "She holds Plank Pose with her palms planted directly under her shoulders, her body forming one straight line from her head to her heels, her core and glutes engaged, her legs straight, her gaze down at the mat, and her entire body strong and steady like a wooden board.",
+      "zh_desc": "她撑在平板上，两只手掌死死按在肩膀正下方，她的整个身体绷成一条直线，她的脸微微发晕，这个平板把她的核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "side_plank": {
+      "zh": "侧板式",
+      "en": "She balances in Side Plank with one hand planted on the mat, her body turned to the side, her hips lifted high, her top arm reaching toward the ceiling, her legs stacked, and her entire body held in one straight diagonal line by her obliques and shoulder strength.",
+      "zh_desc": "她侧撑着，一只手掌死死按在垫子上，她的髋整个抬起来，她的脸微微发晕，这个侧板式把她的核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "crow_to_headstand": {
+      "zh": "乌鸦到头倒立",
+      "en": "She transitions fluidly from Crow Pose into Headstand, balancing on her forearms and head, her knees lifting off her arms and extending upward, her legs straightening toward the ceiling, and her entire body rising into a controlled and graceful inversion.",
+      "zh_desc": "她流着，从乌鸦式一路转进头倒立，她的脸微微发晕，这个转体把她的核心和平衡全拧起来，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "handstand": {
+      "zh": "手倒立",
+      "en": "She balances in a perfect Handstand with her hands planted on the mat, her arms fully straight, her body extending straight up toward the ceiling, her legs together with toes pointed, her core engaged, and her gaze between her hands as she holds the inversion effortlessly.",
+      "zh_desc": "她倒立着，两只手死死按在垫子上，她的整个身体绷成一条直线，她的脸微微发晕，这个手倒立把她的肩和核心全拧起来，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "handstand_scorpion": {
+      "zh": "手倒立蝎子式",
+      "en": "She balances in Handstand Scorpion with her hands planted on the mat, her arms straight, her back arching deeply, her legs curving forward over her head with feet dangling, and her body forming a dramatic upside-down scorpion curve that demands extraordinary strength and flexibility.",
+      "zh_desc": "她倒立着，两条腿从头顶往后弯过来，她的脸微微发晕，这个手倒立蝎子式把她的背和髋全拧到极限，她的脸涨红，汗顺着倒过来的脸往下淌。"
+    },
+    "firelog": {
+      "zh": "火柴式",
+      "en": "She sits in Firelog Pose with her shins stacked one on top of the other, her knees stacked directly, her feet flexed, her spine tall, her hands resting on her knees, and her hips opening deeply in this intense seated hip opener.",
+      "zh_desc": "她坐着，两条小腿一前一后叠着，她的脸微微发晕，这个火柴式把她的髋和腿全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "lizard": {
+      "zh": "蜥蜴式",
+      "en": "She lowers into Lizard Pose with her right foot stepping forward outside her right hand, her left knee dropping to the mat, her hips sinking low, her forearms lowering to the floor inside her front leg, and her hip flexors and hamstrings stretching deeply.",
+      "zh_desc": "她趴着，右脚往前踩，左膝整个塌到地板上，她的脸微微发晕，这个蜥蜴式把她的髋和腿全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "low_lunge": {
+      "zh": "低弓步",
+      "en": "She kneels into Low Lunge with her right foot forward and her left knee on the mat, her hips sinking forward, her arms reaching overhead or resting on her front knee, her chest lifted, and her hip flexor stretching deeply with her gaze forward.",
+      "zh_desc": "她跪着，右脚往前踩，左膝整个按在垫子上，她的髋整个往前顶，她的脸微微发晕，这个低弓步把她的髋和腿全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "high_lunge": {
+      "zh": "高弓步",
+      "en": "She stands in High Lunge with her right knee bent forward over her ankle and her left leg extended straight behind her on the ball of her foot, her arms reaching overhead, her hips level, her torso tall, and her entire body in a powerful lunge position.",
+      "zh_desc": "她站着，右膝往前弯，左腿笔直地往后伸，她的脸微微发晕，这个高弓步把她的髋和腿全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "pyramid": {
+      "zh": "金字塔式",
+      "en": "She folds into Pyramid Pose with her feet wide apart, her hips squared forward, her torso folding over her front leg, her spine lengthening, and her hands resting on the floor or her shin as her hamstrings receive a deep and intense stretch.",
+      "zh_desc": "她站着，两条腿向两侧拉得笔直，整个上身往前折下去，她的脸微微发晕，这个金字塔式把她的髋和大腿后侧全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "wide_legged_fold": {
+      "zh": "双角式",
+      "en": "She stands in Wide-Legged Forward Fold with her feet spread wide apart, her hands reaching down to the floor beneath her shoulders, the crown of her head touching the mat, her hips stacked over her ankles, and her spine hanging in a deep inversion.",
+      "zh_desc": "她站着，两条腿向两侧拉得笔直，两只手往下够到地板上，她的脸微微发晕，这个双角式把她的髋和大腿后侧全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "standing_splits": {
+      "zh": "站立一字马",
+      "en": "She balances in Standing Splits with her standing leg rooted firmly on the mat, her other leg kicking straight up toward the ceiling, her hands pressing into the floor, her hips stacked, and her entire body opening into a stunning vertical split.",
+      "zh_desc": "她站着，一条腿笔直地甩过头顶，她的脸微微发晕，这个站立一字马把她的髋全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "flying_splits": {
+      "zh": "飞行一字马",
+      "en": "She balances in Flying Splits with her hands planted on the mat, her back leg extended straight behind her, her front leg stretching forward, and her body suspended horizontally in a gravity-defying full split above the floor.",
+      "zh_desc": "她两只手死死按在垫子上，后腿笔直地往后甩，她的脸微微发晕，这个飞行一字马把她的髋全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "crane": {
+      "zh": "鹤式",
+      "en": "She balances in Crane Pose with her hands planted on the mat, her knees pressing high against her armpits, her feet lifting off the floor, her torso leaning forward over her hands, and her entire body resting delicately on her straight arms like a crane standing in water.",
+      "zh_desc": "她平衡在鹤式上，两只手死死按在垫子上，两条膝盖高高地按在腋下，她的脸微微发晕，这个鹤式把她的核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "fallen_star": {
+      "zh": "坠落之星式",
+      "en": "She twists into Fallen Star Pose with one hand planted on the mat, her body rotating open to the sky, her hips lifting, her top leg extending back and her bottom leg bending, and her chest opening into a dynamic twisted side plank variation.",
+      "zh_desc": "她拧着，一只手按在垫子上，整个上身往天空打开，她的脸微微发晕，这个坠落之星式把她的髋和背全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "crescent_lunge": {
+      "zh": "新月式",
+      "en": "She kneels into Crescent Lunge with her right knee bent forward, her left knee on the mat, her arms sweeping overhead and arching back slightly, her chest lifting, her hips sinking forward, and her heart reaching toward the sky in a graceful backbend.",
+      "zh_desc": "她跪着，右膝往前弯，左膝按在垫子上，她的脸微微发晕，这个新月式把她的髋和腿全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "revolved_crescent": {
+      "zh": "扭转新月式",
+      "en": "She kneels in Revolved Crescent Lunge with her right knee forward, her hands pressing together at her chest, her torso twisting toward her front leg, her elbow hooking outside her knee, her spine rotating, and her gaze lifting toward the sky.",
+      "zh_desc": "她跪着，两只手在胸前合着，她的脸微微发晕，这个扭转新月式把她的髋和背全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "humble_warrior": {
+      "zh": "谦卑战士式",
+      "en": "She kneels in Humble Warrior with her front knee bent, her torso folding forward and downward inside her front leg, her arms clasped behind her back and reaching toward the floor, her head dropping low, and her hips releasing deeply in this humble surrender.",
+      "zh_desc": "她跪着，前膝弯着，整个上身往前折下去，她的脸微微发晕，这个谦卑战士式把她的髋和背全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "goddess": {
+      "zh": "女神式",
+      "en": "She stands in Goddess Pose with her feet wide apart and turned out, her knees bending deeply out to the sides, her hips lowering, her arms bending at the elbows with palms facing up, and her body holding a strong powerful wide-legged squat like a goddess enthroned.",
+      "zh_desc": "她站着，两条腿向两侧拉得笔直，两条膝盖往两侧掰开，她的脸微微发晕，这个女神式把她的髋全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "horse": {
+      "zh": "马步",
+      "en": "She holds Horse Stance with her feet wide and parallel, her knees bending deeply, her thighs lowering toward parallel, her fists resting on her hips, her back straight, and her body holding the powerful grounded stance of martial arts training.",
+      "zh_desc": "她站着，两条腿并得又开又平，两条膝盖深深弯下去，她的脸微微发晕，这个马步把她的腿全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "squat": {
+      "zh": "深蹲式",
+      "en": "She holds a deep Squat with her feet flat on the mat, her hips lowering toward the floor, her knees tracking over her toes, her hands pressing together at her chest, her spine tall, and her body resting in a grounded and stable deep squat position.",
+      "zh_desc": "她站着，双脚整个按在垫子上，髋整个往下坐，她的脸微微发晕，这个深蹲式把她的腿和核心全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "reclined_hero": {
+      "zh": "卧英雄式",
+      "en": "She reclines into Reclined Hero Pose, kneeling with her thighs together and her torso lying back on the mat, her arms stretching overhead, her lower back arching gently, her chest opening, and her thighs and hip flexors receiving a deep stretch.",
+      "zh_desc": "她仰面躺着，两条腿并得紧紧的，上身整个往后折下去，她的脸微微发晕，这个卧英雄式把她的髋全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "hero": {
+      "zh": "英雄式",
+      "en": "She kneels in Hero Pose with her shins and feet tucked beside her hips, her spine tall, her hands resting on her knees, her shoulders relaxed, and her posture serene and grounded like a patient hero awaiting action.",
+      "zh_desc": "她跪着，小腿和脚整个塞在髋两侧，她的脸微微发晕，这个英雄式把她的髋全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "cow_face": {
+      "zh": "牛面式",
+      "en": "She sits in Cow Face Pose with her knees stacked one over the other, her feet passing outside her hips, one arm reaching overhead and bending down the back while her other arm reaches up from below, her hands clasping behind her back, and her spine sitting tall.",
+      "zh_desc": "她坐着，两条膝盖上下叠着，她的脸微微发晕，这个牛面式把她的髋全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "gate": {
+      "zh": "门闩式",
+      "en": "She kneels in Gate Pose with her left leg extended straight out to the side, her left arm sliding down her leg, her right arm sweeping overhead in a graceful arc, her torso bending sideways, and her body opening into a beautiful lateral stretch.",
+      "zh_desc": "她跪着，一条腿笔直地往侧方伸，她的手顺着腿往下滑，她的脸微微发晕，这个门闩式把她的髋全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "revolved_half_moon": {
+      "zh": "扭转半月式",
+      "en": "She balances in Revolved Half Moon with one hand planted on the mat, her back leg lifted high, her torso twisting, her top arm reaching forward, and her gaze following her hand while her body hangs in a perfect twisted balance.",
+      "zh_desc": "她平衡着，一只手按在垫子上，后leg笔直地抬起来，她的脸微微发晕，这个扭转半月式把她的髋和背全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "compass": {
+      "zh": "指南针式",
+      "en": "She sits in Compass Pose with one leg extended high and hooked over her shoulder, her torso folding forward, her hand reaching around to grasp her raised foot, her spine twisting, and her hamstring opening into an extreme seated stretch.",
+      "zh_desc": "她坐着，一条腿笔直地甩起来，她的脸微微发晕，这个指南针式把她的髋全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "one_leg_king_pigeon": {
+      "zh": "单腿王鸽式",
+      "en": "She kneels in One-Legged King Pigeon with one leg folded in front and her other foot lifting toward the back of her head, her hands reaching back to grasp her ankle, her chest arching, and her entire body curving into a breathtaking deep backbend.",
+      "zh_desc": "她跪着，一条腿往前折，另一只脚往后甩，她的脸微微发晕，这个单腿王鸽式把她的髋全拧起来，她的脸涨红，汗顺着腰往下淌。"
+    },
+    "full_wheel_variation": {
+      "zh": "全轮式变体",
+      "en": "She balances in a Full Wheel variation with her hands and feet on the mat, her back arching high, one leg lifting off the floor and extending toward the sky, her toes pointed, and her body opening into an advanced one-legged backbend.",
+      "zh_desc": "她平衡着，两只手和两只脚都按在垫子上，她的整个背被拧成一张大弓，她的脸微微发晕，这个全轮式变体把她的背和胸全拧到极限，她的脸涨红，汗顺着腰往下淌。"
+    }
+  }
+}

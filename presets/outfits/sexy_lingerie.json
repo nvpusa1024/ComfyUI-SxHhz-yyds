@@ -1,0 +1,45 @@
+{
+  "name": "情趣内衣 Sexy Lingerie",
+  "items": {
+    "lingerie_lace": {
+      "zh": "蕾丝情趣内衣",
+      "en": "A woman is wearing delicate lace lingerie consisting of a lace bra and matching panties, with her waist emphasized and large areas of her skin exposed for a seductive appearance.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一套蕾丝情趣内衣，蕾丝罩杯和配套的内裤整个糊在她的身体上，她的腰线被勒得又细又长，大片的皮肤整个露在外面，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "lingerie_thong": {
+      "zh": "丁字裤套装",
+      "en": "A woman wears a thong lingerie set with a lace bra and a thong, with her waist emphasized and her skin largely exposed in a seductive and daring style.",
+      "top": 2,
+      "bottom": 3,
+      "full": 2,
+      "zh_desc": "她套着一套丁字裤情趣内衣，蕾丝罩杯和丁字裤整个糊在她的身体上，她的腰线被勒得又细又长，大片的皮肤整个露在外面，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "lingerie_garter": {
+      "zh": "吊带袜情趣",
+      "en": "A woman is dressed in lingerie paired with garter stockings, wearing a lace bra with a garter belt and thigh-high stockings to create a highly seductive appearance.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一套吊带袜情趣内衣，蕾丝罩杯和吊带袜整个糊在她的身体上，她的腰线被勒得又细又长，大片的皮肤整个露在外面，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "lingerie_set": {
+      "zh": "情趣套装",
+      "en": "A woman wears a sexy lingerie set made of sheer fabric, including a bra and panties, with her waist emphasized and her skin largely exposed in a seductive style.",
+      "top": 3,
+      "bottom": 3,
+      "full": 3,
+      "zh_desc": "她套着一套情趣内衣，透视面料整个糊在她的身体上，罩杯和内裤整个露出大片的皮肤，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "lingerie_open": {
+      "zh": "开裆情趣",
+      "en": "A woman is wearing an open-crotch lingerie set decorated with lace details, with her waist emphasized for a daring and seductive appearance.",
+      "top": 2,
+      "bottom": 4,
+      "full": 2,
+      "zh_desc": "她套着一套开裆情趣内衣，蕾丝整个缀在身上，她的腰线被勒得又细又长，大片的皮肤整个露在外面，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

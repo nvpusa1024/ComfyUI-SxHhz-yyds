@@ -1,0 +1,101 @@
+{
+  "name": "汉服 Hanfu",
+  "items": {
+    "qixiong_ruqun": {
+      "zh": "齐胸襦裙",
+      "en": "The woman wears a qixiong ruqun, a chest-high hanfu dress that reveals her collarbones and chest, with the skirt hem falling long to her ankles and wide sleeves draping down gracefully.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件齐胸襦裙，齐胸的剪裁整个露出她的锁骨和胸线，长裙整个裹着她的腿线，裙摆到脚踝，宽大的袖子整个甩开，她的胸线被襦裙整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "ruqun_tulle": {
+      "zh": "襦裙+薄纱",
+      "en": "The woman wears a ruqun layered with a sheer tulle cape that flows over her body, the translucent fabric showing a faint silhouette of her underwear while the long skirt reaches her ankles.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一件襦裙，外面罩着一层透明薄纱，整个糊在她的身体上，她的内衣轮廓从纱下面整个透出来，长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被襦裙整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "duijoin_short": {
+      "zh": "对襟短襦+长裙",
+      "en": "The woman wears a duijoin short ru paired with a long skirt, the short top revealing her belly and chest while the fitted long skirt emphasizes her leg lines down to the ankles.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件对襟短襦，短襦整个露出她的肚子和胸线，长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被短襦整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "daxiu_shan": {
+      "zh": "大袖衫+长裙",
+      "en": "The woman wears a daxiu shan, a large-sleeved shirt with wide draping sleeves, over a long fitted skirt that reaches her ankles, finished with a crossed collar.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件大袖衫，宽大的袖子整个甩开，长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被大袖衫整个托起来，她的腿线被勾得又长又浪，交领随着她走路的节奏一下一下地晃，整个行头又透又浪。"
+    },
+    "tang_qixiong": {
+      "zh": "唐制齐胸",
+      "en": "The woman wears a Tang-style qixiong ruqun with a high-bosom design that shows off her chest, the fitted skirt and wide sleeves with a crossed collar concealing her legs beneath flowing fabric.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件唐制齐胸襦裙，齐胸的剪裁整个露出她的胸线，紧身的长裙整个裹着她的腿线，宽大的袖子整个甩开，她的胸线被襦裙整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "song_bei": {
+      "zh": "宋制褙子+长裙",
+      "en": "The woman wears a Song-style bei with an open front that reveals her chest, layered over a long fitted skirt that reaches her ankles, emphasizing her leg lines and belly.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件宋制褙子，前面整个敞着，整个露出她的胸线，长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被褙子整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "ming_lizhi": {
+      "zh": "明制立领袄裙",
+      "en": "The woman wears a Ming-style lizhi aoqun with a high collar rising to her neck, the fitted aoqun lifting her chest and emphasizing her leg lines beneath the long skirt.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件明制立领袄裙，高领整个勒在她的脖子上，紧身的罩衣整个托起她的胸线，她的腿线被长裙整个勾出来，裙摆到脚踝，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "qing_qizhuang": {
+      "zh": "清制旗装",
+      "en": "The woman wears a Qing-style qizhuang, a long fitted robe that reaches her ankles, lifting her chest while its sweeping hem conceals her legs in the traditional qizhuang manner.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件清制旗装，紧身的罩衣整个托起她的胸线，裙摆整个甩到脚踝，她的腿线被旗装整个裹住，她的胸线被罩衣整个托起来，整个人又挺又浪。"
+    },
+    "hanfu_tulle": {
+      "zh": "汉服+薄纱披帛",
+      "en": "The woman wears hanfu draped with a sheer tulle cape that flows over her body, the translucent fabric revealing a faint underwear silhouette while the long skirt reaches her ankles.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一件汉服，外面罩着一层透明薄纱，整个糊在她的身体上，她的内衣轮廓从纱下面整个透出来，长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被汉服整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "hanfu_dudou": {
+      "zh": "汉服+肚兜",
+      "en": "The woman wears hanfu paired with a dudou belly band that fits closely and shows her belly, the long hanfu skirt emphasizing her leg lines with her belly muscles faintly visible.",
+      "top": 2,
+      "bottom": 0,
+      "full": 2,
+      "zh_desc": "她套着一件汉服，里面系着一件肚兜，紧得在她的皮肤上勒出一道道红印，把她的肚子整个露出来，长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被汉服整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "hanfu_bijia": {
+      "zh": "汉服+比甲",
+      "en": "The woman wears hanfu layered with a bijia, a sleeveless short ru that fits closely and shows her belly, the long skirt emphasizing her leg lines with her belly muscles softly visible.",
+      "top": 1,
+      "bottom": 0,
+      "full": 1,
+      "zh_desc": "她套着一件汉服，外面罩着一件比甲，无袖的短襦紧得在她的皮肤上勒出一道道红印，把她的肚子整个露出来，长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被汉服整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "hanfu_yunjian": {
+      "zh": "汉服+云肩",
+      "en": "The woman wears hanfu decorated with a yunjian cloud shoulder piece that adorns her shoulders and chest, the fitted skirt reaching her ankles with the chest gracefully embellished.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件汉服，上面缀着一件云肩，云肩整个糊在她的肩线和胸线上，紧身的长裙整个裹着她的腿线，裙摆到脚踝，她的胸线被汉服整个托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

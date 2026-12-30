@@ -1,0 +1,45 @@
+{
+  "name": "洛丽塔 Lolita",
+  "items": {
+    "lolita_sweet": {
+      "zh": "甜系洛丽塔",
+      "en": "The woman is wearing a sweet lolita dress in pastel colors, adorned with delicate ruffles and lace, and the puffed skirt naturally emphasizes her slim waist, giving her an overall cute and charming style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件甜系洛丽塔裙，粉嫩的配色上面缀着层层的花边和蕾丝，蓬蓬的裙摆整个糊在她的身体上，把她的腰线勒得又细又长，她的胸线被裙摆整个托起来，她的脸又媚又野，整个行头又甜又浪。"
+    },
+    "lolita_gothic": {
+      "zh": "哥特洛丽塔",
+      "en": "The woman is dressed in a gothic lolita dress made of black fabric, decorated with intricate lace details, and the puffed skirt combined with the elegant dark tones creates a refined and mysterious atmosphere.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件哥特洛丽塔裙，黑色的面料上面缀着层叠的蕾丝，蓬蓬的裙摆整个糊在她的身体上，把她的腰线勒得又细又长，她的胸线被裙摆整个托起来，她的脸又媚又野，整个行头又暗又浪。"
+    },
+    "lolita_classic": {
+      "zh": "古典洛丽塔",
+      "en": "The woman is wearing a classic lolita dress in muted colors, finished with refined lace trims, and the puffed skirt gently draws attention to her waist, presenting a graceful and elegant style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件古典洛丽塔裙，沉静的配色上面缀着精致的蕾丝，蓬蓬的裙摆整个糊在她的身体上，把她的腰线勒得又细又长，她的胸线被裙摆整个托起来，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "lolita_chinese": {
+      "zh": "中华风洛丽塔",
+      "en": "The woman is wearing a Chinese-style lolita dress that blends cheongsam elements with a lolita silhouette, and the puffed skirt with the fitted waist highlights her figure in an elegant fusion style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件中华风洛丽塔裙，旗袍的元素整个和洛丽塔的剪裁缝在一起，蓬蓬的裙摆整个糊在她的身体上，紧身的裙腰整个勒在她的胯上，她的腰线被勒得又细又长，她的胸线被托起来，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "lolita_sailor": {
+      "zh": "水手洛丽塔",
+      "en": "The woman is wearing a sailor lolita dress featuring a sailor collar and a puffed skirt decorated with lace details, giving her a sweet and cute schoolgirl style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件水手洛丽塔裙，水手领上面缀着蕾丝，蓬蓬的裙摆整个糊在她的身体上，把她的腰线勒得又细又长，她的胸线被裙摆整个托起来，她的脸又媚又野，整个行头又甜又浪。"
+    }
+  }
+}

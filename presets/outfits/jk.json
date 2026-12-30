@@ -1,0 +1,53 @@
+{
+  "name": "JK制服 JK Uniform",
+  "items": {
+    "jk_classic": {
+      "zh": "经典JK制服",
+      "en": "A woman is wearing a classic JK school uniform, pairing a crisp white shirt with a checkered pleated skirt that falls to mid-thigh; the waist and her leg lines are both emphasized, and she finishes the look with a neat bow tie.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套经典JK制服，一件挺括的白衬衫和一条格纹百褶裙，裙摆整个卡在大腿中间，她的腰和腿线整个被制服勒出来，她的胸线被衬衫整个托起来，她的腿线被勾得又长又浪，领结随着她走路的节奏一下一下地晃，整个人又挺又浪。"
+    },
+    "sailor_uniform": {
+      "zh": "水手服",
+      "en": "A woman is wearing a sailor-style school uniform with a navy collar trimmed in white stripes and a short pleated skirt; the design emphasizes her chest line and the clean lines of her legs.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套水手服，藏青色的水手领上镶着白条纹，下面是一条短百褶裙，她的胸线被水手领整个托起来，她的腿线被勾得又长又浪，领结随着她走路的节奏一下一下地晃，整个人又挺又浪。"
+    },
+    "blazer_jk": {
+      "zh": "西装JK",
+      "en": "A woman is wearing a JK blazer uniform, with a fitted blazer layered over a white shirt and a checkered skirt; the structured waist creates a polished, professional school style.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套西装JK制服，一件紧身的西装外套里面是一件白衬衫和一条格纹裙，西装的剪裁整个把她的腰线勒得又细又长，她的胸线被衬衫整个托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "winter_jk": {
+      "zh": "冬裙JK",
+      "en": "A woman is wearing a winter JK uniform, combining a thick warm sweater with a pleated skirt and knee-high socks; the cozy school look still keeps her leg lines clearly emphasized.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套冬裙JK制服，一件厚实的毛衣和一条百褶裙，配一双到膝盖的长袜，她的胸线被毛衣整个托起来，她的腿线被勾得又长又浪，长袜随着她走路的节奏一下一下地晃，整个人又挺又浪。"
+    },
+    "jk_sweater_vest": {
+      "zh": "毛衣背心JK",
+      "en": "A woman is wearing a JK uniform with a knit sweater vest layered over a shirt and a pleated skirt; the outfit cinches her waist and draws attention to her leg lines.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套毛衣背心JK制服，一件针织背心里面是一件衬衫和一条百褶裙，背心的剪裁整个把她的腰线勒得又细又长，她的胸线被衬衫整个托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "jk_plaid": {
+      "zh": "红格JK",
+      "en": "A woman is wearing a red-plaid JK uniform with a red checkered skirt and a white shirt; the classic school style emphasizes both her waist and her leg lines.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一套红格JK制服，一条红格纹裙和一件白衬衫，她的腰和腿线整个被制服勒出来，她的胸线被衬衫整个托起来，她的腿线被勾得又长又浪，领结随着她走路的节奏一下一下地晃，整个人又挺又浪。"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "丝袜系列 Stockings",
+  "items": {
+    "stockings_black": {
+      "zh": "黑丝",
+      "en": "The woman wears black stockings made of sheer black nylon that cover her legs, emphasizing the natural lines of her legs and giving her an elegant style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一双黑色丝袜，黑色的尼龙整个糊在她的腿线上，把她的腿线勾得又长又浪，她的胸线被托起来，她的腰线被勒得又细又长，整个行头又透又浪。"
+    },
+    "stockings_white": {
+      "zh": "白丝",
+      "en": "The woman wears white stockings made of sheer white nylon that cover her legs, emphasizing her leg lines and giving her a sweet, delicate style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一双白色丝袜，白色的尼龙整个糊在她的腿线上，把她的腿线勾得又长又浪，她的胸线被托起来，她的腰线被勒得又细又长，整个行头又透又浪。"
+    },
+    "stockings_fishnet": {
+      "zh": "渔网袜",
+      "en": "The woman wears fishnet stockings with a diamond mesh pattern that wraps around her legs, emphasizing her leg lines and giving her an edgy, daring style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一双渔网袜，菱形网眼整个糊在她的腿线上，把她的腿线勾得又长又浪，她的胸线被托起来，她的腰线被勒得又细又长，整个行头又透又浪。"
+    },
+    "stockings_garter": {
+      "zh": "吊带丝袜",
+      "en": "The woman wears thigh-high stockings secured by garter straps, which emphasize the lines of her legs and give her a seductive style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一双吊带丝袜，细细的吊带整个勒在她的腿上，把她的腿线勾得又长又浪，她的胸线被托起来，她的腰线被勒得又细又长，整个行头又透又浪。"
+    },
+    "stockings_lace": {
+      "zh": "蕾丝袜",
+      "en": "The woman wears lace stockings decorated with a floral lace pattern that covers her legs, emphasizing her leg lines and giving her a delicate, elegant style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一双蕾丝袜，蕾丝花纹整个糊在她的腿线上，把她的腿线勾得又长又浪，她的胸线被托起来，她的腰线被勒得又细又长，整个行头又透又浪。"
+    },
+    "stockings_kneehigh": {
+      "zh": "过膝袜",
+      "en": "The woman wears over-knee stockings that rise past her knees, emphasizing both her leg lines and the line of her thighs, and giving her a cute, youthful style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一双过膝袜，袜口整个勒在她的膝盖上面，把她的腿线和腿线勾得又长又浪，她的胸线被托起来，她的腰线被勒得又细又长，整个行头又透又浪。"
+    }
+  }
+}

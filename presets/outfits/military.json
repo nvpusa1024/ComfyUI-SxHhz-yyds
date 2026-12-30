@@ -1,0 +1,45 @@
+{
+  "name": "军装 Military",
+  "items": {
+    "military_coat": {
+      "zh": "军装外套",
+      "en": "The woman is wearing a structured military coat with brass buttons, and the fitted cut emphasizes her waist, giving her a commanding and authoritative style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件军装外套，黄铜扣子整个排在她的胸线前面，紧身的剪裁整个把她的腰线勒得又细又长，她的胸线被托起来，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "military_officer": {
+      "zh": "女军官装",
+      "en": "The woman is wearing a female officer uniform with a peaked cap, and the fitted uniform emphasizes her waist and chest line, presenting an authoritative and professional look.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套女军官装，一顶大檐帽整个卡在她的头上，紧身的制服整个把她的腰线和胸线勒出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "military_camo": {
+      "zh": "迷彩装",
+      "en": "The woman is wearing a camouflage outfit with a camo pattern and a fitted top, and the tactical design emphasizes her waist in a bold and functional style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套迷彩装，迷彩花纹整个糊在她的身体上，紧身的罩衣整个把她的腰线勒得又细又长，她的胸线被托起来，她的脸又媚又野，整个行头又野又浪。"
+    },
+    "military_navy": {
+      "zh": "海军装",
+      "en": "The woman is wearing a navy uniform in white and navy colors, and the fitted silhouette emphasizes her waist and chest line, giving her a crisp maritime style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套海军装，白色和藏青色的剪裁整个把她的腰线和胸线勒出来，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    },
+    "military_air": {
+      "zh": "空军装",
+      "en": "The woman is wearing an air force uniform in light blue tones with a fitted jacket, and the professional design emphasizes her waist in a neat and polished style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套空军装，浅蓝色的剪裁整个把她的腰线勒得又细又长，紧身的罩衣整个托起她的胸线，她的胸线被托起来，她的腰线被勒得又细又长，她的脸又媚又野，整个行头又挺又浪。"
+    }
+  }
+}

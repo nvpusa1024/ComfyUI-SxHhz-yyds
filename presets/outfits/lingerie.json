@@ -1,0 +1,45 @@
+{
+  "name": "内衣 Lingerie",
+  "items": {
+    "lace": {
+      "zh": "蕾丝内衣",
+      "en": "A woman is wearing black lace lingerie, with the thong and bra fitting tightly against her body; the lace edges press into her skin, her nipples show faintly through the pattern, and the shoulder straps dig in to leave soft red marks.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一套黑色蕾丝内衣，丁字裤和罩杯整个贴着她的身体，蕾丝的边缘整个在她的皮肤上勒出一道道浅浅的红印，她的奶头从花纹下面整个透出来，肩带整个在她的皮肤上勒出一道道红印，整个人又透又浪。"
+    },
+    "sheer_tulle_gown": {
+      "zh": "透明薄纱睡裙",
+      "en": "A woman is wearing a sheer tulle nightgown, its silky fabric flowing over her body with her underwear silhouette faintly visible beneath; the tulle flutters between her buttocks and thighs, leaving almost nothing to the imagination.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一件透明薄纱睡裙，丝滑的薄纱整个糊在她的身体上，她的内衣轮廓从纱下面整个透出来，薄纱整个在她的屁股和大腿之间晃来晃去，把她的腿线整个露出来，她的胸线被托起来，整个行头又透又浪。"
+    },
+    "garter_stockings": {
+      "zh": "吊带袜",
+      "en": "A woman is wearing black garter stockings, with the garter straps pressing into her thighs and the stockings hugging her leg curves; the top band sits just below her knees, and the stockings pool softly around her ankles.",
+      "top": 0,
+      "bottom": 1,
+      "full": 0,
+      "zh_desc": "她套着一双黑色吊带袜，吊带的带子整个勒在她的腿上，丝袜整个勾着她的腿线，袜口整个卡在膝盖下面，她的腿线被勾得又长又浪，吊带随着她走路的节奏一下一下地晃，整个人又透又浪。"
+    },
+    "thong": {
+      "zh": "丁字裤",
+      "en": "A woman is wearing a thong with thin straps wrapped around her buttocks and only a small piece of fabric covering the front, leaving her buttocks fully exposed; the straps press into her skin and the line of her hips is clearly emphasized.",
+      "top": 0,
+      "bottom": 5,
+      "full": 0,
+      "zh_desc": "她套着一条丁字裤，细细的带子整个绕在她的屁股上，前面只有一小条布料，她的屁股整个露在外面，带子整个在她的皮肤上勒出一道道浅浅的红印，她的胯线被勾得又长又浪，整个人又透又浪。"
+    },
+    "corset": {
+      "zh": "束身衣",
+      "en": "A woman is wearing a corset that cinches her waist tightly and accentuates the curves of her chest, with her ribs faintly visible through the fabric; the corset leaves pressure marks at her waist, lifts her buttocks, and maximizes her silhouette.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件束身衣，紧得在她的皮肤上勒出一道道红印，把她的胸线整个托起来，她的肋骨从布料下面整个透出来，束身衣在她的腰上勒出一道道红印，把她的屁股整个吊起来，她的整个身体被勒成一件任人把玩的物件，整个人又透又浪。"
+    }
+  }
+}

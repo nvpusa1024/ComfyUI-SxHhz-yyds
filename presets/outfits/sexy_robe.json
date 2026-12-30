@@ -1,0 +1,37 @@
+{
+  "name": "性感睡袍 Sexy Robes",
+  "items": {
+    "silk_robe": {
+      "zh": "丝绸睡袍",
+      "en": "A woman is wearing a white silk robe with the collar open to reveal her collarbones and chest, and the robe slips gently off her body while the flowing silk drapes over her legs, with her underwear silhouette faintly visible and the robe hem dragging across the floor.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一件丝绸睡袍，领子整个敞着，把她的锁骨和胸线整个露出来，丝绸整个糊在她的身体上，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "bathrobe": {
+      "zh": "浴袍式",
+      "en": "A woman wears a loose bathrobe with a slouchy collar that slips off her shoulders, and the short robe hem falls to her buttocks, leaving her legs fully exposed while the belt is tied loosely and the look is barely there.",
+      "top": 1,
+      "bottom": 3,
+      "full": 1,
+      "zh_desc": "她套着一件浴袍式睡袍，领子整个滑下来，把她的肩线和胸线整个露出来，裙摆整个卡在大腿中间，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "kimono_robe": {
+      "zh": "和服式睡袍",
+      "en": "A woman is dressed in a kimono-style robe with the collar crossed to reveal her chest, and the belt is tied loosely while the long kimono hem drags on the floor, with her legs hidden underneath in a barely-there style.",
+      "top": 1,
+      "bottom": 1,
+      "full": 1,
+      "zh_desc": "她套着一件和服式睡袍，领子整个敞着，把她的胸线整个露出来，腰带整个松松地系在她的胯上，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "leather_jacket_robe": {
+      "zh": "皮衣式",
+      "en": "A woman wears a black leather jacket with the zipper unzipped down to her chest, and the leather hugs her body closely while emphasizing her shoulder lines, with the jacket hem falling short to her buttocks and her legs fully exposed.",
+      "top": 0,
+      "bottom": 5,
+      "full": 0,
+      "zh_desc": "她套着一件皮衣式睡袍，拉链整个敞到她的胸线上，油亮的皮子整个糊在她的身体上，把她的肩线勾得又硬又浪，下摆整个卡在在大腿中间，她的腰线被勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

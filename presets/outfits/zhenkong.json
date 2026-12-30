@@ -1,0 +1,45 @@
+{
+  "name": "真空装 Vacuum",
+  "items": {
+    "zhenkong_chenshan": {
+      "zh": "真空衬衫",
+      "en": "A woman wears a shirt with nothing underneath, and the slightly translucent fabric makes the silhouette of her chest clearly visible while the buttons strain against the fabric; the fit emphasizes her waist.",
+      "top": 3,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件真空衬衫，里面什么都不穿，半透的面料整个糊在她的身体上，她的胸线整个从布料下面透出来，扣子整个被面料绷得发白，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "zhenkong_lianyiqun": {
+      "zh": "真空连衣裙",
+      "en": "A woman wears a dress with nothing underneath, and the clinging fabric makes her chest and waist lines clearly visible while the hem falls to mid-thigh; the look is elegant but daring.",
+      "top": 3,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件真空连衣裙，里面什么都不穿，紧身的剪裁整个把她的胸线和腰线整个勾出来，裙摆整个卡在大腿中间，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "zhenkong_fengyi": {
+      "zh": "真空风衣",
+      "en": "A woman wears a trench coat with nothing underneath, and the coat hangs open to reveal her bare skin while the belt cinches her waist; her chest line is visible and her legs remain bare.",
+      "top": 2,
+      "bottom": 2,
+      "full": 2,
+      "zh_desc": "她套着一件真空风衣，里面什么都不穿，风衣整个敞着，把她的裸腿整个露出来，腰带整个勒在她的腰线上，把她的腰线勒得又细又长，她的胸线被托起来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "zhenkong_maoyi": {
+      "zh": "真空毛衣",
+      "en": "A woman wears a thick knit sweater with nothing underneath, and the sweater hugs her chest so that her chest line is clearly visible while the hem rests at her waist; the look is cozy and daring.",
+      "top": 2,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件真空毛衣，里面什么都不穿，厚实的针织整个糊在她的胸线上，把她的胸线整个透出来，下摆整个卡在在腰线上，把她的腰线勒得又细又长，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    },
+    "zhenkong_wanlisha": {
+      "zh": "真空晚礼服",
+      "en": "A woman wears an evening gown with nothing underneath, and the gown slides off her shoulders with a backless design that emphasizes her chest and waist lines; the overall look carries a red carpet style.",
+      "top": 3,
+      "bottom": 0,
+      "full": 3,
+      "zh_desc": "她套着一件真空晚礼服，里面什么都不穿，礼服整个滑下来，把她的肩线和背线整个露出来，把她的胸线和腰线整个勾出来，她的腿线被勾得又长又浪，整个行头又透又浪。"
+    }
+  }
+}

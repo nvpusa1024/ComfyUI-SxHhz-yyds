@@ -1,0 +1,45 @@
+{
+  "name": "晚礼服 Evening Gown",
+  "items": {
+    "evening_train": {
+      "zh": "拖尾晚礼服",
+      "en": "The woman wears a long evening gown with an elegant train, its luxurious fabric flowing behind her as the fitted waist and defined chest line create a red-carpet presence.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件拖尾晚礼服，裙摆整个铺在她身后，面料整个糊在她的身体上，紧身的裙腰整个勒在她的胯上，她的胸线被礼服整个托起来，她的腿线被勾得又长又浪，拖尾随着她走路的节奏一下一下地甩，整个人又挺又浪。"
+    },
+    "evening_mermaid": {
+      "zh": "鱼尾晚礼服",
+      "en": "The woman wears a mermaid evening gown that hugs her curves down to the knee and then flares outward, with the waist emphasized in an elegant red-carpet style.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件鱼尾晚礼服，整个裹着她的曲线一路到膝盖，再整个甩开，紧身的裙腰整个勒在她的胯上，她的胸线被礼服整个托起来，她的腿线被勾得又长又浪，整个行头又挺又浪。"
+    },
+    "evening_sparkle": {
+      "zh": "亮片晚礼服",
+      "en": "The woman wears a sparkling sequin evening gown whose glittering fabric catches the light, the fitted silhouette and emphasized waist giving her a glamorous look.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件亮片晚礼服，闪亮的亮片整个糊在她的身体上，把她的曲线整个勾出来，紧身的裙腰整个勒在她的胯上，她的胸线被礼服整个托起来，她的腿线被勾得又长又浪，亮片随着她走路的节奏一下一下地闪，整个人又挺又浪。"
+    },
+    "evening_satin": {
+      "zh": "缎面晚礼服",
+      "en": "The woman wears a satin evening gown with smooth, glossy fabric that drapes elegantly, the defined waist and chest line lending her a luxurious air.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件缎面晚礼服，光滑油亮的缎子整个糊在她的身体上，把她的曲线整个勾出来，紧身的裙腰整个勒在她的胯上，她的胸线被礼服整个托起来，她的腿线被勾得又长又浪，缎子随着她走路的节奏一下一下地滑，整个人又挺又浪。"
+    },
+    "evening_black": {
+      "zh": "黑色晚礼服",
+      "en": "The woman wears a sleek black evening gown with a streamlined silhouette, its classic glamour enhanced by the emphasized waist and chest line.",
+      "top": 0,
+      "bottom": 0,
+      "full": 0,
+      "zh_desc": "她套着一件黑色晚礼服，整个裹着她的身材，紧身的裙腰整个勒在她的胯上，她的胸线被礼服整个托起来，她的腿线被勾得又长又浪，黑色整个糊在她的身体上，整个人又挺又浪。"
+    }
+  }
+}
